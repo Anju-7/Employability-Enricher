@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<MarketIngestion date="2026-11-28" record_count="42" status="SUCCESS">
+<MarketIngestion date="2026-11-29" record_count="38" status="SUCCESS">
   <TrendItem>
     <Source>AWS Machine Learning</Source>
     <Title>Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models</Title>
@@ -50,14 +50,32 @@
     <SummaryPayload>Agent swarms are really distributed systems problems in disguise.</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Kubernetes Blog</Source>
-    <Title>Kubernetes v1.38 Sneak Peek</Title>
-    <ExtractedTags>General Tech</ExtractedTags>
-    <ReferenceURL>https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;As we get closer to the release date for Kubernetes v1.38, the project develops and matures,
-features may be deprecated, removed, or replaced with better ones for the project's overall health.
-This blog post outlines some of the planned changes for the Kubernetes v1.38 release that the
-release te</SummaryPayload>
+    <Source>InfoQ</Source>
+    <Title>Google Enhances its Open-Source MaxText Training Framework for Long-Context Training</Title>
+    <ExtractedTags>Python, Large language models, Google, Development, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/google-long-context-training/en/headerimage/google-maxtext-training-1795880642734.jpeg&quot; /&gt;&lt;p&gt;To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxTe</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy</Title>
+    <ExtractedTags>Anthropic, Claude, Code Reviews, Software Development, Artificial Intelligence, github, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/anthropic-claude-ship/en/headerimage/header-1795792564565.jpg&quot; /&gt;&lt;p&gt;Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts</Title>
+    <ExtractedTags>Identity Management, Cloud Security, Authentication, AWS, Cloud, Federation, DevOps, Architecture &amp; Design, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/aws-centralized-workforce-access/en/headerimage/generatedHeaderImage-1794557351701.jpg&quot; /&gt;&lt;p&gt;AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trus</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Azure AI Gateway Reaches General Availability as a Standalone Service</Title>
+    <ExtractedTags>Azure, Microsoft Azure, Agents, Cloud, Model Context Protocol (MCP), Large language models, AI Architecture, FinOps, API Gateway, DevOps, Development, Architecture &amp; Design, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing access to AI models and MCP tools across providers. A free tier covers 10,000 requests per gateway per month; paid billi</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
@@ -69,7 +87,7 @@ release te</SummaryPayload>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Netflix Builds Quasar to Measure the Blast Radius of Library API Changes</Title>
-    <ExtractedTags>API, Software Engineering, Dependency Management, Continuous Integration, Code Contracts, Netflix, Static Analysis, Model Context Protocol (MCP), S3, AI coding agents, Maintenance, Semantic Versioning, Development, Architecture &amp; Design, news</ExtractedTags>
+    <ExtractedTags>API, Software Engineering, Continuous Integration, Dependency Management, Code Contracts, Netflix, Static Analysis, Model Context Protocol (MCP), S3, AI coding agents, Maintenance, Semantic Versioning, Development, Architecture &amp; Design, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;Netflix developed Quasar, an internal tool that combines semantic code indexing and API comparisons to identify downstream consumers affected by library changes. Using SCIP, Amazon S3, and Athena, it traces API reference</SummaryPayload>
   </TrendItem>
@@ -83,7 +101,7 @@ release te</SummaryPayload>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Presentation: From Fan-Out to Fast: Sub-100ms API Design in Distributed Systems</Title>
-    <ExtractedTags>Transcripts, Architecture, Distributed Systems, API, QCon London 2026, Low Latency, Observability, Performance, Microservices, Metrics, Caching, Development, Architecture &amp; Design, presentation</ExtractedTags>
+    <ExtractedTags>Transcripts, Architecture, API, Distributed Systems, QCon London 2026, Observability, Low Latency, Performance, Microservices, Metrics, Caching, Development, Architecture &amp; Design, presentation</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/presentations/sub-100ms-latency-distributed-systems/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/presentations/sub-100ms-latency-distributed-systems/en/mediumimage/saranya-vedagiri-medium-1793800504577.jpeg&quot; /&gt;&lt;p&gt;Saranya Vedagiri explains how to design resilient, low-latency distributed APIs under 100ms. Drawing on practical scale at eBay, she discusses hop-by-ho</SummaryPayload>
   </TrendItem>
@@ -111,14 +129,14 @@ release te</SummaryPayload>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Building a Production-Ready Culture and Skills through SRE-Based Training</Title>
-    <ExtractedTags>Culture, Culture Change, Site Reliability Engineering, GOTO Conference, Social Skills, Training / Certification, Artificial Intelligence, DevOps, Culture &amp; Methods, news</ExtractedTags>
+    <ExtractedTags>Culture, Culture Change, Site Reliability Engineering, Social Skills, GOTO Conference, Training / Certification, Artificial Intelligence, DevOps, Culture &amp; Methods, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/11/SRE-based-training/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/SRE-based-training/en/headerimage/header-1795590551520.jpg&quot; /&gt;&lt;p&gt;Training can act as a confidence engine, turning repeated behaviors into habits and culture.  We can tailor training programs that equip developers and operators with the skills to run their</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Presentation: Finetuning Your Embedding Model for Better Search: Learning from Agentic Search at Dell</Title>
-    <ExtractedTags>Transcripts, Retrieval-Augmented Generation, Search, Open Source, Large language models, Artificial Intelligence, QCon AI Boston 2026, Model Fine Tuning, Development, Architecture &amp; Design, AI, ML &amp; Data Engineering, presentation</ExtractedTags>
+    <ExtractedTags>Transcripts, Retrieval-Augmented Generation, Search, Open Source, Large language models, Artificial Intelligence, Model Fine Tuning, QCon AI Boston 2026, Development, Architecture &amp; Design, AI, ML &amp; Data Engineering, presentation</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/presentations/fine-tune-enterprise-rag-embeddings/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/presentations/fine-tune-enterprise-rag-embeddings/en/mediumimage/rachel-shalo-medium-1793801102883.jpeg&quot; /&gt;&lt;p&gt;Rachel Shalom explains how Dell solved enterprise RAG retrieval failures on internal terminology by fine-tuning open-source embedding models. She discusses da</SummaryPayload>
   </TrendItem>
@@ -137,32 +155,12 @@ release te</SummaryPayload>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/mock-service-worker-v3/en/headerimage/generatedHeaderImage-1795626212829.jpg&quot; /&gt;&lt;p&gt;Mock Service Worker 3.0 is now ESM-only, requires Node.js 22 or later, and cuts package size from 416KB to 234KB. It adds GraphQL subscription support, protocol-specific en</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance</Title>
-    <ExtractedTags>Cloud Architecture, Microsoft Azure, Microsoft, Cloud, AI Architecture, DevOps, Development, Architecture &amp; Design, AI, ML &amp; Data Engineering, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/11/microsoft-ignite-2026-recap/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/microsoft-ignite-2026-recap/en/headerimage/generatedHeaderImage-1795605995597.jpg&quot; /&gt;&lt;p&gt;At Ignite 2026, Microsoft positioned Copilot as the operating system for work and extended agent identity, governance, and cost controls across Azure, Foundry, Entra, </SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>DeepMind's Gemini Robotics 2.5 Aims to Make Robots Safer, More Dexterous, and Faster Learners</Title>
-    <ExtractedTags>Gemini, Google, Computer Vision, Robotics, Development, Architecture &amp; Design, AI, ML &amp; Data Engineering, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/11/deepmind-gemini-robotics-2-5/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/deepmind-gemini-robotics-2-5/en/headerimage/tripadvisor-tca-migration-1795623375360.jpeg&quot; /&gt;&lt;p&gt;Google DeepMind introduced Gemini Robotics 2.5, a vision-language-action (VLA) model designed to improve robots' dexterity, reliability, and learning speed, whi</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>GitHub Ditches CSS-in-JS for CSS Modules, Reports 55% Faster SSR after Three-Year Migration</Title>
-    <ExtractedTags>Web Development, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/11/github-css-migration/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/github-css-migration/en/headerimage/generatedHeaderImage-1795537886697.jpg&quot; /&gt;&lt;p&gt;GitHub migrated github.com from styled-components to CSS Modules over three years, reporting a 55% cut in server-side rendering time and 25% faster component initialisation. </SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>DoorDash Scales Dispatch 10x While Maintaining 99.99% Peak Availability</Title>
-    <ExtractedTags>Algorithms, Distributed Systems, Event Driven Architecture, Real Time, Scalability, Microservices, Machine Learning, Optimization, gRPC, Testing, Reinforcement Learning, Availability, Development, Architecture &amp; Design, AI, ML &amp; Data Engineering, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/11/doordash-dispatch-redesign/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/doordash-dispatch-redesign/en/headerimage/generatedHeaderImage-1793847001864.jpg&quot; /&gt;&lt;p&gt;DoorDash has redesigned its real-time dispatch platform, replacing a monolithic optimization engine with a distributed architecture that separates coordination from com</SummaryPayload>
+    <Source>Towards Data Science</Source>
+    <Title>How to Test LLM State Tracking With a StateBench-Style Deployment Log</Title>
+    <ExtractedTags>Large Language Models, Llm Evaluation, Benchmarking, DevOps, Rag, Python</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Nine promotion histories, a Python replay, and a four-variant prompt with an UNKNOWN option show whether a release assistant tracks state or just reads the last line.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/&quot;&gt;Ho</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Towards Data Science</Source>
@@ -245,30 +243,6 @@ release te</SummaryPayload>
 &lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/how-to-calculate-and-operationalize-customer-lifetime-value/&quot;&gt;How to Calculate and Operationaliz</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Towards Data Science</Source>
-    <Title>AI Math Proofs Aren't Knowledge Until Someone Explains Them</Title>
-    <ExtractedTags>Artificial Intelligence, Philosophy Of Science, Mathematics, Math, Research</ExtractedTags>
-    <ReferenceURL>https://towardsdatascience.com/ai-math-proofs-arent-knowledge-until-someone-explains-them/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;From the Four Color Theorem to OpenAI's October 2026 claims, why computer-checked proofs still need people to explain, test, and extend them.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/ai-math-proofs-arent-knowledge-until-someone-explains-them/&quot;&gt;AI Math Proofs Aren't Knowledge Until </SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Towards Data Science</Source>
-    <Title>The Birthday Paradox Shows Small LLMs Pick From About 6 of 40 Words</Title>
-    <ExtractedTags>Large Language Models, Probability, Statistics, Data Science, Machine Learning, Llm</ExtractedTags>
-    <ReferenceURL>https://towardsdatascience.com/the-birthday-paradox-shows-small-llms-pick-from-about-6-of-40-words/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;Ask the same question 300 times, count the repeats, and solve for N: a few lines of Python that work on any chatbot you can type into.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/the-birthday-paradox-shows-small-llms-pick-from-about-6-of-40-words/&quot;&gt;The Birthday Paradox Shows Small LLM</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Towards Data Science</Source>
-    <Title>What a 90% Prompt Cache Hit Rate Hides About Attention Work</Title>
-    <ExtractedTags>Large Language Models, Prompt Caching, LLM Inference, Model Serving, Vllm, Llmops</ExtractedTags>
-    <ReferenceURL>https://towardsdatascience.com/what-a-90-prompt-cache-hit-rate-hides-about-attention-work/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;Request hit rate, token reuse, and latency tell different stories; a 2026 preprint found lower 99th-percentile but higher median time to first token.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/what-a-90-prompt-cache-hit-rate-hides-about-attention-work/&quot;&gt;What a 90% Prompt Cache Hit Ra</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
     <Source>New Relic Blog</Source>
     <Title>Kubernetes Cost Optimization: Strategies and Tools to Cut Cloud Spend</Title>
     <ExtractedTags>Kubernetes Monitoring, Cloud Optimizations</ExtractedTags>
@@ -302,12 +276,5 @@ release te</SummaryPayload>
     <ExtractedTags>Alerts, DevOps</ExtractedTags>
     <ReferenceURL>https://newrelic.com/blog/observability/alert-fatigue</ReferenceURL>
     <SummaryPayload>Alert fatigue quietly erodes on-call trust and MTTR. See what causes it and how AI-powered, intelligent alerting cuts noise without hiding real incidents.</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>New Relic Blog</Source>
-    <Title>Govern Your Observability Spend So Your Teams Can Keep Building</Title>
-    <ExtractedTags>Alerts, Improve Operational Efficiency, Observability, Instrumentation</ExtractedTags>
-    <ReferenceURL>https://newrelic.com/blog/observability/govern-observability-spend</ReferenceURL>
-    <SummaryPayload>Spend is rising and that’s fine if you can see it coming. Learn the four stages of governing New Relic usage: Set Up, Control, Track, and Optimize.</SummaryPayload>
   </TrendItem>
 </MarketIngestion>
