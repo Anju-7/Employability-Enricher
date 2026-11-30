@@ -184054,4 +184054,11 @@ Abstract: Pretrained robot policies decide what to do from camera images, yet so
     <SummaryPayload>&lt;p&gt;Nine promotion histories, a Python replay, and a four-variant prompt with an UNKNOWN option show whether a release assistant tracks state or just reads the last line.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/&quot;&gt;Ho</SummaryPayload>
   </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Pinecone Introduces Open Source Vector Search Extension for PostgreSQL</Title>
+    <ExtractedTags>vector databases, Open Source, Postgres, Search, AI Architecture, Development, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/pinecone-postgresql-vector/en/headerimage/generatedHeaderImage-1794852803545.jpg&quot; /&gt;&lt;p&gt;Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its n</SummaryPayload>
+  </TrendItem>
 </MarketIngestion>

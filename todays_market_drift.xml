@@ -1,11 +1,109 @@
 <?xml version="1.0" ?>
-<MarketIngestion date="2026-11-29" record_count="38" status="SUCCESS">
+<MarketIngestion date="2026-11-30" record_count="30" status="SUCCESS">
   <TrendItem>
-    <Source>AWS Machine Learning</Source>
-    <Title>Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models</Title>
-    <ExtractedTags>Amazon Bedrock, Announcements, Intermediate (200)</ExtractedTags>
-    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/</ReferenceURL>
-    <SummaryPayload>Amazon Bedrock now offers a trusted access program API: one place to discover, request, and enroll in model provider programs. The first two offerings, in public preview, are Anthropic's Enterprise Frontier Safeguards (EFS) and Enterprise Data Controls (EDC), which give you control over your data wh</SummaryPayload>
+    <Source>InfoQ</Source>
+    <Title>Pinecone Introduces Open Source Vector Search Extension for PostgreSQL</Title>
+    <ExtractedTags>vector databases, Open Source, Postgres, Search, AI Architecture, Development, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/pinecone-postgresql-vector/en/headerimage/generatedHeaderImage-1794852803545.jpg&quot; /&gt;&lt;p&gt;Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its n</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Google Enhances its Open-Source MaxText Training Framework for Long-Context Training</Title>
+    <ExtractedTags>Large language models, Python, Google, Development, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/google-long-context-training/en/headerimage/google-maxtext-training-1795880642734.jpeg&quot; /&gt;&lt;p&gt;To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxTe</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy</Title>
+    <ExtractedTags>Claude, Anthropic, github, Artificial Intelligence, Code Reviews, Software Development, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/anthropic-claude-ship/en/headerimage/header-1795792564565.jpg&quot; /&gt;&lt;p&gt;Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>AWS Introduces Centralized Workforce Access to IAM Roles across Accounts</Title>
+    <ExtractedTags>Cloud Security, Identity Management, Cloud, AWS, Federation, Authentication, Architecture &amp; Design, DevOps, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/aws-centralized-workforce-access/en/headerimage/generatedHeaderImage-1794557351701.jpg&quot; /&gt;&lt;p&gt;AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trus</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Azure AI Gateway Reaches General Availability as a Standalone Service</Title>
+    <ExtractedTags>FinOps, Large language models, Cloud, Agents, Microsoft Azure, Azure, API Gateway, AI Architecture, Model Context Protocol (MCP), AI, ML &amp; Data Engineering, Architecture &amp; Design, Development, DevOps, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing access to AI models and MCP tools across providers. A free tier covers 10,000 requests per gateway per month; paid billi</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight</Title>
+    <ExtractedTags>Open Source, AI Coding, PyTorch, Artificial Intelligence, Code Reviews, Development, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/11/uber-agent-spend-steady/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/uber-agent-spend-steady/en/headerimage/radar-header-1200x630-1795391031838.jpg&quot; /&gt;&lt;p&gt;PyTorch now lets an AI reviewer approve pull requests from its own maintainers. GreenLight is an open-source take on RADAR, the system Meta uses to auto-land low-risk dif</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Netflix Builds Quasar to Measure the Blast Radius of Library API Changes</Title>
+    <ExtractedTags>Semantic Versioning, Static Analysis, Code Contracts, Maintenance, Software Engineering, Netflix, S3, AI coding agents, Dependency Management, Continuous Integration, API, Model Context Protocol (MCP), Architecture &amp; Design, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;Netflix developed Quasar, an internal tool that combines semantic code indexing and API comparisons to identify downstream consumers affected by library changes. Using SCIP, Amazon S3, and Athena, it traces API reference</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Grafana Begins its Biggest UI Refresh Since Version 7</Title>
+    <ExtractedTags>Observability, Grafana, DevOps, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/11/grfana-ui-refresh/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/grfana-ui-refresh/en/headerimage/generatedHeaderImage-1795008225435.jpg&quot; /&gt;&lt;p&gt;Grafana Labs has introduced the first phase of its biggest visual refresh since Grafana 7, bringing updated themes, more consistent interface components, and improved visual hie</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Presentation: From Fan-Out to Fast: Sub-100ms API Design in Distributed Systems</Title>
+    <ExtractedTags>Caching, Low Latency, QCon London 2026, Microservices, Performance, Distributed Systems, Transcripts, Architecture, Observability, API, Metrics, Architecture &amp; Design, Development, presentation</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/presentations/sub-100ms-latency-distributed-systems/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/presentations/sub-100ms-latency-distributed-systems/en/mediumimage/saranya-vedagiri-medium-1793800504577.jpeg&quot; /&gt;&lt;p&gt;Saranya Vedagiri explains how to design resilient, low-latency distributed APIs under 100ms. Drawing on practical scale at eBay, she discusses hop-by-ho</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Article: Engineering Reliable Telematics from Smartphone Sensors</Title>
+    <ExtractedTags>autonomous vehicles, Edge Computing, Sensors, Mobile Development, Mobile, Architecture &amp; Design, Development, article</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/articles/engineering-reliable-smartphone-sensor-telematics/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/engineering-reliable-smartphone-sensor-telematics/en/headerimage/engineering-reliable-smartphone-sensor-telematics-header-1795176941366.jpg&quot; /&gt;&lt;p&gt;Smartphones make telematics more accessible by combining location, motion sensors, computing power, and connectiv</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Mozilla Partners with Mistral to Bring Open-Weight AI Models to Firefox Smart Window</Title>
+    <ExtractedTags>Web Browser, Web Development, AI Harness, Firefox, AI, ML &amp; Data Engineering, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/11/mozilla-mistral-ai-smart-window/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/mozilla-mistral-ai-smart-window/en/headerimage/generatedHeaderImage-1795716059601.jpg&quot; /&gt;&lt;p&gt;Mozilla has partnered with Mistral AI to offer Mistral Small 4, an open-weight model, in Firefox's Smart Window AI assistant, now in beta. It is recommended for us</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>QCon San Francisco 2026: How to Kill the Code Review</Title>
+    <ExtractedTags>Web Development, QCon San Francisco 2026, AI Coding, Code Reviews, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/11/qcon-sf-26-kill-code-review/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/qcon-sf-26-kill-code-review/en/headerimage/generatedHeaderImage-1795712695641.jpg&quot; /&gt;&lt;p&gt;Ankit Jain of Aviator told QCon San Francisco 2026 that line-by-line code review is already fading, since most review comments concern knowledge sharing rather than de</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Building a Production-Ready Culture and Skills through SRE-Based Training</Title>
+    <ExtractedTags>Social Skills, Culture, Training / Certification, Site Reliability Engineering, Culture Change, Artificial Intelligence, GOTO Conference, Culture &amp; Methods, DevOps, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/11/SRE-based-training/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/SRE-based-training/en/headerimage/header-1795590551520.jpg&quot; /&gt;&lt;p&gt;Training can act as a confidence engine, turning repeated behaviors into habits and culture.  We can tailor training programs that equip developers and operators with the skills to run their</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Presentation: Finetuning Your Embedding Model for Better Search: Learning from Agentic Search at Dell</Title>
+    <ExtractedTags>Large language models, Open Source, QCon AI Boston 2026, Retrieval-Augmented Generation, Search, Model Fine Tuning, Transcripts, Artificial Intelligence, Architecture &amp; Design, Development, AI, ML &amp; Data Engineering, presentation</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/presentations/fine-tune-enterprise-rag-embeddings/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/presentations/fine-tune-enterprise-rag-embeddings/en/mediumimage/rachel-shalo-medium-1793801102883.jpeg&quot; /&gt;&lt;p&gt;Rachel Shalom explains how Dell solved enterprise RAG retrieval failures on internal terminology by fine-tuning open-source embedding models. She discusses da</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>.NET MAUI 11 Makes CoreCLR the Default Runtime and Adds Incremental XAML Hot Reload</Title>
+    <ExtractedTags>.NET, .NET MAUI, .NET 11, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/11/dotnet-maui-11-coreclr-hotreload/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/dotnet-maui-11-coreclr-hotreload/en/headerimage/header-1795560880894.jpg&quot; /&gt;&lt;p&gt;Microsoft released .NET 11 with a .NET MAUI update focused on product quality. CoreCLR is now the default runtime on all platforms, and XAML gets incremental hot reload, implic</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Stack Overflow Blog</Source>
@@ -20,139 +118,6 @@
     <ExtractedTags>cc-by-sa, contributed, running-software</ExtractedTags>
     <ReferenceURL>https://stackoverflow.blog/2026/11/25/when-ai-writes-the-code-what-counts-as-evidence/</ReferenceURL>
     <SummaryPayload/>
-  </TrendItem>
-  <TrendItem>
-    <Source>Stack Overflow Blog</Source>
-    <Title>Idempotency when you don't control the other end</Title>
-    <ExtractedTags>cc-by-sa, contributed, api, building-software</ExtractedTags>
-    <ReferenceURL>https://stackoverflow.blog/2026/11/24/idempotency-when-you-don-t-control-the-other-end/</ReferenceURL>
-    <SummaryPayload/>
-  </TrendItem>
-  <TrendItem>
-    <Source>Stack Overflow Blog</Source>
-    <Title>Prompt Injection Fixes Need Regression Tests</Title>
-    <ExtractedTags>cc-by-sa, contributed, ai, security</ExtractedTags>
-    <ReferenceURL>https://stackoverflow.blog/2026/11/24/prompt-injection-fixes-need-regression-tests/</ReferenceURL>
-    <SummaryPayload/>
-  </TrendItem>
-  <TrendItem>
-    <Source>Stack Overflow Blog</Source>
-    <Title>A Reboot Is Still a Deployment</Title>
-    <ExtractedTags>contributed, cc-by-sa, running-software</ExtractedTags>
-    <ReferenceURL>https://stackoverflow.blog/2026/11/24/a-reboot-is-still-a-deployment/</ReferenceURL>
-    <SummaryPayload/>
-  </TrendItem>
-  <TrendItem>
-    <Source>Stack Overflow Blog</Source>
-    <Title>Agent swarms need more than a message board</Title>
-    <ExtractedTags>podcast, se-tech, se-stackoverflow, ai, agentic-ai</ExtractedTags>
-    <ReferenceURL>https://stackoverflow.blog/2026/11/24/agent-swarms-need-more-than-a-message-board/</ReferenceURL>
-    <SummaryPayload>Agent swarms are really distributed systems problems in disguise.</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Google Enhances its Open-Source MaxText Training Framework for Long-Context Training</Title>
-    <ExtractedTags>Python, Large language models, Google, Development, AI, ML &amp; Data Engineering, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/google-long-context-training/en/headerimage/google-maxtext-training-1795880642734.jpeg&quot; /&gt;&lt;p&gt;To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxTe</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy</Title>
-    <ExtractedTags>Anthropic, Claude, Code Reviews, Software Development, Artificial Intelligence, github, AI, ML &amp; Data Engineering, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/anthropic-claude-ship/en/headerimage/header-1795792564565.jpg&quot; /&gt;&lt;p&gt;Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts</Title>
-    <ExtractedTags>Identity Management, Cloud Security, Authentication, AWS, Cloud, Federation, DevOps, Architecture &amp; Design, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/aws-centralized-workforce-access/en/headerimage/generatedHeaderImage-1794557351701.jpg&quot; /&gt;&lt;p&gt;AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trus</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Azure AI Gateway Reaches General Availability as a Standalone Service</Title>
-    <ExtractedTags>Azure, Microsoft Azure, Agents, Cloud, Model Context Protocol (MCP), Large language models, AI Architecture, FinOps, API Gateway, DevOps, Development, Architecture &amp; Design, AI, ML &amp; Data Engineering, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing access to AI models and MCP tools across providers. A free tier covers 10,000 requests per gateway per month; paid billi</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight</Title>
-    <ExtractedTags>PyTorch, AI Coding, Code Reviews, Open Source, Artificial Intelligence, Development, AI, ML &amp; Data Engineering, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/11/uber-agent-spend-steady/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/uber-agent-spend-steady/en/headerimage/radar-header-1200x630-1795391031838.jpg&quot; /&gt;&lt;p&gt;PyTorch now lets an AI reviewer approve pull requests from its own maintainers. GreenLight is an open-source take on RADAR, the system Meta uses to auto-land low-risk dif</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Netflix Builds Quasar to Measure the Blast Radius of Library API Changes</Title>
-    <ExtractedTags>API, Software Engineering, Continuous Integration, Dependency Management, Code Contracts, Netflix, Static Analysis, Model Context Protocol (MCP), S3, AI coding agents, Maintenance, Semantic Versioning, Development, Architecture &amp; Design, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;Netflix developed Quasar, an internal tool that combines semantic code indexing and API comparisons to identify downstream consumers affected by library changes. Using SCIP, Amazon S3, and Athena, it traces API reference</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Grafana Begins Its Biggest UI Refresh Since Version 7</Title>
-    <ExtractedTags>Observability, Grafana, DevOps, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/11/grfana-ui-refresh/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/grfana-ui-refresh/en/headerimage/generatedHeaderImage-1795008225435.jpg&quot; /&gt;&lt;p&gt;Grafana Labs has introduced the first phase of its biggest visual refresh since Grafana 7, bringing updated themes, more consistent interface components, and improved visual hie</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Presentation: From Fan-Out to Fast: Sub-100ms API Design in Distributed Systems</Title>
-    <ExtractedTags>Transcripts, Architecture, API, Distributed Systems, QCon London 2026, Observability, Low Latency, Performance, Microservices, Metrics, Caching, Development, Architecture &amp; Design, presentation</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/presentations/sub-100ms-latency-distributed-systems/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/presentations/sub-100ms-latency-distributed-systems/en/mediumimage/saranya-vedagiri-medium-1793800504577.jpeg&quot; /&gt;&lt;p&gt;Saranya Vedagiri explains how to design resilient, low-latency distributed APIs under 100ms. Drawing on practical scale at eBay, she discusses hop-by-ho</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Article: Engineering Reliable Telematics from Smartphone Sensors</Title>
-    <ExtractedTags>Edge Computing, Sensors, Mobile, Mobile Development, autonomous vehicles, Development, Architecture &amp; Design, article</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/articles/engineering-reliable-smartphone-sensor-telematics/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/engineering-reliable-smartphone-sensor-telematics/en/headerimage/engineering-reliable-smartphone-sensor-telematics-header-1795176941366.jpg&quot; /&gt;&lt;p&gt;Smartphones make telematics more accessible by combining location, motion sensors, computing power, and connectiv</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Mozilla Partners with Mistral to Bring Open-Weight AI Models to Firefox Smart Window</Title>
-    <ExtractedTags>Firefox, AI Harness, Web Development, Web Browser, Development, AI, ML &amp; Data Engineering, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/11/mozilla-mistral-ai-smart-window/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/mozilla-mistral-ai-smart-window/en/headerimage/generatedHeaderImage-1795716059601.jpg&quot; /&gt;&lt;p&gt;Mozilla has partnered with Mistral AI to offer Mistral Small 4, an open-weight model, in Firefox's Smart Window AI assistant, now in beta. It is recommended for us</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>QCon San Francisco 2026: How to Kill the Code Review</Title>
-    <ExtractedTags>QCon San Francisco 2026, AI Coding, Code Reviews, Web Development, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/11/qcon-sf-26-kill-code-review/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/qcon-sf-26-kill-code-review/en/headerimage/generatedHeaderImage-1795712695641.jpg&quot; /&gt;&lt;p&gt;Ankit Jain of Aviator told QCon San Francisco 2026 that line-by-line code review is already fading, since most review comments concern knowledge sharing rather than de</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Building a Production-Ready Culture and Skills through SRE-Based Training</Title>
-    <ExtractedTags>Culture, Culture Change, Site Reliability Engineering, Social Skills, GOTO Conference, Training / Certification, Artificial Intelligence, DevOps, Culture &amp; Methods, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/11/SRE-based-training/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/SRE-based-training/en/headerimage/header-1795590551520.jpg&quot; /&gt;&lt;p&gt;Training can act as a confidence engine, turning repeated behaviors into habits and culture.  We can tailor training programs that equip developers and operators with the skills to run their</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Presentation: Finetuning Your Embedding Model for Better Search: Learning from Agentic Search at Dell</Title>
-    <ExtractedTags>Transcripts, Retrieval-Augmented Generation, Search, Open Source, Large language models, Artificial Intelligence, Model Fine Tuning, QCon AI Boston 2026, Development, Architecture &amp; Design, AI, ML &amp; Data Engineering, presentation</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/presentations/fine-tune-enterprise-rag-embeddings/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/presentations/fine-tune-enterprise-rag-embeddings/en/mediumimage/rachel-shalo-medium-1793801102883.jpeg&quot; /&gt;&lt;p&gt;Rachel Shalom explains how Dell solved enterprise RAG retrieval failures on internal terminology by fine-tuning open-source embedding models. She discusses da</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>.NET MAUI 11 Makes CoreCLR the Default Runtime and Adds Incremental XAML Hot Reload</Title>
-    <ExtractedTags>.NET MAUI, .NET 11, .NET, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/11/dotnet-maui-11-coreclr-hotreload/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/dotnet-maui-11-coreclr-hotreload/en/headerimage/header-1795560880894.jpg&quot; /&gt;&lt;p&gt;Microsoft released .NET 11 with a .NET MAUI update focused on product quality. CoreCLR is now the default runtime on all platforms, and XAML gets incremental hot reload, implic</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Mock Service Worker Releases v3.0 with ESM-Only Build, Socket-Based Interception and GraphQL Subs</Title>
-    <ExtractedTags>GraphQL, Mocking, Web Development, JavaScript, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/11/mock-service-worker-v3/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/11/mock-service-worker-v3/en/headerimage/generatedHeaderImage-1795626212829.jpg&quot; /&gt;&lt;p&gt;Mock Service Worker 3.0 is now ESM-only, requires Node.js 22 or later, and cuts package size from 416KB to 234KB. It adds GraphQL subscription support, protocol-specific en</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Towards Data Science</Source>
@@ -217,30 +182,6 @@
     <ReferenceURL>https://towardsdatascience.com/a-second-llm-judge-hit-875-precision-but-left-21-of-33-for-humans/</ReferenceURL>
     <SummaryPayload>&lt;p&gt;Using Han and Kim's Chatbot Arena data, GPT-6 Luna and Claude Haiku 4.5 were tested as a panel, and Haiku alone matched users on 22 of 23 clear matchups.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/a-second-llm-judge-hit-875-precision-but-left-21-of-33-for-humans/&quot;&gt;A Second LLM Judge </SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Towards Data Science</Source>
-    <Title>I Built a Bayesian Neural Network From One Neuron and Football Shots</Title>
-    <ExtractedTags>Machine Learning, Bayesian, Bayesian Neural Network, Neural Networks, Football Analytics, Editor's Picks</ExtractedTags>
-    <ReferenceURL>https://towardsdatascience.com/i-built-a-bayesian-neural-network-from-one-neuron-and-football-shots/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;Gaussian weights, the reparameterisation trick, and Monte Carlo sampling turn a single sigmoid neuron into a Bayesian expected-goals model on StatsBomb data.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/i-built-a-bayesian-neural-network-from-one-neuron-and-football-shots/&quot;&gt;I Built a Ba</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Towards Data Science</Source>
-    <Title>How to Plan Retries for Multi-Agent Workflows Before You Write Code</Title>
-    <ExtractedTags>Agentic AI, AI Agents, Software Architecture, Multi-Agent Systems, Python, Error Handling</ExtractedTags>
-    <ReferenceURL>https://towardsdatascience.com/how-to-plan-retries-for-multi-agent-workflows-before-you-write-code/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;A Mermaid blueprint, Python dataclasses, and a retryable flag decide when a failed agent tries again and when the task goes to a person.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/how-to-plan-retries-for-multi-agent-workflows-before-you-write-code/&quot;&gt;How to Plan Retries for Multi-Agen</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Towards Data Science</Source>
-    <Title>How to Calculate and Operationalize Customer Lifetime Value</Title>
-    <ExtractedTags>Data Science, Customer Lifetime Value, Data Analysis, Kpi, Editor's Picks, Business</ExtractedTags>
-    <ReferenceURL>https://towardsdatascience.com/how-to-calculate-and-operationalize-customer-lifetime-value/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;For analysts and commercial leaders: how cohort churn, BTYD models, and behavioral segments turn CLV from a board-deck KPI into daily decisions.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/how-to-calculate-and-operationalize-customer-lifetime-value/&quot;&gt;How to Calculate and Operationaliz</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>New Relic Blog</Source>
