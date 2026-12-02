@@ -188843,4 +188843,185 @@ Abstract: A training-time attention change is usually judged for zero-shot conte
     <SummaryPayload>arXiv:2611.31194v2 Announce Type: replace-cross 
 Abstract: In this paper, we introduce Neurovascular Codes as shared EEG representations for fMRI generation. We first train a separate EEG encoder to predict each fMRI signal, learning target-specific temporal and spectral features from the same EEG w</SummaryPayload>
   </TrendItem>
+  <TrendItem>
+    <Source>Stack Overflow Blog</Source>
+    <Title>Closing the knowledge loop</Title>
+    <ExtractedTags>release</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/02/closing-the-knowledge-loop/</ReferenceURL>
+    <SummaryPayload>Check out the new features and capabilities now available in Stack Internal and Stack Internal Community. Try Stack Internal for free by visiting stackinternal.com.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Stack Overflow Blog</Source>
+    <Title>Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation</Title>
+    <ExtractedTags>leaders-of-code, podcast, business, ai, engineering-leadership, software-engineering, platform-engineering, metrics</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/</ReferenceURL>
+    <SummaryPayload>Stack Overflow Director of Platform Engineering Peter O’Connor sits down with Sagnik Nandy, CTO at Docusign. They dive into how engineering leaders can cut through AI hype with a relentless &amp;quot;so what?&amp;quot; mindset, why PR counts are a flawed metric in the age of AI-assisted coding, and why the</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>AWS Context Goes Generally Available With Free Shared Graphs for Business Agents</Title>
+    <ExtractedTags>AWS, Agents, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/aws-context-ga/en/headerimage/generatedHeaderImage-1796232010020.jpg&quot; /&gt;&lt;p&gt;AWS has made AWS Context generally available, a service that builds a shared context graph of how an organization’s data, terms, and rules relate so agents can query that map inste</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Datadog State of Java Report</Title>
+    <ExtractedTags>Java, Observability, Architecture &amp; Design, DevOps, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/datadog-java-report-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;Datadog, a leading observability company, have released a detailed report on the state of the Java ecosystem. The report is based on directly observed data about how Java is actually being used. This makes it far more ac</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>e2e: Runs Agent Test Steps Through Your Own Claude Code or Codex Login over ACP</Title>
+    <ExtractedTags>Claude, Web Development, Web Testing Environment, Automated testing, Testing, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/e2e-agent-tests/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/e2e-agent-tests/en/headerimage/generatedHeaderImage-1796216550846.jpg&quot; /&gt;&lt;p&gt;e2e, the open-source agentic testing framework formerly called TesterArmy, released version 0.23. It lets developers run agent-driven test steps through existing Claude Code or Co</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Uber Redesigns Ads Marketplace with Modular Architecture and Isolated Fleets</Title>
+    <ExtractedTags>Advertising, Orchestration, Real-Time Data, Marketing, Microservices, Uber, Platform Engineering, Architecture, Distributed Systems, Architecture &amp; Design, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/uber-generalized-ads-marketplace/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/uber-generalized-ads-marketplace/en/headerimage/generatedHeaderImage-1795668995541.jpg&quot; /&gt;&lt;p&gt;Uber has redesigned its ads marketplace for formats, supply sources, and buying models across Eats, Rider, and offsite channels. The architecture separates supply</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Lessons Learned from Migrating Unit Tests from XCTest to Swift Testing</Title>
+    <ExtractedTags>Swift, Large language models, Unit Testing, Mobile, AI coding agents, Xcode, Continuous Integration, iOS, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/xctest-swift-testing-migration/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/xctest-swift-testing-migration/en/headerimage/jetbrains-junie-agent-1796206686447.jpeg&quot; /&gt;&lt;p&gt;Depop migrated approximately 10,000 unit tests from XCTest to Swift Testing with partial assistance of coding agents, modernizing its testing infrastructure and s</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Presentation: Refreshing Stale Code Intelligence</Title>
+    <ExtractedTags>Large language models, Open Source, QCon London 2026, Context Engineering, Leadership, Agents, Transcripts, Architecture, Productivity, Code Reviews, Architecture &amp; Design, Culture &amp; Methods, Development, AI, ML &amp; Data Engineering, presentation</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/presentations/ai-coding-agents-repo-rules/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/presentations/ai-coding-agents-repo-rules/en/mediumimage/jeff-smith-medium-1793800646634.jpg&quot; /&gt;&lt;p&gt;Jeff Smith discusses the &quot;intelligence gap&quot; in agentic code generation, explaining why RAG cannot retrieve undocumented tribal knowledge. He shares concrete data on PR r</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents</Title>
+    <ExtractedTags>WebAssembly, Open Source, Cloud, Serverless, Cloudflare, Agents, Rust, AI, ML &amp; Data Engineering, Architecture &amp; Design, Development, DevOps, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/en/headerimage/generatedHeaderImage-1795686850225.jpg&quot; /&gt;&lt;p&gt;Cloudflare has published Kitesurf, its Rust-and-WebAssembly browser engine for AI agents, on GitHub under Apache 2.0, three months after promising to. The engine s</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Article: Cost and Latency Budgets for Mobile AI Features: What Runs On-Device and What You Pay For</Title>
+    <ExtractedTags>Large language models, Android, User Experience, Mobile, Performance, iOS, API, Architecture &amp; Design, Development, article</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/articles/mobile-ai-cost-latency-budgets/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/mobile-ai-cost-latency-budgets/en/headerimage/mobile-ai-cost-latency-budgets-header-1795602642335.jpg&quot; /&gt;&lt;p&gt;The mobile industry spent a decade treating serving cost as a rounding error and engagement as the metric that matters. With metered AI inference APIs,</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work</Title>
+    <ExtractedTags>Open Source, AWS, Rust, AI Harness, Development, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;AWS’s Strands team has open-sourced Strands Factory, a reference architecture for a software factory built on the Strands Harness and Harness SDK. Arron Bailiss and Murat Kaan Meral describe it as an autonomous agent sys</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Kubernetes Blog</Source>
+    <Title>Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;I work on latency-sensitive AI inference services, where understanding why
+requests slow down matters. CPU utilization is one of the first things I check
+when investigating performance issues. But it doesn't tell me whether workloads
+are waiting for CPU time.&lt;/p&gt;
+&lt;p&gt;That distinction made me inter</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>Bayesian VECM for Long-Term Brand Effects, Explained and Stress-Tested</Title>
+    <ExtractedTags>Data Science, Marketing Analytics, Bayesian Statistics, Econometrics, Editor's Picks, Marketing Mix Modeling</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/bayesian-vecm-for-long-term-brand-effects-explained-and-stress-tested/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;The model ties awareness and consideration to base sales, and simulations also test data length, effect size, and which MMM baseline to feed it.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/bayesian-vecm-for-long-term-brand-effects-explained-and-stress-tested/&quot;&gt;Bayesian VECM for Long-T</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>A More Accurate AI Video Detector Missed Twice as Many Audio Fakes</Title>
+    <ExtractedTags>Computer Vision, Model Evaluation, Deepfake Detection, Artificial Intelligence, Python, AI Evaluation</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/a-more-accurate-ai-video-detector-missed-twice-as-many-audio-fakes/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;On the balanced 1,000-clip test, the older model wins once a missed fake costs over three units, but a one-in-five forgery mix flips the choice.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/a-more-accurate-ai-video-detector-missed-twice-as-many-audio-fakes/&quot;&gt;A More Accurate AI Video De</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>Enterprise RAG Advent Calendar: 24 Days to Shape a Perfect Pipeline</Title>
+    <ExtractedTags>LLM Applications, Large Language Models, Document Ai, Enterprise Ai, Agentic Ai, LLM Engineering, Rag</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/enterprise-rag-advent-calendar-24-days-to-shape-a-perfect-pipeline/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;A 24-day calendar for AI engineers covering parsing, retrieval, validated generation, and controlled agents, starting with the case for keyword search.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/enterprise-rag-advent-calendar-24-days-to-shape-a-perfect-pipeline/&quot;&gt;Enterprise RAG Adven</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>New Relic Blog</Source>
+    <Title>How we cut Claude Code costs by 71% with OpenTelemetry and New Relic</Title>
+    <ExtractedTags>AI Monitoring, Expert Observability, OpenTelemetry</ExtractedTags>
+    <ReferenceURL>https://newrelic.com/blog/observability/how-we-cut-claude-code-costs-by-71-with-opentelemetry-and-newrelic</ReferenceURL>
+    <SummaryPayload>Learn how we used OpenTelemetry and New Relic to monitor Claude Code across our engineering org and cut cost per million tokens by 71% as usage grew.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>New Relic Blog</Source>
+    <Title>re:Invent—Announcing the next frontier of New Relic + AWS AI and SAP innovations</Title>
+    <ExtractedTags>Partnerships, Integrations, AWS</ExtractedTags>
+    <ReferenceURL>https://newrelic.com/blog/news/reinvent-announcing-the-next-frontier-of-new-relic-aws-ai-and-sap-innovations</ReferenceURL>
+    <SummaryPayload>Discover New Relic’s latest AWS integrations: Preflight for Kiro IDE, Autopilot for AWS DevOps Agent, and Observability for SAP Solutions—Cloud Edition.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>New Relic Blog</Source>
+    <Title>Accelerate SAP Modernization on AWS with New Relic Observability</Title>
+    <ExtractedTags>SAP Monitoring</ExtractedTags>
+    <ReferenceURL>https://newrelic.com/blog/observability/new-relic-observability-sap-cloud-edition-ga</ReferenceURL>
+    <SummaryPayload>New Relic Observability for SAP Cloud Edition Is Generally Available.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>New Relic Blog</Source>
+    <Title>Introducing New Relic AI playground and datasets</Title>
+    <ExtractedTags>Product News, Observability</ExtractedTags>
+    <ReferenceURL>https://newrelic.com/blog/news/introducing-new-relic-ai-playground-and-datasets</ReferenceURL>
+    <SummaryPayload>urn live traces into test suites and A/B test prompts across LLMs with New Relic AI Playground and AI Datasets.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Istio Blog</Source>
+    <Title>ISTIO-SECURITY-2026-010</Title>
+    <ExtractedTags>CVE</ExtractedTags>
+    <ReferenceURL>https://istio.io/latest/news/security/istio-security-2026-010/</ReferenceURL>
+    <SummaryPayload>&lt;table&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th colspan=&quot;2&quot;&gt;Disclosure Details&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;td&gt;CVE(s)&lt;/td&gt;
+            &lt;td&gt;
+            &lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td&gt;CVSS Impact Score&lt;/td&gt;</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Istio Blog</Source>
+    <Title>Announcing Istio 1.32.1</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://istio.io/latest/news/releases/1.32.x/announcing-1.32.1/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;This release contains security fixes and bug fixes to improve robustness. This release note describes what&amp;rsquo;s different between Istio 1.32.0 and 1.32.1.&lt;/p&gt;</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Istio Blog</Source>
+    <Title>Announcing Istio 1.31.5</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://istio.io/latest/news/releases/1.31.x/announcing-1.31.5/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;This release contains security fixes and bug fixes to improve robustness. This release note describes what&amp;rsquo;s different between Istio 1.31.4 and 1.31.5.&lt;/p&gt;</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Istio Blog</Source>
+    <Title>Announcing Istio 1.30.9</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://istio.io/latest/news/releases/1.30.x/announcing-1.30.9/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;This release contains security fixes and bug fixes to improve robustness. This release note describes what&amp;rsquo;s different between Istio 1.30.8 and 1.30.9.&lt;/p&gt;</SummaryPayload>
+  </TrendItem>
 </MarketIngestion>
