@@ -197398,4 +197398,47 @@ Abstract: Embodied navigation requires grounded spatial reasoning to reach seman
     <SummaryPayload>arXiv:2612.01625v2 Announce Type: replace-cross 
 Abstract: Large language models (LLMs) trained on chain of thoughts (CoT) of simpler problems often struggle with harder problems that require extrapolating familiar reasoning steps to longer horizons. We analyze how Transformers use an increasingly l</SummaryPayload>
   </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Monitor AWS Quick and Kiro usage and adoption across your organization</Title>
+    <ExtractedTags>Advanced (300), AWS Quick, Kiro, Technical How-to</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/</ReferenceURL>
+    <SummaryPayload>AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Meta Engineering</Source>
+    <Title>Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling</Title>
+    <ExtractedTags>Data Infrastructure, ML Applications, Production Engineering</ExtractedTags>
+    <ReferenceURL>https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large langua</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm</Title>
+    <ExtractedTags>Algorithms, Infrastructure, Distributed Systems, Fault Tolerance, Cloud Computing, Architecture &amp; Design, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/quepaxa-consensus-algorithm/en/headerimage/generatedHeaderImage-1794930446597.jpg&quot; /&gt;&lt;p&gt;Cloudflare has introduced QuePaxa, a novel consensus algorithm designed to maintain progress without relying on a stable leader. Unlike traditional leader-based approa</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Firefox 159 Enables CSS Scroll-Driven Animations, Completing Baseline Support Across Major Browsers</Title>
+    <ExtractedTags>Firefox, CSS, Animation, Web Development, Web Browser, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/firefox-159-scroll-animations/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/firefox-159-scroll-animations/en/headerimage/generatedHeaderImage-1796381098592.jpg&quot; /&gt;&lt;p&gt;Firefox 159, released 27 October 2026, enables CSS scroll-driven animations by default. The feature is now supported in all major browsers and has reached Baseline.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags</Title>
+    <ExtractedTags>Architecture, Piranha Cloud, Software Engineering, Uber, Continuous Integration, Refactoring, Automated testing, Static Analysis, Model Context Protocol (MCP), AI coding agents, Feature Toggle, Development, Architecture &amp; Design, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/en/headerimage/generatedHeaderImage-1795671592871.jpg&quot; /&gt;&lt;p&gt;Uber's AutoClean system has removed more than 16,000 stale feature flags and over 1 million lines of code across its monorepositories. The workflow combines AI agents,</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>Build a PDF Chatbot for Your Website with Gradio and Hugging Face ZeroGPU</Title>
+    <ExtractedTags>LLM Applications, Web App Development, Ai Infrastructure, Chatbot Design, Gradio, Rag</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/build-a-pdf-chatbot-for-your-website-with-gradio-and-hugging-face-zerogpu/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Retrieval-augmented generation with MiniLM embeddings and no vector database answers visitor questions about hours and services from a business PDF.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/build-a-pdf-chatbot-for-your-website-with-gradio-and-hugging-face-zerogpu/&quot;&gt;Build a PDF Chat</SummaryPayload>
+  </TrendItem>
 </MarketIngestion>
