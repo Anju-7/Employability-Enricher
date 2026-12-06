@@ -197441,4 +197441,41 @@ Abstract: Large language models (LLMs) trained on chain of thoughts (CoT) of sim
     <SummaryPayload>&lt;p&gt;Retrieval-augmented generation with MiniLM embeddings and no vector database answers visitor questions about hours and services from a business PDF.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/build-a-pdf-chatbot-for-your-website-with-gradio-and-hugging-face-zerogpu/&quot;&gt;Build a PDF Chat</SummaryPayload>
   </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local</Title>
+    <ExtractedTags>Cloud, Sovereignty, Cloud Computing, Microsoft, Microsoft Azure, Azure, Architecture &amp; Design, Development, DevOps, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/azure-local-sovereign-ignite/en/headerimage/generatedHeaderImage-1795966675814.jpg&quot; /&gt;&lt;p&gt;At Ignite 2026 Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Google Open-Sources ABFS to Accelerate Development in Large Git Repositories</Title>
+    <ExtractedTags>git, Open Source, AI coding agents, Continuous Integration, Google, Development, Architecture &amp; Design, DevOps, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/google-abfs-large-git-repos/en/headerimage/google-adk-java-1-0-1796468730920.jpeg&quot; /&gt;&lt;p&gt;Recently released on GitHub, Google ABFS (Another Build File Service) aims to accelerate development on large Git repositories by reducing checkout and build times. Or</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>Why Softmax Classifiers Never Say &quot;None&quot; Until You Train on No-Answer Cases</Title>
+    <ExtractedTags>Deep Learning, Decision Models, Classifcation Models, Energy Based Models, NLP, Machine Learning</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;An ablation on 7,537 cases shows a plain softmax with a threshold falls to 61% right decisions, while models trained on no-answer cases reach about 69%.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/&quot;&gt;Why Softmax</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>Why Robust PCA Needs More Than Covariance: A 0.25° Error Flips the Line</Title>
+    <ExtractedTags>Machine Learning, Dimensionality Reduction, Pca, Statistics, Uncertainty Quantification, Python</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/why-robust-pca-needs-more-than-covariance-a-025-error-flips-the-line/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Using a 2026 arXiv paper on infinity-Wasserstein PCA, two sensor batches show mean absolute distance, not just variance, decides the worst-case fit.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/why-robust-pca-needs-more-than-covariance-a-025-error-flips-the-line/&quot;&gt;Why Robust PCA Needs</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Martin Fowler</Source>
+    <Title>Fragments: December  5</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://martinfowler.com/fragments/2026-12-05.html</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently express</SummaryPayload>
+  </TrendItem>
 </MarketIngestion>

@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T06:01:45.286258",
-  "total_historical_records": 24796,
+  "generated_at": "2026-12-06T05:50:52.350828",
+  "total_historical_records": 24801,
   "top_sources": {
     "ArXiv AI": 12822,
     "ArXiv LG": 8782,
     "ArXiv ML": 1735,
-    "InfoQ": 492,
+    "InfoQ": 494,
     "AWS Machine Learning": 324,
-    "Towards Data Science": 284,
+    "Towards Data Science": 286,
     "New Relic Blog": 77,
     "Stack Overflow Blog": 76,
     "AWS Architecture": 63,
@@ -27,11 +27,11 @@
     "cs.CY": 458,
     "cs.IR": 456,
     "cs.HC": 455,
-    "news": 382,
+    "news": 384,
     "stat.ME": 374
   },
   "keyword_occurrences": {
-    "ai": 13037,
+    "ai": 13040,
     "llm": 3719,
     "security": 292,
     "cloud": 237,

@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<MarketIngestion date="2026-12-05" record_count="50" status="SUCCESS">
+<MarketIngestion date="2026-12-06" record_count="44" status="SUCCESS">
   <TrendItem>
     <Source>AWS Machine Learning</Source>
     <Title>Monitor AWS Quick and Kiro usage and adoption across your organization</Title>
@@ -8,11 +8,18 @@
     <SummaryPayload>AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>AWS Machine Learning</Source>
-    <Title>Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI</Title>
-    <ExtractedTags>Advanced (300), Amazon SageMaker, Amazon SageMaker AI, Europe, Generative AI*, Industries, Responsible AI, Technical How-to, Fine Tuning, Generative AI, MLOps</ExtractedTags>
-    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/</ReferenceURL>
-    <SummaryPayload>In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.</SummaryPayload>
+    <Source>Meta Engineering</Source>
+    <Title>Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling</Title>
+    <ExtractedTags>Data Infrastructure, ML Applications, Production Engineering</ExtractedTags>
+    <ReferenceURL>https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large langua</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Meta Engineering</Source>
+    <Title>Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L</Title>
+    <ExtractedTags>ML Applications, Networking &amp; Traffic, Security &amp; Privacy</ExtractedTags>
+    <ReferenceURL>https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fraction of the data</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Stack Overflow Blog</Source>
@@ -50,20 +57,6 @@
     <SummaryPayload>Recorded at WeAreDevelopers, Ryan chats with Momentic’s Jeff An, Qodo’s Itamar Friedman, and Zerops’ Francesco Ciulla about building custom software factories to verify code you didn’t write, why fighting AI-generated bugs and code decay actually requires more AI, and whether models can ever develop</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Meta Engineering</Source>
-    <Title>Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling</Title>
-    <ExtractedTags>Data Infrastructure, ML Applications, Production Engineering</ExtractedTags>
-    <ReferenceURL>https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large langua</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Meta Engineering</Source>
-    <Title>Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L</Title>
-    <ExtractedTags>ML Applications, Networking &amp; Traffic, Security &amp; Privacy</ExtractedTags>
-    <ReferenceURL>https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fraction of the data</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
     <Source>Kubernetes Blog</Source>
     <Title>Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention</Title>
     <ExtractedTags>General Tech</ExtractedTags>
@@ -76,29 +69,43 @@ are waiting for CPU time.&lt;/p&gt;
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
+    <Title>Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local</Title>
+    <ExtractedTags>Cloud, Sovereignty, Cloud Computing, Microsoft, Microsoft Azure, Azure, Architecture &amp; Design, Development, DevOps, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/azure-local-sovereign-ignite/en/headerimage/generatedHeaderImage-1795966675814.jpg&quot; /&gt;&lt;p&gt;At Ignite 2026 Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its </SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Google Open-Sources ABFS to Accelerate Development in Large Git Repositories</Title>
+    <ExtractedTags>git, Open Source, AI coding agents, Continuous Integration, Google, Development, Architecture &amp; Design, DevOps, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/google-abfs-large-git-repos/en/headerimage/google-adk-java-1-0-1796468730920.jpeg&quot; /&gt;&lt;p&gt;Recently released on GitHub, Google ABFS (Another Build File Service) aims to accelerate development on large Git repositories by reducing checkout and build times. Or</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
     <Title>Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm</Title>
-    <ExtractedTags>Algorithms, Infrastructure, Distributed Systems, Fault Tolerance, Cloud Computing, Architecture &amp; Design, Development, news</ExtractedTags>
+    <ExtractedTags>Cloud Computing, Fault Tolerance, Algorithms, Distributed Systems, Infrastructure, Architecture &amp; Design, Development, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/quepaxa-consensus-algorithm/en/headerimage/generatedHeaderImage-1794930446597.jpg&quot; /&gt;&lt;p&gt;Cloudflare has introduced QuePaxa, a novel consensus algorithm designed to maintain progress without relying on a stable leader. Unlike traditional leader-based approa</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Firefox 159 Enables CSS Scroll-Driven Animations, Completing Baseline Support Across Major Browsers</Title>
-    <ExtractedTags>Firefox, CSS, Animation, Web Development, Web Browser, Development, news</ExtractedTags>
+    <ExtractedTags>Web Browser, Animation, CSS, Web Development, Firefox, Development, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/firefox-159-scroll-animations/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/firefox-159-scroll-animations/en/headerimage/generatedHeaderImage-1796381098592.jpg&quot; /&gt;&lt;p&gt;Firefox 159, released 27 October 2026, enables CSS scroll-driven animations by default. The feature is now supported in all major browsers and has reached Baseline. </SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags</Title>
-    <ExtractedTags>Architecture, Piranha Cloud, Software Engineering, Uber, Continuous Integration, Refactoring, Automated testing, Static Analysis, Model Context Protocol (MCP), AI coding agents, Feature Toggle, Development, Architecture &amp; Design, news</ExtractedTags>
+    <ExtractedTags>Automated testing, Static Analysis, Uber, Refactoring, Software Engineering, Piranha Cloud, AI coding agents, Continuous Integration, Architecture, Feature Toggle, Model Context Protocol (MCP), Architecture &amp; Design, Development, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/en/headerimage/generatedHeaderImage-1795671592871.jpg&quot; /&gt;&lt;p&gt;Uber's AutoClean system has removed more than 16,000 stale feature flags and over 1 million lines of code across its monorepositories. The workflow combines AI agents,</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development</Title>
-    <ExtractedTags>Software Testing, A/B Testing, Continuous Integration, Integration Testing, AI Development, Continuous Delivery, DevOps, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ExtractedTags>A/B Testing, Integration Testing, Continuous Delivery, Software Testing, Continuous Integration, AI Development, AI, ML &amp; Data Engineering, DevOps, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/circleci-ai-testing/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/circleci-ai-testing/en/headerimage/generatedHeaderImage-1795533154450.jpg&quot; /&gt;&lt;p&gt;CircleCI is expanding its Smarter Testing capabilities to help engineering teams reduce CI/CD pipeline times and compute costs as AI coding agents increase the volume of code </SummaryPayload>
   </TrendItem>
@@ -112,42 +119,42 @@ are waiting for CPU time.&lt;/p&gt;
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Presentation: The Hidden Power of Boring Problems</Title>
-    <ExtractedTags>Architecture, Transcripts, Adoption, QCon London 2026, Staff Plus, Careers, Strategy, Leadership, Development, Architecture &amp; Design, Culture &amp; Methods, presentation</ExtractedTags>
+    <ExtractedTags>Strategy, QCon London 2026, Adoption, Leadership, Architecture, Transcripts, Careers, Staff Plus, Culture &amp; Methods, Architecture &amp; Design, Development, presentation</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/presentations/engineering-career-compounding-fundamentals/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/presentations/engineering-career-compounding-fundamentals/en/mediumimage/yinka-omole-medium-1793800767217.jpg&quot; /&gt;&lt;p&gt;Yinka Omole discusses why predictions of programming's demise miss the mark. Drawing lessons from Postgres, WhatsApp, and Netscape, he explains how seni</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ</Title>
-    <ExtractedTags>Azure, Microsoft Azure, Cloud, Postgres, Database, DevOps, Development, Architecture &amp; Design, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ExtractedTags>Cloud, Database, Postgres, Azure, Microsoft Azure, AI, ML &amp; Data Engineering, Architecture &amp; Design, Development, DevOps, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/en/headerimage/generatedHeaderImage-1795956570083.jpg&quot; /&gt;&lt;p&gt;Microsoft has made Azure HorizonDB, its PostgreSQL-compatible database with disaggregated compute and storage, generally available in 13 regions, a year after its Ig</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Devframe: a Framework-Neutral Foundation for Pluggable DevTools</Title>
-    <ExtractedTags>Developer Experience, Web Development, JavaScript, Development, news</ExtractedTags>
+    <ExtractedTags>Web Development, JavaScript, Developer Experience, Development, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/devframe-dev-tools/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/devframe-dev-tools/en/headerimage/generatedHeaderImage-1796320000139.jpg&quot; /&gt;&lt;p&gt;Anthony Fu has introduced Devframe, a framework-neutral foundation for defining a devtool once and delivering it through adapters such as a CLI, Vite DevTools plugin, MCP serve</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines</Title>
-    <ExtractedTags>Virtual Machines, Digital Ocean, Agents, Large language models, AI Security, DevOps, Development, Architecture &amp; Design, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ExtractedTags>Large language models, Agents, Virtual Machines, AI Security, Digital Ocean, AI, ML &amp; Data Engineering, Architecture &amp; Design, Development, DevOps, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/digitalocean-microvms/en/headerimage/aws-reliability-dns-1796299624508.jpg&quot; /&gt;&lt;p&gt;DigitalOcean MicroVMs, now generally available, provide fast, isolated, on-demand virtual machines designed for AI agents, coding platforms, and other workloads requiring sec</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Looks Good to Me: Why Judging AI Output Takes Knowledge of Your Own</Title>
-    <ExtractedTags>Deep Learning, learning, Creativity, GOTO Conference, Keynote, Large language models, Artificial Intelligence, Culture &amp; Methods, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ExtractedTags>Large language models, Keynote, Creativity, learning, Deep Learning, Artificial Intelligence, GOTO Conference, AI, ML &amp; Data Engineering, Culture &amp; Methods, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/judging-ai-output/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/judging-ai-output/en/headerimage/header-1796111957196.jpg&quot; /&gt;&lt;p&gt;Critical thinking about AI output depends on strong long-term memory links; offloading something to generative AI builds no links. Grokking, where an AI neural network trained well past memor</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent</Title>
-    <ExtractedTags>AI Assisted Coding, Automated testing, Web Development, Test Automation, Development, AI, ML &amp; Data Engineering, article</ExtractedTags>
+    <ExtractedTags>Web Development, Automated testing, AI Assisted Coding, Test Automation, AI, ML &amp; Data Engineering, Development, article</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/articles/scoring-ai-test-automation/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/scoring-ai-test-automation/en/headerimage/scoring-ai-test-automation-header-1796049719828.jpg&quot; /&gt;&lt;p&gt;PRISM scores AI test automation across three dimensions - reliability (timing), perception (engaging the right control) and intent (verdict matching outcome) -</SummaryPayload>
   </TrendItem>
@@ -161,30 +168,25 @@ are waiting for CPU time.&lt;/p&gt;
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Datadog State of Java Report</Title>
-    <ExtractedTags>Observability, Java, DevOps, Architecture &amp; Design, news</ExtractedTags>
+    <ExtractedTags>Java, Observability, Architecture &amp; Design, DevOps, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/datadog-java-report-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;Datadog, a leading observability company, has released a detailed report on the state of the Java ecosystem. The report is based on directly observed data about how Java is actually being used. This makes it far more acc</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>e2e: Runs Agent Test Steps through Your Own Claude Code or Codex Login over ACP</Title>
-    <ExtractedTags>Claude, Automated testing, Web Testing Environment, Web Development, Testing, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/e2e-agent-tests/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/e2e-agent-tests/en/headerimage/generatedHeaderImage-1796216550846.jpg&quot; /&gt;&lt;p&gt;e2e, the open-source agentic testing framework formerly called TesterArmy, released version 0.23. It lets developers run agent-driven test steps through existing Claude Code or Co</SummaryPayload>
+    <Source>Towards Data Science</Source>
+    <Title>Why Softmax Classifiers Never Say &quot;None&quot; Until You Train on No-Answer Cases</Title>
+    <ExtractedTags>Deep Learning, Decision Models, Classifcation Models, Energy Based Models, NLP, Machine Learning</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;An ablation on 7,537 cases shows a plain softmax with a threshold falls to 61% right decisions, while models trained on no-answer cases reach about 69%.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/&quot;&gt;Why Softmax </SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Uber Redesigns Ads Marketplace with Modular Architecture and Isolated Fleets</Title>
-    <ExtractedTags>Architecture, Distributed Systems, Platform Engineering, Advertising, Real-Time Data, Uber, Orchestration, Microservices, Marketing, Development, Architecture &amp; Design, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/uber-generalized-ads-marketplace/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/uber-generalized-ads-marketplace/en/headerimage/generatedHeaderImage-1795668995541.jpg&quot; /&gt;&lt;p&gt;Uber has redesigned its ads marketplace for formats, supply sources, and buying models across Eats, Rider, and offsite channels. The architecture separates supply</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Netflix Tech Blog</Source>
-    <Title>How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet</Title>
-    <ExtractedTags>generative-ai, image-processing, machine-learning, computer-vision, media</ExtractedTags>
-    <ReferenceURL>https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;&lt;a href=&quot;https://www.isikdogan.com/&quot;&gt;&lt;em&gt;Leo Isikdogan&lt;/em&gt;&lt;/a&gt;&lt;em&gt;, Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul Debevec&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Image quality is often reduced to one number:</SummaryPayload>
+    <Source>Towards Data Science</Source>
+    <Title>Why Robust PCA Needs More Than Covariance: A 0.25° Error Flips the Line</Title>
+    <ExtractedTags>Machine Learning, Dimensionality Reduction, Pca, Statistics, Uncertainty Quantification, Python</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/why-robust-pca-needs-more-than-covariance-a-025-error-flips-the-line/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Using a 2026 arXiv paper on infinity-Wasserstein PCA, two sensor batches show mean absolute distance, not just variance, decides the worst-case fit.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/why-robust-pca-needs-more-than-covariance-a-025-error-flips-the-line/&quot;&gt;Why Robust PCA Needs </SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Towards Data Science</Source>
@@ -251,28 +253,11 @@ are waiting for CPU time.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/ab-testing-explained-three-methods-one-082-point-retention-drop/&quot;&gt;A/B Testing Explained: Three M</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Towards Data Science</Source>
-    <Title>Superposition vs. Clean Neurons Tested in a 40-Neuron Toy Model</Title>
-    <ExtractedTags>Deep Learning, Interpretability, Superposition, Neural Networks, Ai Safety, Machine Learning</ExtractedTags>
-    <ReferenceURL>https://towardsdatascience.com/superposition-vs-clean-neurons-tested-in-a-40-neuron-toy-model/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;Across three synthetic worlds, the same 40-neuron absolute-value network grouped related features below chance, at chance, or at 2.2 times chance.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/superposition-vs-clean-neurons-tested-in-a-40-neuron-toy-model/&quot;&gt;Superposition vs. Clean Neuro</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Towards Data Science</Source>
-    <Title>Why a Weekday Average Beat SARIMAX on Buckethead’s Wikipedia Traffic</Title>
-    <ExtractedTags>Machine Learning, Foundation Models, Python, Editor's Picks, Time Series Forecasting</ExtractedTags>
-    <ReferenceURL>https://towardsdatascience.com/why-a-weekday-average-beat-sarimax-on-bucketheads-wikipedia-traffic/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;After SARIMAX systematically overpredicted traffic and LightGBM corrections offered little improvement, TimesFM 2.5 and Chronos-2 outperformed the weekday baseline.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/why-a-weekday-average-beat-sarimax-on-bucketheads-wikipedia-traffic/&quot;&gt;Why a </SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Towards Data Science</Source>
-    <Title>GPT-6.2 Sol vs. Gemini 4 Neon for Coding in Codex and Antigravity</Title>
-    <ExtractedTags>Large Language Models, Artificial Intelligence, LLM Agents, Agentic Ai, Generative Ai, Llm</ExtractedTags>
-    <ReferenceURL>https://towardsdatascience.com/gpt-62-sol-vs-gemini-4-neon-for-coding-in-codex-and-antigravity/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;Google's SWE-sweep put Neon at 39% in Antigravity and Sol at 8.3% in Codex, and two hands-on builds show how each harness shapes the model.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/gpt-62-sol-vs-gemini-4-neon-for-coding-in-codex-and-antigravity/&quot;&gt;GPT-6.2 Sol vs. Gemini 4 Neon for C</SummaryPayload>
+    <Source>Martin Fowler</Source>
+    <Title>Fragments: December  5</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://martinfowler.com/fragments/2026-12-05.html</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently express</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>New Relic Blog</Source>
@@ -308,34 +293,6 @@ are waiting for CPU time.&lt;/p&gt;
     <ExtractedTags>Product News, Observability</ExtractedTags>
     <ReferenceURL>https://newrelic.com/blog/news/introducing-new-relic-ai-playground-and-datasets</ReferenceURL>
     <SummaryPayload>urn live traces into test suites and A/B test prompts across LLMs with New Relic AI Playground and AI Datasets.</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>New Relic Blog</Source>
-    <Title>What is New Relic Compute? A Five-Minute Guide</Title>
-    <ExtractedTags>Alerts, Improve Operational Efficiency, Observability, Instrumentation</ExtractedTags>
-    <ReferenceURL>https://newrelic.com/blog/observability/what-is-new-relic-compute</ReferenceURL>
-    <SummaryPayload>Learn what New Relic Compute is, what a CCU measures, what uses Compute, and where to see your usage before the invoice arrives.</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>New Relic Blog</Source>
-    <Title>Leadership Spotlight: Hein Hellemons, CRO</Title>
-    <ExtractedTags>Events, Culture</ExtractedTags>
-    <ReferenceURL>https://newrelic.com/blog/news/leadership-spotlight-hein-hellemons-cro</ReferenceURL>
-    <SummaryPayload>New Relic CRO Hein Hellemons shares how to build a customer-obsessed GTM engine, win in the AI era, and foster a global sales culture built on trust.</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>New Relic Blog</Source>
-    <Title>Introducing New Relic Hybrid Telemetry for Go</Title>
-    <ExtractedTags>APM</ExtractedTags>
-    <ReferenceURL>https://newrelic.com/blog/news/introducing-new-relic-hybrid-telemetry-for-go</ReferenceURL>
-    <SummaryPayload>Combine OpenTelemetry spans with New Relic APM in three lines of Go code using nrotelhybrid, without changing existing transport pipelines.</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>New Relic Blog</Source>
-    <Title>Find and fix hidden data loss in your OpenTelemetry Collector</Title>
-    <ExtractedTags>Operational Efficiency, APM, OpenTelemetry</ExtractedTags>
-    <ReferenceURL>https://newrelic.com/blog/apm/find-and-fix-hidden-data-loss-in-your-opentelemetry-collector</ReferenceURL>
-    <SummaryPayload>Your OpenTelemetry Collector can turn data away while error rates read 0%. Learn to spot it, find the cause, and fix it with Collector Observability.</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Istio Blog</Source>
