@@ -197478,4 +197478,34 @@ Abstract: Large language models (LLMs) trained on chain of thoughts (CoT) of sim
     <ReferenceURL>https://martinfowler.com/fragments/2026-12-05.html</ReferenceURL>
     <SummaryPayload>&lt;p&gt;I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently express</SummaryPayload>
   </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights</Title>
+    <ExtractedTags>Generative AI, Amazon RDS, Cloud, Serverless, AWS, EC2, Cloud Computing, AI, ML &amp; Data Engineering, Architecture &amp; Design, DevOps, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/aws-reinvent-2026-highlights/en/headerimage/generatedHeaderImage-1796584375670.jpg&quot; /&gt;&lt;p&gt;The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing</Title>
+    <ExtractedTags>Open Source, Postgres, OpenTelemetry, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/datadog-pg-proxy/en/headerimage/generatedHeaderImage-1796577278394.jpg&quot; /&gt;&lt;p&gt;Datadog has open-sourced PG Proxy, a PostgreSQL proxy and transaction-level connection pooler in Go. This tool enables platform teams to manage connection pooling, routing, and d</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS</Title>
+    <ExtractedTags>MLOps, LLM Inference, Optimizaiton, Agentic Ai, Editor's Picks, Gpu Computing</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Memory caps and client priorities let Qwen3.8-27B run beside a ViT training job on four L40S GPUs: 1.8× slower first tokens, 12.9% less training throughput.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/&quot;&gt;Co-Locate LLM</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>A Practitioner's Guide to 6 Enterprise AI Architecture Patterns</Title>
+    <ExtractedTags>Artificial Intelligence, Enterprise Ai, Ai Architecture, Model Context Protocol, Software Architecture, Llmops</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Built for platform teams moving past POCs: how LiteLLM failover, MCP tool catalogs, and OPA Rego rules keep agents portable and auditable.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/&quot;&gt;A Practitioner's Guide to 6 Enterpris</SummaryPayload>
+  </TrendItem>
 </MarketIngestion>

@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<MarketIngestion date="2026-12-06" record_count="44" status="SUCCESS">
+<MarketIngestion date="2026-12-07" record_count="37" status="SUCCESS">
   <TrendItem>
     <Source>AWS Machine Learning</Source>
     <Title>Monitor AWS Quick and Kiro usage and adoption across your organization</Title>
@@ -22,57 +22,25 @@
     <SummaryPayload>&lt;p&gt;We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fraction of the data</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Stack Overflow Blog</Source>
-    <Title>Escaping the &quot;large language molasses&quot; of the agentic web</Title>
-    <ExtractedTags>podcast, se-tech, se-stackoverflow, agentic-ai, ai, semantic-web</ExtractedTags>
-    <ReferenceURL>https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/</ReferenceURL>
-    <SummaryPayload>Ryan chats with Dr. Robert “Bobby” Blumofe, CTO at Akamai, about preventing the agentic web from slowing down into large language molasses; why distributing inference across the core, edge, and device requires more than just GPUs; and why we need to design agentic experiences that don&amp;#x27;t trap hu</SummaryPayload>
+    <Source>InfoQ</Source>
+    <Title>AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights</Title>
+    <ExtractedTags>Generative AI, Amazon RDS, Cloud, Serverless, AWS, EC2, Cloud Computing, AI, ML &amp; Data Engineering, Architecture &amp; Design, DevOps, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/aws-reinvent-2026-highlights/en/headerimage/generatedHeaderImage-1796584375670.jpg&quot; /&gt;&lt;p&gt;The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS </SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Stack Overflow Blog</Source>
-    <Title>Making an AI agent cite a source for every claim</Title>
-    <ExtractedTags>cc-by-sa, contributed, ai</ExtractedTags>
-    <ReferenceURL>https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/</ReferenceURL>
-    <SummaryPayload/>
-  </TrendItem>
-  <TrendItem>
-    <Source>Stack Overflow Blog</Source>
-    <Title>Closing the knowledge loop</Title>
-    <ExtractedTags>release</ExtractedTags>
-    <ReferenceURL>https://stackoverflow.blog/2026/12/02/closing-the-knowledge-loop/</ReferenceURL>
-    <SummaryPayload>Check out the new features and capabilities now available in Stack Internal and Stack Internal Community. Try Stack Internal for free by visiting stackinternal.com.</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Stack Overflow Blog</Source>
-    <Title>Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation</Title>
-    <ExtractedTags>leaders-of-code, podcast, business, ai, engineering-leadership, software-engineering, platform-engineering, metrics</ExtractedTags>
-    <ReferenceURL>https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/</ReferenceURL>
-    <SummaryPayload>Stack Overflow Director of Platform Engineering Peter O’Connor sits down with Sagnik Nandy, CTO at Docusign. They dive into how engineering leaders can cut through AI hype with a relentless &amp;quot;so what?&amp;quot; mindset, why PR counts are a flawed metric in the age of AI-assisted coding, and why the </SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Stack Overflow Blog</Source>
-    <Title>How can you trust your code when you didn’t write it?</Title>
-    <ExtractedTags>podcast, se-tech, se-stackoverflow, ai, agentic-ai, code-quality, code-review</ExtractedTags>
-    <ReferenceURL>https://stackoverflow.blog/2026/12/01/trust-your-code-when-you-didn-t-write-it/</ReferenceURL>
-    <SummaryPayload>Recorded at WeAreDevelopers, Ryan chats with Momentic’s Jeff An, Qodo’s Itamar Friedman, and Zerops’ Francesco Ciulla about building custom software factories to verify code you didn’t write, why fighting AI-generated bugs and code decay actually requires more AI, and whether models can ever develop</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Kubernetes Blog</Source>
-    <Title>Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention</Title>
-    <ExtractedTags>General Tech</ExtractedTags>
-    <ReferenceURL>https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;I work on latency-sensitive AI inference services, where understanding why
-requests slow down matters. CPU utilization is one of the first things I check
-when investigating performance issues. But it doesn't tell me whether workloads
-are waiting for CPU time.&lt;/p&gt;
-&lt;p&gt;That distinction made me inter</SummaryPayload>
+    <Source>InfoQ</Source>
+    <Title>Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing</Title>
+    <ExtractedTags>Open Source, Postgres, OpenTelemetry, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/datadog-pg-proxy/en/headerimage/generatedHeaderImage-1796577278394.jpg&quot; /&gt;&lt;p&gt;Datadog has open-sourced PG Proxy, a PostgreSQL proxy and transaction-level connection pooler in Go. This tool enables platform teams to manage connection pooling, routing, and d</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local</Title>
     <ExtractedTags>Cloud, Sovereignty, Cloud Computing, Microsoft, Microsoft Azure, Azure, Architecture &amp; Design, Development, DevOps, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/azure-local-sovereign-ignite/en/headerimage/generatedHeaderImage-1795966675814.jpg&quot; /&gt;&lt;p&gt;At Ignite 2026 Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its </SummaryPayload>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/azure-local-sovereign-ignite/en/headerimage/generatedHeaderImage-1795966675814.jpg&quot; /&gt;&lt;p&gt;At Ignite 2026, Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
@@ -86,7 +54,7 @@ are waiting for CPU time.&lt;/p&gt;
     <Title>Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm</Title>
     <ExtractedTags>Cloud Computing, Fault Tolerance, Algorithms, Distributed Systems, Infrastructure, Architecture &amp; Design, Development, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/quepaxa-consensus-algorithm/en/headerimage/generatedHeaderImage-1794930446597.jpg&quot; /&gt;&lt;p&gt;Cloudflare has introduced QuePaxa, a novel consensus algorithm designed to maintain progress without relying on a stable leader. Unlike traditional leader-based approa</SummaryPayload>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/quepaxa-consensus-algorithm/en/headerimage/generatedHeaderImage-1794930446597.jpg&quot; /&gt;&lt;p&gt;Cloudflare has adopted QuePaxa, a novel consensus algorithm designed to maintain progress without relying on a stable leader. Unlike traditional leader-based approache</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
@@ -119,14 +87,14 @@ are waiting for CPU time.&lt;/p&gt;
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Presentation: The Hidden Power of Boring Problems</Title>
-    <ExtractedTags>Strategy, QCon London 2026, Adoption, Leadership, Architecture, Transcripts, Careers, Staff Plus, Culture &amp; Methods, Architecture &amp; Design, Development, presentation</ExtractedTags>
+    <ExtractedTags>Strategy, QCon London 2026, Adoption, Leadership, Transcripts, Architecture, Careers, Staff Plus, Culture &amp; Methods, Architecture &amp; Design, Development, presentation</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/presentations/engineering-career-compounding-fundamentals/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/presentations/engineering-career-compounding-fundamentals/en/mediumimage/yinka-omole-medium-1793800767217.jpg&quot; /&gt;&lt;p&gt;Yinka Omole discusses why predictions of programming's demise miss the mark. Drawing lessons from Postgres, WhatsApp, and Netscape, he explains how seni</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
-    <Title>Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ</Title>
-    <ExtractedTags>Cloud, Database, Postgres, Azure, Microsoft Azure, AI, ML &amp; Data Engineering, Architecture &amp; Design, Development, DevOps, news</ExtractedTags>
+    <Title>Azure HorizonDB Reaches General Availability with Vector Search and AI Functions inside PostgreSQ</Title>
+    <ExtractedTags>Database, Cloud, Postgres, Microsoft Azure, Azure, AI, ML &amp; Data Engineering, Architecture &amp; Design, Development, DevOps, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/en/headerimage/generatedHeaderImage-1795956570083.jpg&quot; /&gt;&lt;p&gt;Microsoft has made Azure HorizonDB, its PostgreSQL-compatible database with disaggregated compute and storage, generally available in 13 regions, a year after its Ig</SummaryPayload>
   </TrendItem>
@@ -159,18 +127,55 @@ are waiting for CPU time.&lt;/p&gt;
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/scoring-ai-test-automation/en/headerimage/scoring-ai-test-automation-header-1796049719828.jpg&quot; /&gt;&lt;p&gt;PRISM scores AI test automation across three dimensions - reliability (timing), perception (engaging the right control) and intent (verdict matching outcome) -</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>AWS Context Goes Generally Available with Free Shared Graphs for Business Agents</Title>
-    <ExtractedTags>AWS, Agents, AI, ML &amp; Data Engineering, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/aws-context-ga/en/headerimage/generatedHeaderImage-1796232010020.jpg&quot; /&gt;&lt;p&gt;AWS has made AWS Context generally available, a service that builds a shared context graph of how an organization’s data, terms, and rules relate so agents can query that map inste</SummaryPayload>
+    <Source>Stack Overflow Blog</Source>
+    <Title>Escaping the &quot;large language molasses&quot; of the agentic web</Title>
+    <ExtractedTags>podcast, se-tech, se-stackoverflow, agentic-ai, ai, semantic-web</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/</ReferenceURL>
+    <SummaryPayload>Ryan chats with Dr. Robert “Bobby” Blumofe, CTO at Akamai, about preventing the agentic web from slowing down into large language molasses; why distributing inference across the core, edge, and device requires more than just GPUs; and why we need to design agentic experiences that don&amp;#x27;t trap hu</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Datadog State of Java Report</Title>
-    <ExtractedTags>Java, Observability, Architecture &amp; Design, DevOps, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/datadog-java-report-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;Datadog, a leading observability company, has released a detailed report on the state of the Java ecosystem. The report is based on directly observed data about how Java is actually being used. This makes it far more acc</SummaryPayload>
+    <Source>Stack Overflow Blog</Source>
+    <Title>Making an AI agent cite a source for every claim</Title>
+    <ExtractedTags>cc-by-sa, contributed, ai</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/</ReferenceURL>
+    <SummaryPayload/>
+  </TrendItem>
+  <TrendItem>
+    <Source>Stack Overflow Blog</Source>
+    <Title>Closing the knowledge loop</Title>
+    <ExtractedTags>release</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/02/closing-the-knowledge-loop/</ReferenceURL>
+    <SummaryPayload>Check out the new features and capabilities now available in Stack Internal and Stack Internal Community. Try Stack Internal for free by visiting stackinternal.com.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Stack Overflow Blog</Source>
+    <Title>Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation</Title>
+    <ExtractedTags>leaders-of-code, podcast, business, ai, engineering-leadership, software-engineering, platform-engineering, metrics</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/</ReferenceURL>
+    <SummaryPayload>Stack Overflow Director of Platform Engineering Peter O’Connor sits down with Sagnik Nandy, CTO at Docusign. They dive into how engineering leaders can cut through AI hype with a relentless &amp;quot;so what?&amp;quot; mindset, why PR counts are a flawed metric in the age of AI-assisted coding, and why the </SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Martin Fowler</Source>
+    <Title>Fragments: December  5</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://martinfowler.com/fragments/2026-12-05.html</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently express</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS</Title>
+    <ExtractedTags>MLOps, LLM Inference, Optimizaiton, Agentic Ai, Editor's Picks, Gpu Computing</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Memory caps and client priorities let Qwen3.8-27B run beside a ViT training job on four L40S GPUs: 1.8× slower first tokens, 12.9% less training throughput.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/&quot;&gt;Co-Locate LLM </SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>A Practitioner's Guide to 6 Enterprise AI Architecture Patterns</Title>
+    <ExtractedTags>Artificial Intelligence, Enterprise Ai, Ai Architecture, Model Context Protocol, Software Architecture, Llmops</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Built for platform teams moving past POCs: how LiteLLM failover, MCP tool catalogs, and OPA Rego rules keep agents portable and auditable.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/&quot;&gt;A Practitioner's Guide to 6 Enterpris</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Towards Data Science</Source>
@@ -235,64 +240,6 @@ are waiting for CPU time.&lt;/p&gt;
     <ReferenceURL>https://towardsdatascience.com/a-more-accurate-ai-video-detector-missed-twice-as-many-audio-fakes/</ReferenceURL>
     <SummaryPayload>&lt;p&gt;On the balanced 1,000-clip test, the older model wins once a missed fake costs over three units, but a one-in-five forgery mix flips the choice.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/a-more-accurate-ai-video-detector-missed-twice-as-many-audio-fakes/&quot;&gt;A More Accurate AI Video De</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Towards Data Science</Source>
-    <Title>Enterprise RAG Advent Calendar: 24 Days to Shape a Perfect Pipeline</Title>
-    <ExtractedTags>LLM Applications, Large Language Models, Document Ai, Enterprise Ai, Agentic Ai, LLM Engineering, Rag</ExtractedTags>
-    <ReferenceURL>https://towardsdatascience.com/enterprise-rag-advent-calendar-24-days-to-shape-a-perfect-pipeline/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;A 24-day calendar for AI engineers covering parsing, retrieval, validated generation, and controlled agents, starting with the case for keyword search.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/enterprise-rag-advent-calendar-24-days-to-shape-a-perfect-pipeline/&quot;&gt;Enterprise RAG Adven</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Towards Data Science</Source>
-    <Title>A/B Testing Explained: Three Methods, One 0.82-Point Retention Drop</Title>
-    <ExtractedTags>Data Science, A B Testing, Mathematical Analysis, Python, Statistical Analysis</ExtractedTags>
-    <ReferenceURL>https://towardsdatascience.com/ab-testing-explained-three-methods-one-082-point-retention-drop/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;A step-by-step Python case study on synthetic Cookie Cats data, from an SRM check and outlier removal to bootstrap intervals and power analysis.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/ab-testing-explained-three-methods-one-082-point-retention-drop/&quot;&gt;A/B Testing Explained: Three M</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Martin Fowler</Source>
-    <Title>Fragments: December  5</Title>
-    <ExtractedTags>General Tech</ExtractedTags>
-    <ReferenceURL>https://martinfowler.com/fragments/2026-12-05.html</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently express</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>New Relic Blog</Source>
-    <Title>How we cut Claude Code costs by 71% with OpenTelemetry and New Relic</Title>
-    <ExtractedTags>AI Monitoring, Expert Observability, OpenTelemetry</ExtractedTags>
-    <ReferenceURL>https://newrelic.com/blog/observability/how-we-cut-claude-code-costs-by-71-with-opentelemetry-and-newrelic</ReferenceURL>
-    <SummaryPayload>Learn how we used OpenTelemetry and New Relic to monitor Claude Code across our engineering org and cut cost per million tokens by 71% as usage grew.</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>New Relic Blog</Source>
-    <Title>re:Invent—Announcing the next frontier of New Relic + AWS AI and SAP innovations</Title>
-    <ExtractedTags>Partnerships, Integrations, AWS</ExtractedTags>
-    <ReferenceURL>https://newrelic.com/blog/news/reinvent-announcing-the-next-frontier-of-new-relic-aws-ai-and-sap-innovations</ReferenceURL>
-    <SummaryPayload>Discover New Relic’s latest AWS integrations: Preflight for Kiro IDE, Autopilot for AWS DevOps Agent, and Observability for SAP Solutions—Cloud Edition.</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>New Relic Blog</Source>
-    <Title>Accelerate SAP Modernization on AWS with New Relic Observability</Title>
-    <ExtractedTags>SAP Monitoring</ExtractedTags>
-    <ReferenceURL>https://newrelic.com/blog/observability/new-relic-observability-sap-cloud-edition-ga</ReferenceURL>
-    <SummaryPayload>New Relic Observability for SAP Cloud Edition Is Generally Available.</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>New Relic Blog</Source>
-    <Title>Manage observability as code with Terraform</Title>
-    <ExtractedTags>Observability, Infrastructure, Integrations, Operational Efficiency, DevOps</ExtractedTags>
-    <ReferenceURL>https://newrelic.com/blog/observability/observability-as-code-terraform</ReferenceURL>
-    <SummaryPayload>Hand-built dashboards and alerts drift apart as teams grow. Learn how to manage observability as code with Terraform for review, consistency, and recovery.</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>New Relic Blog</Source>
-    <Title>Introducing New Relic AI playground and datasets</Title>
-    <ExtractedTags>Product News, Observability</ExtractedTags>
-    <ReferenceURL>https://newrelic.com/blog/news/introducing-new-relic-ai-playground-and-datasets</ReferenceURL>
-    <SummaryPayload>urn live traces into test suites and A/B test prompts across LLMs with New Relic AI Playground and AI Datasets.</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Istio Blog</Source>
