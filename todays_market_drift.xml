@@ -1,11 +1,200 @@
 <?xml version="1.0" ?>
-<MarketIngestion date="2026-12-07" record_count="37" status="SUCCESS">
+<MarketIngestion date="2026-12-08" record_count="63" status="SUCCESS">
+  <TrendItem>
+    <Source>AWS Architecture</Source>
+    <Title>How IBM automated IAM access key governance at enterprise scale</Title>
+    <ExtractedTags>Advanced (300), AWS Identity and Access Management (IAM), Technical How-to</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/</ReferenceURL>
+    <SummaryPayload>IBM's Hyperscaler Center of Excellence built an automated IAM access key governance lifecycle that brought compliance from 49.3% to 100% across more than 200 AWS accounts in 26 days, with over half of non-compliant keys rotated voluntarily before enforcement. Learn the four-pillar architecture and h</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Architecture</Source>
+    <Title>How Bajaj General Insurance achieved sub-second log search with Amazon OpenSearch Service</Title>
+    <ExtractedTags>Amazon OpenSearch Service, Customer Solutions</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/architecture/how-bajaj-general-insurance-achieved-sub-second-log-search-with-amazon-opensearch-service/</ReferenceURL>
+    <SummaryPayload>Bajaj General Insurance modernized its centralized observability platform with Amazon OpenSearch Service, moving off a 15 TB PostgreSQL backend. Learn how tiered storage, Amazon ElastiCache for Redis, and OpenSearch Dashboards cut log search from tens of seconds to milliseconds and gave every engine</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Architecture</Source>
+    <Title>How Meltwater boosted Elasticsearch performance with AWS Graviton4</Title>
+    <ExtractedTags>Amazon EC2, Customer Solutions, Graviton</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/</ReferenceURL>
+    <SummaryPayload>Meltwater migrated the warm tier of its 300+ node Elasticsearch cluster from Intel I3en to AWS Graviton4-based Amazon EC2 I8ge instances, achieving more than 2x performance with fewer nodes, lower cost, and zero code changes. Learn the migration approach, results, and lessons for large-scale JVM wor</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Architecture</Source>
+    <Title>The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI</Title>
+    <ExtractedTags>Advanced (300), AWS Local Zones, Technical How-to</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/</ReferenceURL>
+    <SummaryPayload>Regulated industries in Türkiye must keep PII in-country, yet frontier AI models run only in nearby Regions. The Istanbul Bridge Pattern uses an AWS Local Zone as a PII firewall: it detects, tokenizes, and stores PII locally, sending only sanitized payloads to Amazon Bedrock in Frankfurt over AWS Pr</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Architecture</Source>
+    <Title>Retire your Kafka consumer loop with Amazon MSK and AWS Lambda</Title>
+    <ExtractedTags>Advanced (300), Amazon Managed Streaming for Apache Kafka (Amazon MSK), AWS Lambda, Technical How-to</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/</ReferenceURL>
+    <SummaryPayload>Migrating a hand-built Kafka consumer loop to Amazon MSK and AWS Lambda moves polling, work claiming, retries, and dead-lettering from code you operate into configuration you set. This post shows which pieces become managed and which stay yours, plus three event source mapping behaviors that are eas</SummaryPayload>
+  </TrendItem>
   <TrendItem>
     <Source>AWS Machine Learning</Source>
-    <Title>Monitor AWS Quick and Kiro usage and adoption across your organization</Title>
-    <ExtractedTags>Advanced (300), AWS Quick, Kiro, Technical How-to</ExtractedTags>
-    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/</ReferenceURL>
-    <SummaryPayload>AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.</SummaryPayload>
+    <Title>Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio</Title>
+    <ExtractedTags>Amazon SageMaker HyperPod, Amazon SageMaker Studio, Announcements, Foundational (100)</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/</ReferenceURL>
+    <SummaryPayload>Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kub</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache</Title>
+    <ExtractedTags>Amazon Bedrock AgentCore, Amazon ElastiCache, Expert (400), Technical How-to</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/</ReferenceURL>
+    <SummaryPayload>Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and serves every follow-</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Unify multi-service authentication for AI agents with AgentCore Gateway</Title>
+    <ExtractedTags>Advanced (300), Amazon Bedrock AgentCore, Technical How-to</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/</ReferenceURL>
+    <SummaryPayload>If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>How Commonwealth Bank of Australia built agentic data lineage</Title>
+    <ExtractedTags>Advanced (300), Amazon Bedrock AgentCore, Amazon Neptune Analytics, Customer Solutions</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/</ReferenceURL>
+    <SummaryPayload>Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cu</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Phoenix AWS Quick User Group gets hands-on with agentic AI</Title>
+    <ExtractedTags>Announcements, AWS Quick, Foundational (100)</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/</ReferenceURL>
+    <SummaryPayload>The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. This post recaps the day and shows how to find or s</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Bring dashboards, datasets, and agents into one AWS Quick conversation</Title>
+    <ExtractedTags>AWS Quick, Intermediate (200), Technical How-to</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/</ReferenceURL>
+    <SummaryPayload>Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer. This post shows an architecture that brings dashboards, datasets, and agents into one AWS Quick conversation, using MCP and Amazon Bedrock AgentCore so the right</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Migrate your Microsoft Copilot agents to AWS Quick</Title>
+    <ExtractedTags>AWS Quick, Foundational (100), Technical How-to</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/</ReferenceURL>
+    <SummaryPayload>If you have built agents in Microsoft Copilot, that investment doesn't have to be stranded when you move to AWS Quick. This post shows how to use the Agent To Quick Skill workflow to adapt a Copilot agent for AWS Quick: choosing a skill or an agent, capturing the source configuration, remapping know</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore</Title>
+    <ExtractedTags>Advanced (300), Amazon Bedrock AgentCore, Technical How-to</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/</ReferenceURL>
+    <SummaryPayload>Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway. With Policy in AgentCore and native Amazon Bedrock Guardrails, you evaluate requests and tool outputs at the gateway boundary and block harmful content before it reaches your agent, without adding </SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Best practices for reducing image summarization costs with prompt engineering strategies</Title>
+    <ExtractedTags>Advanced (300), Best Practices</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/</ReferenceURL>
+    <SummaryPayload>These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-judge evaluation framework for validating quality improvements in vision-language pi</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Governed AI at scale: How CNX built Dwight on Amazon Bedrock</Title>
+    <ExtractedTags>Amazon Bedrock, Customer Solutions, Intermediate (200)</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/</ReferenceURL>
+    <SummaryPayload>CNX Resources built governed enterprise AI on Amazon Bedrock with AWS Partner Pariveda. Its first workload, an assistant called Dwight, answers plain-language questions across 76 TB of documents and a Snowflake data lake with citations, while content stays inside CNX's own environment. See the three</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>How to use prompt caching for LLMs on Amazon SageMaker AI</Title>
+    <ExtractedTags>Advanced (300), Amazon SageMaker AI, Technical How-to</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/</ReferenceURL>
+    <SummaryPayload>Prompt caching is a property of the inference engine, not only a managed-API feature. This post shows how to turn on SGLang prefix caching for open-weight LLMs on Amazon SageMaker AI, and measures the time-to-first-token, throughput, and cost savings on real-time endpoints.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore</Title>
+    <ExtractedTags>Amazon Bedrock, Amazon Bedrock AgentCore, Customer Solutions, Intermediate (200)</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/</ReferenceURL>
+    <SummaryPayload>Nasuni built AI Activate to give AI agents governed, permission-aware access to petabytes of enterprise file data. It uses Amazon Bedrock AgentCore to host Model Context Protocol (MCP) servers that enforce each file's existing permissions before results are returned, with no data duplication and no </SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Optimize biomedical database agents on AgentCore with reinforcement learning</Title>
+    <ExtractedTags>Advanced (300), Amazon Bedrock AgentCore, Technical How-to</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/</ReferenceURL>
+    <SummaryPayload>AWS and Phylo used Amazon Bedrock AgentCore and the AgentCore RL Toolkit to train two biomedical database agents with reinforcement learning, then exposed them as MCP tools for frontier agents. Reinforcement learning raised accuracy from 47.8% to 73.2%, and delegating database tasks cut frontier-mod</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Agentic OS: How AWS Quick runs and coordinates agents</Title>
+    <ExtractedTags>AWS Quick, Intermediate (200), Thought Leadership</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/</ReferenceURL>
+    <SummaryPayload>AWS Quick runs its agents on an agentic OS: a deterministic coordinator over isolated workers and durable, append-only event-log sessions that keep long-running agents alive, crash-tolerant, and coordinated. This post walks through how it works, from the coordinator to deep research, and how we open</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Foundation first: an agentic approach to foundation model development</Title>
+    <ExtractedTags>Best Practices, Intermediate (200)</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/</ReferenceURL>
+    <SummaryPayload>Learn an agentic approach to foundation model development that begins with the system around the model instead of the model itself. Combine an existing model with your data, tools, and guardrails, prove business value quickly, and train a custom model only when your evaluations show the system can't</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Build a governed generative AI inference solution on Amazon Bedrock</Title>
+    <ExtractedTags>Advanced (300), Amazon Bedrock, Technical How-to</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/</ReferenceURL>
+    <SummaryPayload>Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client. This post deploys a governed inference sample so supported clients share one sign-in, one IAM policy, and optional per-user quotas</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Scale your existing agent CLI with AWS Batch and Amazon Bedrock</Title>
+    <ExtractedTags>Advanced (300), Amazon Bedrock, AWS Batch, Technical How-to</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/</ReferenceURL>
+    <SummaryPayload>You built an agent CLI that works on a single item. This post shows how to run it unchanged across thousands of items by wrapping it in a container and running one container per work item on AWS Batch with AWS Fargate, using Amazon Bedrock for model access, with fault isolation, per-item cost accoun</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>How Telia scales team-owned AI agents on Amazon Bedrock AgentCore</Title>
+    <ExtractedTags>Amazon Bedrock AgentCore, Customer Solutions, Intermediate (200)</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/</ReferenceURL>
+    <SummaryPayload>Fewer than half of enterprise AI pilots reach production. Telia Play took the opposite route: each team builds and owns the agent for its domain, behind a shared orchestration layer, with identity verified at every hop and a human on every write. The first agent cut support effort by close to 90%. S</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore</Title>
+    <ExtractedTags>Amazon Bedrock, Amazon Bedrock AgentCore, Customer Solutions, Intermediate (200)</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/</ReferenceURL>
+    <SummaryPayload>Carbon Arc, a data-infrastructure startup, used Amazon Bedrock AgentCore to turn pipeline onboarding from a median of 59 days of hand-written code into a single automated run of about two and a half hours. Engineers now review and approve the results instead of building every pipeline by hand.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Cross-agent semantic memory with Amazon Bedrock AgentCore</Title>
+    <ExtractedTags>Amazon Bedrock AgentCore, Intermediate (200), Technical How-to</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/</ReferenceURL>
+    <SummaryPayload>Learn how to architect cross-agent semantic memory with Amazon Bedrock AgentCore so your Sales, Support, and Recommendations agents share one continuously learning memory store without custom sync code. This post covers creating shared memory, ingesting events, retrieving cross-agent context, namesp</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Netflix Tech Blog</Source>
+    <Title>To Catch an Uplift: Measuring the Impact of Ads on Netflix</Title>
+    <ExtractedTags>surveys, causal-inference, advertising, experimentation, data-science</ExtractedTags>
+    <ReferenceURL>https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;&lt;em&gt;By &lt;/em&gt;&lt;a href=&quot;https://www.linkedin.com/in/colintgray/&quot;&gt;&lt;em&gt;Colin Gray&lt;/em&gt;&lt;/a&gt;&lt;em&gt;, &lt;/em&gt;&lt;a href=&quot;https://www.linkedin.com/in/qianwei-shen-a6889320/&quot;&gt;&lt;em&gt;Qianwei Shen&lt;/em&gt;&lt;/a&gt;&lt;em&gt;, &lt;/em&gt;&lt;a href=&quot;https://www.linkedin.com/in/yan278/&quot;&gt;&lt;em&gt;Yan Yang&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;Opening Scene&lt;/h3&gt;&lt;p&gt;The Netf</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Meta Engineering</Source>
+    <Title>Meta Is Contributing Velox to the Linux Foundation</Title>
+    <ExtractedTags>Culture, Data Infrastructure, Open Source</ExtractedTags>
+    <ReferenceURL>https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Today, we’re announcing that Velox, Meta’s open-source unified execution engine, is being released to the Linux Foundation. Under the Linux Foundation, Velox will have the resources and neutrality required to continue fostering its open source community, and advocating for its long-term developme</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Meta Engineering</Source>
+    <Title>From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta</Title>
+    <ExtractedTags>ML Applications</ExtractedTags>
+    <ReferenceURL>https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers engineers to scale inference optimization faster and more efficiently. In its first four months, ASEA contributed to about</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Meta Engineering</Source>
@@ -15,116 +204,32 @@
     <SummaryPayload>&lt;p&gt;Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large langua</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Meta Engineering</Source>
-    <Title>Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L</Title>
-    <ExtractedTags>ML Applications, Networking &amp; Traffic, Security &amp; Privacy</ExtractedTags>
-    <ReferenceURL>https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fraction of the data</SummaryPayload>
+    <Source>Stack Overflow Blog</Source>
+    <Title>The real economics of AI inference</Title>
+    <ExtractedTags>podcast, se-tech, se-stackoverflow, ai, agentic-ai</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/</ReferenceURL>
+    <SummaryPayload>Ryan chats with Dan Fu, Senior Vice President of Research at Together AI, about why running AI day-to-day costs so much more than building it in the first place, how servers divide up the work of reading prompts and writing answers, and how smart shortcuts—like shrinking data, guessing upcoming word</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights</Title>
-    <ExtractedTags>Generative AI, Amazon RDS, Cloud, Serverless, AWS, EC2, Cloud Computing, AI, ML &amp; Data Engineering, Architecture &amp; Design, DevOps, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/aws-reinvent-2026-highlights/en/headerimage/generatedHeaderImage-1796584375670.jpg&quot; /&gt;&lt;p&gt;The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS </SummaryPayload>
+    <Source>Stack Overflow Blog</Source>
+    <Title>Why git blame is not enough to trace a production bug</Title>
+    <ExtractedTags>cc-by-sa, contributed, building-software</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/</ReferenceURL>
+    <SummaryPayload/>
   </TrendItem>
   <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing</Title>
-    <ExtractedTags>Open Source, Postgres, OpenTelemetry, AI, ML &amp; Data Engineering, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/datadog-pg-proxy/en/headerimage/generatedHeaderImage-1796577278394.jpg&quot; /&gt;&lt;p&gt;Datadog has open-sourced PG Proxy, a PostgreSQL proxy and transaction-level connection pooler in Go. This tool enables platform teams to manage connection pooling, routing, and d</SummaryPayload>
+    <Source>Stack Overflow Blog</Source>
+    <Title>AI won't replace project managers, but it is reshaping how work gets done</Title>
+    <ExtractedTags>ai, cc-by-sa, se-tech, se-stackoverflow</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/</ReferenceURL>
+    <SummaryPayload>Your friendly neighborhood TPM is evolving from a Gantt chart warrior to an AI-augmented systems architect.</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local</Title>
-    <ExtractedTags>Cloud, Sovereignty, Cloud Computing, Microsoft, Microsoft Azure, Azure, Architecture &amp; Design, Development, DevOps, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/azure-local-sovereign-ignite/en/headerimage/generatedHeaderImage-1795966675814.jpg&quot; /&gt;&lt;p&gt;At Ignite 2026, Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Google Open-Sources ABFS to Accelerate Development in Large Git Repositories</Title>
-    <ExtractedTags>git, Open Source, AI coding agents, Continuous Integration, Google, Development, Architecture &amp; Design, DevOps, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/google-abfs-large-git-repos/en/headerimage/google-adk-java-1-0-1796468730920.jpeg&quot; /&gt;&lt;p&gt;Recently released on GitHub, Google ABFS (Another Build File Service) aims to accelerate development on large Git repositories by reducing checkout and build times. Or</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm</Title>
-    <ExtractedTags>Cloud Computing, Fault Tolerance, Algorithms, Distributed Systems, Infrastructure, Architecture &amp; Design, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/quepaxa-consensus-algorithm/en/headerimage/generatedHeaderImage-1794930446597.jpg&quot; /&gt;&lt;p&gt;Cloudflare has adopted QuePaxa, a novel consensus algorithm designed to maintain progress without relying on a stable leader. Unlike traditional leader-based approache</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Firefox 159 Enables CSS Scroll-Driven Animations, Completing Baseline Support Across Major Browsers</Title>
-    <ExtractedTags>Web Browser, Animation, CSS, Web Development, Firefox, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/firefox-159-scroll-animations/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/firefox-159-scroll-animations/en/headerimage/generatedHeaderImage-1796381098592.jpg&quot; /&gt;&lt;p&gt;Firefox 159, released 27 October 2026, enables CSS scroll-driven animations by default. The feature is now supported in all major browsers and has reached Baseline. </SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags</Title>
-    <ExtractedTags>Automated testing, Static Analysis, Uber, Refactoring, Software Engineering, Piranha Cloud, AI coding agents, Continuous Integration, Architecture, Feature Toggle, Model Context Protocol (MCP), Architecture &amp; Design, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/en/headerimage/generatedHeaderImage-1795671592871.jpg&quot; /&gt;&lt;p&gt;Uber's AutoClean system has removed more than 16,000 stale feature flags and over 1 million lines of code across its monorepositories. The workflow combines AI agents,</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development</Title>
-    <ExtractedTags>A/B Testing, Integration Testing, Continuous Delivery, Software Testing, Continuous Integration, AI Development, AI, ML &amp; Data Engineering, DevOps, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/circleci-ai-testing/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/circleci-ai-testing/en/headerimage/generatedHeaderImage-1795533154450.jpg&quot; /&gt;&lt;p&gt;CircleCI is expanding its Smarter Testing capabilities to help engineering teams reduce CI/CD pipeline times and compute costs as AI coding agents increase the volume of code </SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents</Title>
-    <ExtractedTags>AWS, Agents, AI coding agents, Artificial Intelligence, AI, ML &amp; Data Engineering, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/aws-greenlight-agents/en/headerimage/generatedHeaderImage-1796312480405.jpg&quot; /&gt;&lt;p&gt;AWS has put Greenlight into preview, a service that drafts agent rules from documents and traces, checks them with automated reasoning, and enforces approved policies outsid</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Presentation: The Hidden Power of Boring Problems</Title>
-    <ExtractedTags>Strategy, QCon London 2026, Adoption, Leadership, Transcripts, Architecture, Careers, Staff Plus, Culture &amp; Methods, Architecture &amp; Design, Development, presentation</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/presentations/engineering-career-compounding-fundamentals/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/presentations/engineering-career-compounding-fundamentals/en/mediumimage/yinka-omole-medium-1793800767217.jpg&quot; /&gt;&lt;p&gt;Yinka Omole discusses why predictions of programming's demise miss the mark. Drawing lessons from Postgres, WhatsApp, and Netscape, he explains how seni</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Azure HorizonDB Reaches General Availability with Vector Search and AI Functions inside PostgreSQ</Title>
-    <ExtractedTags>Database, Cloud, Postgres, Microsoft Azure, Azure, AI, ML &amp; Data Engineering, Architecture &amp; Design, Development, DevOps, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/en/headerimage/generatedHeaderImage-1795956570083.jpg&quot; /&gt;&lt;p&gt;Microsoft has made Azure HorizonDB, its PostgreSQL-compatible database with disaggregated compute and storage, generally available in 13 regions, a year after its Ig</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Devframe: a Framework-Neutral Foundation for Pluggable DevTools</Title>
-    <ExtractedTags>Web Development, JavaScript, Developer Experience, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/devframe-dev-tools/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/devframe-dev-tools/en/headerimage/generatedHeaderImage-1796320000139.jpg&quot; /&gt;&lt;p&gt;Anthony Fu has introduced Devframe, a framework-neutral foundation for defining a devtool once and delivering it through adapters such as a CLI, Vite DevTools plugin, MCP serve</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines</Title>
-    <ExtractedTags>Large language models, Agents, Virtual Machines, AI Security, Digital Ocean, AI, ML &amp; Data Engineering, Architecture &amp; Design, Development, DevOps, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/digitalocean-microvms/en/headerimage/aws-reliability-dns-1796299624508.jpg&quot; /&gt;&lt;p&gt;DigitalOcean MicroVMs, now generally available, provide fast, isolated, on-demand virtual machines designed for AI agents, coding platforms, and other workloads requiring sec</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Looks Good to Me: Why Judging AI Output Takes Knowledge of Your Own</Title>
-    <ExtractedTags>Large language models, Keynote, Creativity, learning, Deep Learning, Artificial Intelligence, GOTO Conference, AI, ML &amp; Data Engineering, Culture &amp; Methods, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/judging-ai-output/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/judging-ai-output/en/headerimage/header-1796111957196.jpg&quot; /&gt;&lt;p&gt;Critical thinking about AI output depends on strong long-term memory links; offloading something to generative AI builds no links. Grokking, where an AI neural network trained well past memor</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent</Title>
-    <ExtractedTags>Web Development, Automated testing, AI Assisted Coding, Test Automation, AI, ML &amp; Data Engineering, Development, article</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/articles/scoring-ai-test-automation/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/scoring-ai-test-automation/en/headerimage/scoring-ai-test-automation-header-1796049719828.jpg&quot; /&gt;&lt;p&gt;PRISM scores AI test automation across three dimensions - reliability (timing), perception (engaging the right control) and intent (verdict matching outcome) -</SummaryPayload>
+    <Source>Stack Overflow Blog</Source>
+    <Title>Why Most Tabletop Exercises Fail, and What an AI Version Has to Get Right</Title>
+    <ExtractedTags>cc-by-sa, contributed, ai</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/</ReferenceURL>
+    <SummaryPayload/>
   </TrendItem>
   <TrendItem>
     <Source>Stack Overflow Blog</Source>
@@ -141,25 +246,132 @@
     <SummaryPayload/>
   </TrendItem>
   <TrendItem>
-    <Source>Stack Overflow Blog</Source>
-    <Title>Closing the knowledge loop</Title>
-    <ExtractedTags>release</ExtractedTags>
-    <ReferenceURL>https://stackoverflow.blog/2026/12/02/closing-the-knowledge-loop/</ReferenceURL>
-    <SummaryPayload>Check out the new features and capabilities now available in Stack Internal and Stack Internal Community. Try Stack Internal for free by visiting stackinternal.com.</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Stack Overflow Blog</Source>
-    <Title>Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation</Title>
-    <ExtractedTags>leaders-of-code, podcast, business, ai, engineering-leadership, software-engineering, platform-engineering, metrics</ExtractedTags>
-    <ReferenceURL>https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/</ReferenceURL>
-    <SummaryPayload>Stack Overflow Director of Platform Engineering Peter O’Connor sits down with Sagnik Nandy, CTO at Docusign. They dive into how engineering leaders can cut through AI hype with a relentless &amp;quot;so what?&amp;quot; mindset, why PR counts are a flawed metric in the age of AI-assisted coding, and why the </SummaryPayload>
-  </TrendItem>
-  <TrendItem>
     <Source>Martin Fowler</Source>
     <Title>Fragments: December  5</Title>
     <ExtractedTags>General Tech</ExtractedTags>
     <ReferenceURL>https://martinfowler.com/fragments/2026-12-05.html</ReferenceURL>
     <SummaryPayload>&lt;p&gt;I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently express</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Article: Dependable Decisions from Probabilistic Components: Distributional Guarantees and Sealed Decision Manifests</Title>
+    <ExtractedTags>Agentic AI Architecture, Governance, Distributed Systems, QCon Certification Program, Observability, AI Engineering Certification, AI Architecture, AI, ML &amp; Data Engineering, Architecture &amp; Design, article</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/dependable-ai-sealed-decision-manifests/en/headerimage/dependable-ai-sealed-decision-manifests-header-1796215145601.jpg&quot; /&gt;&lt;p&gt;Probabilistic AI models break traditional deterministic contracts - repeating the same input can yield different outcomes, making bug</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints</Title>
+    <ExtractedTags>Cloud, Model Context Protocol (MCP), Agents, Amazon Web Services, AWS, API Gateway, DevOps, Development, AI, ML &amp; Data Engineering, Architecture &amp; Design, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/aws-api-gateway-api-portal/en/headerimage/generatedHeaderImage-1795974390377.jpg&quot; /&gt;&lt;p&gt;AWS has launched the API Portal in Amazon API Gateway, which builds an organization-wide inventory of APIs behind API Gateway, Application Load Balancer, and CloudFront</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes</Title>
+    <ExtractedTags>Web Development, CSS, Chrome, Google, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/chrome-154-iframe/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/chrome-154-iframe/en/headerimage/generatedHeaderImage-1796657350516.jpg&quot; /&gt;&lt;p&gt;Chrome 154 and Edge 154, stable since 22 September 2026, add native responsive iframes through a frame-sizing CSS property and an opt-in meta tag in the embedded page. Reviewers</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>JEP 546 Lets ZGC Size Its Own Heap in JDK 28, Behind an Opt-In Flag</Title>
+    <ExtractedTags>GarbageCollection, Java, JEP, JDK 28, ZGC, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/jep-546-jdk-28/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/jep-546-jdk-28/en/headerimage/generatedHeaderImage-1796589673429.jpg&quot; /&gt;&lt;p&gt;JEP 546 adds opt-in adaptive heap sizing to ZGC in JDK 28. With -XX:+ZAdaptiveHeapSizing, the collector sizes the heap itself within nearly all of physical memory, tunable via -XX:</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster</Title>
+    <ExtractedTags>JBang, Open Liberty, Java, JHipster, MicroProfile, JDK 28, Apache Camel, JobRunr, Open JDK, JDK 29, Development, Architecture &amp; Design, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/java-news-roundup-nov30-2026/en/headerimage/java-news-roundup-image-1796656908133.jpg&quot; /&gt;&lt;p&gt;This week's Java roundup for November 30th, 2026, features news highlighting: JDK 28 in Rampdown Phase One; the formation of the JDK 29 Expert Group; point release</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate</Title>
+    <ExtractedTags>Marketing, vector databases, Large language models, Advertising, Isolates, Distributed Systems, Retrieval-Augmented Generation, Semantic Web, OpenAI, Lazy Evaluation, ChatGPT, Development, AI, ML &amp; Data Engineering, Architecture &amp; Design, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;OpenAI details ChatGPT Ads, combining a custom LLM orchestrator, semantic retrieval, and a separate auction service to select ads based on conversational context. The architecture separates advertising from response gene</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes</Title>
+    <ExtractedTags>The InfoQ Podcast, Agents, Authentication, Infrastructure, Artificial Intelligence, AI, ML &amp; Data Engineering, podcast</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/podcasts/preventing-credential-leaks-agentic-runtimes/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/podcasts/preventing-credential-leaks-agentic-runtimes/en/smallimage/infoq-podcast-500-1796289215065.jpg&quot; /&gt;&lt;p&gt;In this podcast episode, Ariadne Conill and Kavitha Daula from Edera detail how object capability-based bounded authority (OCAP) simplifies isolation by attac</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Getting Heard When Reporting Bugs to Make an Impact</Title>
+    <ExtractedTags>Social Skills, Collaboration, User Interface, Writing, Bug Triaging, Training / Certification, Testing, Healthcare, Agile, Communication, Agile Conferences, Risk Management, Bugs and Hotfixes, Development, Culture &amp; Methods, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/reporting-bugs-impact/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/reporting-bugs-impact/en/headerimage/header-1796381991430.jpg&quot; /&gt;&lt;p&gt;A glucose app switched between mmol/L and mg/dL without showing the unit. The bug was closed as &quot;works as designed&quot;, and a user then collapsed. A tester's bug is an opinion; works as desi</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys</Title>
+    <ExtractedTags>Cloud, Postgres, Serverless, Web Development, Agents, Amazon Web Services, AWS, DevOps, Development, AI, ML &amp; Data Engineering, Architecture &amp; Design, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/en/headerimage/generatedHeaderImage-1796558753343.jpg&quot; /&gt;&lt;p&gt;AWS has relaunched Amplify as one service bundling web hosting, managed PostgreSQL, authentication, and a PostgREST-compatible Data API on flat monthly plans. Built </SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces</Title>
+    <ExtractedTags>Agent Communication Protocol, Web Development, AI Development, Google, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/google-a2ui-1/en/headerimage/generatedHeaderImage-1796402454925.jpg&quot; /&gt;&lt;p&gt;Google released version 1.0 of A2UI, an open protocol that lets AI agents return interactive interfaces instead of text. It adds bidirectional function calls, mixed component catalo</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights</Title>
+    <ExtractedTags>Cloud, Amazon RDS, Serverless, EC2, Generative AI, AWS, Cloud Computing, DevOps, AI, ML &amp; Data Engineering, Architecture &amp; Design, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/aws-reinvent-2026-highlights/en/headerimage/generatedHeaderImage-1796584375670.jpg&quot; /&gt;&lt;p&gt;The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS </SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing</Title>
+    <ExtractedTags>Open Source, Postgres, OpenTelemetry, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/datadog-pg-proxy/en/headerimage/generatedHeaderImage-1796577278394.jpg&quot; /&gt;&lt;p&gt;Datadog has open-sourced PG Proxy, a PostgreSQL proxy and transaction-level connection pooler in Go. This tool enables platform teams to manage connection pooling, routing, and d</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local</Title>
+    <ExtractedTags>Cloud, Microsoft, Microsoft Azure, Sovereignty, Azure, Cloud Computing, DevOps, Development, Architecture &amp; Design, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/azure-local-sovereign-ignite/en/headerimage/generatedHeaderImage-1795966675814.jpg&quot; /&gt;&lt;p&gt;At Ignite 2026, Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Google Open-Sources ABFS to Accelerate Development in Large Git Repositories</Title>
+    <ExtractedTags>Open Source, AI coding agents, Continuous Integration, git, Google, DevOps, Development, Architecture &amp; Design, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/google-abfs-large-git-repos/en/headerimage/google-adk-java-1-0-1796468730920.jpeg&quot; /&gt;&lt;p&gt;Recently released on GitHub, Google ABFS (Another Build File Service) aims to accelerate development on large Git repositories by reducing checkout and build times. Or</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm</Title>
+    <ExtractedTags>Fault Tolerance, Algorithms, Distributed Systems, Infrastructure, Cloud Computing, Architecture &amp; Design, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/quepaxa-consensus-algorithm/en/headerimage/generatedHeaderImage-1794930446597.jpg&quot; /&gt;&lt;p&gt;Cloudflare has adopted QuePaxa, a novel consensus algorithm designed to maintain progress without relying on a stable leader. Unlike traditional leader-based approache</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>pip vs. Poetry vs. uv, Tested: uv Wins Cached Installs at 6.89 Seconds</Title>
+    <ExtractedTags>Programming, uv, pip, Python Poetry, Data Science, Python</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/pip-vs-poetry-vs-uv-tested-uv-wins-cached-installs-at-689-seconds/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Five runs on Windows 11 with Python 3.12 timed cold installs, cached installs, and lockfile syncs for a NumPy, Pandas, and JupyterLab project.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/pip-vs-poetry-vs-uv-tested-uv-wins-cached-installs-at-689-seconds/&quot;&gt;pip vs. Poetry vs. uv, Tested:</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>Graph Memory for Coding Agents, Explained With a Claude Code Plugin</Title>
+    <ExtractedTags>LLM Applications, Neo4j, Agents, LLM Agents, Agentic Ai, AI coding assistants</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Hooks push file- and command-specific knowledge into context, a Haiku judge retires stale items.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin/&quot;&gt;Graph Memory for Coding Agents, Explained With a Claude Code Plugin&lt;/a&gt; app</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Towards Data Science</Source>
@@ -226,243 +438,17 @@
 &lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/ai-agent-memory-explained-trimming-vs-summarization-with-the-openai-api/&quot;&gt;AI Agent Memory Explained: Trimming vs. Summarizatio</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Towards Data Science</Source>
-    <Title>Bayesian VECM for Long-Term Brand Effects, Explained and Stress-Tested</Title>
-    <ExtractedTags>Data Science, Marketing Analytics, Bayesian Statistics, Econometrics, Editor's Picks, Marketing Mix Modeling</ExtractedTags>
-    <ReferenceURL>https://towardsdatascience.com/bayesian-vecm-for-long-term-brand-effects-explained-and-stress-tested/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;The model ties awareness and consideration to base sales, and simulations also test data length, effect size, and which MMM baseline to feed it.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/bayesian-vecm-for-long-term-brand-effects-explained-and-stress-tested/&quot;&gt;Bayesian VECM for Long-T</SummaryPayload>
+    <Source>New Relic Blog</Source>
+    <Title>Why engineering fundamentals matter more than ever</Title>
+    <ExtractedTags>Accelerate App Modernization</ExtractedTags>
+    <ReferenceURL>https://newrelic.com/blog/ai/why-engineering-fundamentals-matter-more-than-ever</ReferenceURL>
+    <SummaryPayload>Why Engineering Fundamentals Matter More Than Ever:Our Principles for Software Engineering in the AI Era</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Towards Data Science</Source>
-    <Title>A More Accurate AI Video Detector Missed Twice as Many Audio Fakes</Title>
-    <ExtractedTags>Computer Vision, Model Evaluation, Deepfake Detection, Artificial Intelligence, Python, AI Evaluation</ExtractedTags>
-    <ReferenceURL>https://towardsdatascience.com/a-more-accurate-ai-video-detector-missed-twice-as-many-audio-fakes/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;On the balanced 1,000-clip test, the older model wins once a missed fake costs over three units, but a one-in-five forgery mix flips the choice.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/a-more-accurate-ai-video-detector-missed-twice-as-many-audio-fakes/&quot;&gt;A More Accurate AI Video De</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Istio Blog</Source>
-    <Title>ISTIO-SECURITY-2026-010</Title>
-    <ExtractedTags>CVE</ExtractedTags>
-    <ReferenceURL>https://istio.io/latest/news/security/istio-security-2026-010/</ReferenceURL>
-    <SummaryPayload>&lt;table&gt;
-    &lt;thead&gt;
-        &lt;tr&gt;
-            &lt;th colspan=&quot;2&quot;&gt;Disclosure Details&lt;/th&gt;
-        &lt;/tr&gt;
-    &lt;/thead&gt;
-    &lt;tbody&gt;
-        &lt;tr&gt;
-            &lt;td&gt;CVE(s)&lt;/td&gt;
-            &lt;td&gt;
-                
-            &lt;/td&gt;
-        &lt;/tr&gt;
-        &lt;tr&gt;
-            &lt;td&gt;CVSS Impact Score&lt;/td&gt;
-            
-    </SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Istio Blog</Source>
-    <Title>Announcing Istio 1.32.1</Title>
-    <ExtractedTags>General Tech</ExtractedTags>
-    <ReferenceURL>https://istio.io/latest/news/releases/1.32.x/announcing-1.32.1/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;This release contains security fixes and bug fixes to improve robustness. This release note describes what&amp;rsquo;s different between Istio 1.32.0 and 1.32.1.&lt;/p&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
-
-
-
-
-
-
-
-    
-    
-
-    
-    
-
-    
-    
-
-    
-    
-
-    
-    
-
-    
-    
-
-    
-    
-
-    
-    
-
-    
-    
-
-</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Istio Blog</Source>
-    <Title>Announcing Istio 1.31.5</Title>
-    <ExtractedTags>General Tech</ExtractedTags>
-    <ReferenceURL>https://istio.io/latest/news/releases/1.31.x/announcing-1.31.5/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;This release contains security fixes and bug fixes to improve robustness. This release note describes what&amp;rsquo;s different between Istio 1.31.4 and 1.31.5.&lt;/p&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
-
-
-
-
-
-
-
-    
-    
-
-    
-    
-
-    
-    
-
-    
-    
-
-    
-    
-
-    
-    
-
-    
-    
-
-    
-    
-
-    
-    
-
-</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Istio Blog</Source>
-    <Title>Announcing Istio 1.30.9</Title>
-    <ExtractedTags>General Tech</ExtractedTags>
-    <ReferenceURL>https://istio.io/latest/news/releases/1.30.x/announcing-1.30.9/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;This release contains security fixes and bug fixes to improve robustness. This release note describes what&amp;rsquo;s different between Istio 1.30.8 and 1.30.9.&lt;/p&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
-
-
-
-
-
-
-
-    
-    
-
-    
-    
-
-    
-    
-
-    
-    
-
-    
-    
-
-    
-    
-
-    
-    
-
-    
-    
-
-    
-    
-
-</SummaryPayload>
+    <Source>New Relic Blog</Source>
+    <Title>New Relic observability for SAP cloud edition is generally available</Title>
+    <ExtractedTags>SAP Monitoring</ExtractedTags>
+    <ReferenceURL>https://newrelic.com/blog/observability/new-relic-observability-for-sap-cloud-edition-is-generally-available</ReferenceURL>
+    <SummaryPayload>New Relic observability for SAP cloud edition Is generally available</SummaryPayload>
   </TrendItem>
 </MarketIngestion>
