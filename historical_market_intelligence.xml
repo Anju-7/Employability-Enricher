@@ -208195,4 +208195,76 @@ Abstract: Motion Atlas enables zero-shot humanoid control by coupling a promptab
     <SummaryPayload>arXiv:2612.13544v2 Announce Type: replace-cross 
 Abstract: On-policy distillation (OPD) is a crucial part of modern language model post-training, allowing practitioners to combine multiple experts into a single model and to train performant small models by distilling from larger teachers. Yet little</SummaryPayload>
   </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Introducing Claude Managed Agents for Amazon Bedrock (preview)</Title>
+    <ExtractedTags>Amazon Bedrock, Announcements, Intermediate (200)</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/</ReferenceURL>
+    <SummaryPayload>Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk t</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Stack Overflow Blog</Source>
+    <Title>Dispatches from O'Reilly: The interfaces are arriving</Title>
+    <ExtractedTags>oreilly, ai, se-tech, se-stackoverflow</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/</ReferenceURL>
+    <SummaryPayload>What agent interoperability standards change.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Netflix Tech Blog</Source>
+    <Title>Inference in Netflix’s Model Serving: From Classical ML to LLMs</Title>
+    <ExtractedTags>platform-engineering, inference, distributed-systems, machine-learning, model-serving</ExtractedTags>
+    <ReferenceURL>https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;&lt;em&gt;How inference evolved from in-process execution to a unified service built on Triton and the Open Inference Protocol&lt;/em&gt;&lt;/p&gt;&lt;p&gt;By &lt;a href=&quot;https://www.linkedin.com/in/rajatshah/&quot;&gt;Rajat Shah&lt;/a&gt;, &lt;a href=&quot;https://www.linkedin.com/in/fan-yang-a15ba249/&quot;&gt;Fan Yang&lt;/a&gt;, &lt;a href=&quot;https://www.linke</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Cloudsmith Launches AI Skills Registry for Agent Skills Governance</Title>
+    <ExtractedTags>Artifacts &amp; Tools, Registry, AI Security, Artificial Intelligence, DevOps, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg&quot; /&gt;&lt;p&gt;At November KubeCon, Cloudsmith announced an AI Skills registry that hosts, caches, and governs agent skills and Claude plugins as versioned package types. The featur</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation</Title>
+    <ExtractedTags>Envoy, AWS, Load Balancing, Containers, Cloud, Service Mesh, Development, Architecture &amp; Design, DevOps, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/elb-envoy-generally-available/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/elb-envoy-generally-available/en/headerimage/generatedHeaderImage-1796126631654.jpg&quot; /&gt;&lt;p&gt;AWS has made Elastic Load Balancing for Envoy generally available, a load balancer type that runs open-source Envoy on dedicated Nitro-isolated instances in the cust</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>C++26 Draft Reopened Over Contracts Objections, Now Finalized Again</Title>
+    <ExtractedTags>C++26, System Programming, ISO, Programming Languages, Development, Architecture &amp; Design, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/cpp-26-contracts-objections/en/headerimage/cpp-26-feature-complete-1797025941583.jpeg&quot; /&gt;&lt;p&gt;For the first time in C++ history, the C++ 26 draft, finalized last March, lost the national-body ballot and was sent back to theISO committee for further review.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Canva Adds Adaptive Backpressure to Queue Workers to Limit Dependency Overload</Title>
+    <ExtractedTags>AWS, Distributed Systems, Microservices, SDK, Canvas, Fault Tolerance, Queue, Resilience, Concurrency, Development, Architecture &amp; Design, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/canva-worker-backpressure/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;Canva introduced Worker Backpressure, which adjusts queue worker concurrency based on processing failures. Integrated into its shared queue library, it reduces pressure on unhealthy dependencies without an external coord</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More</Title>
+    <ExtractedTags>Java, Quarkus, Cloud-Native, Web Development, Development, Architecture &amp; Design, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/quarkus-4-0/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;The Quarkus team has released Quarkus 4.0, the first major version since 2023. It raises the minimum Java version to 21, moves to Vert.x 5, Netty 4.2, Jackson 3, and Hibernate ORM 8, and introduces Quarkus Data, experime</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products</Title>
+    <ExtractedTags>Machine Learning, Time Series Forecasting, Inventory Management, Supply Chain Management, Data Science, Time Series Analysis</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Three ways to forecast a two-day order's 90th percentile, scored with pinball loss on UCI Online Retail data, with Python to rerun the test.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/&quot;&gt;A One-Day Calendar Shi</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>DuckDB Scales vs. Athena v3 on 316 GB of TPC-DS Parquet, Tested</Title>
+    <ExtractedTags>Data Engineering, Data Analytics, Sql Analytics, Aws Athena, Duckdb, AWS</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;A reproducible PowerShell harness compares the DuckDB-powered Athena preview with Athena v3 on a dedicated 16-DPU reservation across 1,837 Parquet files.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested/&quot;&gt;DuckDB Scales vs. Athen</SummaryPayload>
+  </TrendItem>
 </MarketIngestion>
