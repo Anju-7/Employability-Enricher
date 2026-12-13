@@ -1,33 +1,5 @@
 <?xml version="1.0" ?>
-<MarketIngestion date="2026-12-12" record_count="69" status="SUCCESS">
-  <TrendItem>
-    <Source>AWS Architecture</Source>
-    <Title>How Bajaj General Insurance achieved sub-second log search with Amazon OpenSearch Service</Title>
-    <ExtractedTags>Amazon OpenSearch Service, Customer Solutions</ExtractedTags>
-    <ReferenceURL>https://aws.amazon.com/blogs/architecture/how-bajaj-general-insurance-achieved-sub-second-log-search-with-amazon-opensearch-service/</ReferenceURL>
-    <SummaryPayload>Bajaj General Insurance modernized its centralized observability platform with Amazon OpenSearch Service, moving off a 15 TB PostgreSQL backend. Learn how tiered storage, Amazon ElastiCache for Redis, and OpenSearch Dashboards cut log search from tens of seconds to milliseconds and gave every engine</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>AWS Architecture</Source>
-    <Title>How Meltwater boosted Elasticsearch performance with AWS Graviton4</Title>
-    <ExtractedTags>Amazon EC2, Customer Solutions, Graviton</ExtractedTags>
-    <ReferenceURL>https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/</ReferenceURL>
-    <SummaryPayload>Meltwater migrated the warm tier of its 300+ node Elasticsearch cluster from Intel I3en to AWS Graviton4-based Amazon EC2 I8ge instances, achieving more than 2x performance with fewer nodes, lower cost, and zero code changes. Learn the migration approach, results, and lessons for large-scale JVM wor</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>AWS Architecture</Source>
-    <Title>The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI</Title>
-    <ExtractedTags>Advanced (300), AWS Local Zones, Technical How-to</ExtractedTags>
-    <ReferenceURL>https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/</ReferenceURL>
-    <SummaryPayload>Regulated industries in Türkiye must keep PII in-country, yet frontier AI models run only in nearby Regions. The Istanbul Bridge Pattern uses an AWS Local Zone as a PII firewall: it detects, tokenizes, and stores PII locally, sending only sanitized payloads to Amazon Bedrock in Frankfurt over AWS Pr</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>AWS Architecture</Source>
-    <Title>Retire your Kafka consumer loop with Amazon MSK and AWS Lambda</Title>
-    <ExtractedTags>Advanced (300), Amazon Managed Streaming for Apache Kafka (Amazon MSK), AWS Lambda, Technical How-to</ExtractedTags>
-    <ReferenceURL>https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/</ReferenceURL>
-    <SummaryPayload>Migrating a hand-built Kafka consumer loop to Amazon MSK and AWS Lambda moves polling, work claiming, retries, and dead-lettering from code you operate into configuration you set. This post shows which pieces become managed and which stay yours, plus three event source mapping behaviors that are eas</SummaryPayload>
-  </TrendItem>
+<MarketIngestion date="2026-12-13" record_count="50" status="SUCCESS">
   <TrendItem>
     <Source>AWS Machine Learning</Source>
     <Title>Introducing Claude Managed Agents for Amazon Bedrock (preview)</Title>
@@ -134,69 +106,6 @@
     <SummaryPayload>Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore run</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>AWS Machine Learning</Source>
-    <Title>Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio</Title>
-    <ExtractedTags>Amazon SageMaker HyperPod, Amazon SageMaker Studio, Announcements, Foundational (100)</ExtractedTags>
-    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/</ReferenceURL>
-    <SummaryPayload>Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kub</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>AWS Machine Learning</Source>
-    <Title>High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache</Title>
-    <ExtractedTags>Amazon Bedrock AgentCore, Amazon ElastiCache, Expert (400), Technical How-to</ExtractedTags>
-    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/</ReferenceURL>
-    <SummaryPayload>Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and serves every follow-</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>AWS Machine Learning</Source>
-    <Title>Unify multi-service authentication for AI agents with AgentCore Gateway</Title>
-    <ExtractedTags>Advanced (300), Amazon Bedrock AgentCore, Technical How-to</ExtractedTags>
-    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/</ReferenceURL>
-    <SummaryPayload>If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials.</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>AWS Machine Learning</Source>
-    <Title>How Commonwealth Bank of Australia built agentic data lineage</Title>
-    <ExtractedTags>Advanced (300), Amazon Bedrock AgentCore, Amazon Neptune Analytics, Customer Solutions</ExtractedTags>
-    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/</ReferenceURL>
-    <SummaryPayload>Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cu</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>AWS Machine Learning</Source>
-    <Title>Phoenix AWS Quick User Group gets hands-on with agentic AI</Title>
-    <ExtractedTags>Announcements, AWS Quick, Foundational (100)</ExtractedTags>
-    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/</ReferenceURL>
-    <SummaryPayload>The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. This post recaps the day and shows how to find or s</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Meta Engineering</Source>
-    <Title>Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta</Title>
-    <ExtractedTags>Security &amp; Privacy</ExtractedTags>
-    <ReferenceURL>https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a user’s identity from the requests they make on WhatsApp and Messenger to help ensure that no single par</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Meta Engineering</Source>
-    <Title>Battery Life Engineering for AI Glasses</Title>
-    <ExtractedTags>Production Engineering, Culture, Virtual Reality, Meta Tech Podcast</ExtractedTags>
-    <ReferenceURL>https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;Our last episode delved into the hardware engineering that goes into the ultra-narrow batteries for Meta’s AI Glasses. On this episode of the Meta Tech Podcast, Pascal is joined by Rey and Dmitrii to discuss the software side of battery life for AI glasses. How do you create reliable power metric</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Meta Engineering</Source>
-    <Title>Meta Is Contributing Velox to the Linux Foundation</Title>
-    <ExtractedTags>Open Source, Culture, Data Infrastructure</ExtractedTags>
-    <ReferenceURL>https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;Today, we’re announcing that Velox, Meta’s open-source unified execution engine, is being released to the Linux Foundation. Under the Linux Foundation, Velox will have the resources and neutrality required to continue fostering its open source community, and advocating for its long-term developme</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Meta Engineering</Source>
-    <Title>From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta</Title>
-    <ExtractedTags>ML Applications</ExtractedTags>
-    <ReferenceURL>https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers engineers to scale inference optimization faster and more efficiently. In its first four months, ASEA contributed to about</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
     <Source>Stack Overflow Blog</Source>
     <Title>Dispatches from O'Reilly: The interfaces are arriving</Title>
     <ExtractedTags>oreilly, ai, se-tech, se-stackoverflow</ExtractedTags>
@@ -225,25 +134,28 @@
     <SummaryPayload>Ryan chats with Dan Fu, Senior Vice President of Research at Together AI, about why running AI day-to-day costs so much more than building it in the first place, how servers divide up the work of reading prompts and writing answers, and how smart shortcuts—like shrinking data, guessing upcoming word</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Stack Overflow Blog</Source>
-    <Title>Why git blame is not enough to trace a production bug</Title>
-    <ExtractedTags>cc-by-sa, contributed, building-software</ExtractedTags>
-    <ReferenceURL>https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/</ReferenceURL>
-    <SummaryPayload/>
+    <Source>Meta Engineering</Source>
+    <Title>Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta</Title>
+    <ExtractedTags>Security &amp; Privacy</ExtractedTags>
+    <ReferenceURL>https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a user’s identity from the requests they make on WhatsApp and Messenger to help ensure that no single par</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Stack Overflow Blog</Source>
-    <Title>AI won't replace project managers, but it is reshaping how work gets done</Title>
-    <ExtractedTags>ai, cc-by-sa, se-tech, se-stackoverflow</ExtractedTags>
-    <ReferenceURL>https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/</ReferenceURL>
-    <SummaryPayload>Your friendly neighborhood TPM is evolving from a Gantt chart warrior to an AI-augmented systems architect.</SummaryPayload>
+    <Source>Meta Engineering</Source>
+    <Title>Battery Life Engineering for AI Glasses</Title>
+    <ExtractedTags>Production Engineering, Culture, Virtual Reality, Meta Tech Podcast</ExtractedTags>
+    <ReferenceURL>https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Our last episode delved into the hardware engineering that goes into the ultra-narrow batteries for Meta’s AI Glasses. On this episode of the Meta Tech Podcast, Pascal is joined by Rey and Dmitrii to discuss the software side of battery life for AI glasses. How do you create reliable power metric</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Stack Overflow Blog</Source>
-    <Title>Why Most Tabletop Exercises Fail, and What an AI Version Has to Get Right</Title>
-    <ExtractedTags>cc-by-sa, contributed, ai</ExtractedTags>
-    <ReferenceURL>https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/</ReferenceURL>
-    <SummaryPayload/>
+    <Source>Kubernetes Blog</Source>
+    <Title>Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Many teams run batch and AI/ML workloads on clusters that grow and shrink with demand.
+&lt;a href=&quot;https://kueue.sigs.k8s.io/&quot;&gt;Kueue&lt;/a&gt; decides when those workloads can start,
+and an autoscaler such as &lt;a href=&quot;https://karpenter.sh/&quot;&gt;Karpenter&lt;/a&gt; adds the nodes they need.
+Until now, Kueue could ad</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Netflix Tech Blog</Source>
@@ -253,16 +165,16 @@
     <SummaryPayload>&lt;p&gt;&lt;em&gt;How inference evolved from in-process execution to a unified service built on Triton and the Open Inference Protocol&lt;/em&gt;&lt;/p&gt;&lt;p&gt;By &lt;a href=&quot;https://www.linkedin.com/in/rajatshah/&quot;&gt;Rajat Shah&lt;/a&gt;, &lt;a href=&quot;https://www.linkedin.com/in/fan-yang-a15ba249/&quot;&gt;Fan Yang&lt;/a&gt;, &lt;a href=&quot;https://www.linke</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Netflix Tech Blog</Source>
-    <Title>To Catch an Uplift: Measuring the Impact of Ads on Netflix</Title>
-    <ExtractedTags>surveys, causal-inference, advertising, experimentation, data-science</ExtractedTags>
-    <ReferenceURL>https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;&lt;em&gt;By &lt;/em&gt;&lt;a href=&quot;https://www.linkedin.com/in/colintgray/&quot;&gt;&lt;em&gt;Colin Gray&lt;/em&gt;&lt;/a&gt;&lt;em&gt;, &lt;/em&gt;&lt;a href=&quot;https://www.linkedin.com/in/qianwei-shen-a6889320/&quot;&gt;&lt;em&gt;Qianwei Shen&lt;/em&gt;&lt;/a&gt;&lt;em&gt;, &lt;/em&gt;&lt;a href=&quot;https://www.linkedin.com/in/yan278/&quot;&gt;&lt;em&gt;Yan Yang&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;Opening Scene&lt;/h3&gt;&lt;p&gt;The Netf</SummaryPayload>
+    <Source>InfoQ</Source>
+    <Title>Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch</Title>
+    <ExtractedTags>AWS, Networking, Performance &amp; Scalability, Distributed Cache, CDN, CloudFront, Caching, Cloud, Architecture &amp; Design, DevOps, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/cloudfront-gta-vi-launch/en/headerimage/generatedHeaderImage-1796108745258.jpg&quot; /&gt;&lt;p&gt;AWS recently reported that CloudFront delivered significant portions of the 200+ GB Grand Theft Auto VI download, peaking at 122 Tbps of game downloads plus video traffic</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Cloudsmith Launches AI Skills Registry for Agent Skills Governance</Title>
-    <ExtractedTags>Artifacts &amp; Tools, Registry, AI Security, Artificial Intelligence, DevOps, news</ExtractedTags>
+    <ExtractedTags>Artifacts &amp; Tools, Registry, Artificial Intelligence, AI Security, DevOps, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg&quot; /&gt;&lt;p&gt;At November KubeCon, Cloudsmith announced an AI Skills registry that hosts, caches, and governs agent skills and Claude plugins as versioned package types. The featur</SummaryPayload>
   </TrendItem>
@@ -276,14 +188,14 @@
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>C++26 Draft Reopened Over Contracts Objections, Now Finalized Again</Title>
-    <ExtractedTags>C++26, System Programming, ISO, Programming Languages, Development, Architecture &amp; Design, news</ExtractedTags>
+    <ExtractedTags>C++26, System Programming, ISO, Programming Languages, Architecture &amp; Design, Development, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/cpp-26-contracts-objections/en/headerimage/cpp-26-feature-complete-1797025941583.jpeg&quot; /&gt;&lt;p&gt;For the first time in C++ history, the C++ 26 draft, finalized last March, lost the national-body ballot and was sent back to theISO committee for further review. </SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Canva Adds Adaptive Backpressure to Queue Workers to Limit Dependency Overload</Title>
-    <ExtractedTags>AWS, Distributed Systems, Microservices, SDK, Canvas, Fault Tolerance, Queue, Resilience, Concurrency, Development, Architecture &amp; Design, news</ExtractedTags>
+    <ExtractedTags>AWS, Distributed Systems, Microservices, Canvas, SDK, Fault Tolerance, Queue, Resilience, Concurrency, Development, Architecture &amp; Design, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/canva-worker-backpressure/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;Canva introduced Worker Backpressure, which adjusts queue worker concurrency based on processing failures. Integrated into its shared queue library, it reduces pressure on unhealthy dependencies without an external coord</SummaryPayload>
   </TrendItem>
@@ -353,26 +265,9 @@
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Hugging Face Introduces Container Repos to Host OCI Images alongside Models</Title>
-    <ExtractedTags>Docker, Hugging Face, Artificial Intelligence, Containers, Large language models, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ExtractedTags>Docker, Hugging Face, Artificial Intelligence, Large language models, Containers, AI, ML &amp; Data Engineering, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/huggingface-container-repos/en/headerimage/generatedHeaderImage-1796828368844.jpg&quot; /&gt;&lt;p&gt;Hugging Face has added Container Repos, an OCI registry at cr.hf.co that sits next to models on the Hub and uses Xet to deduplicate image layers at the chunk level.&lt;/p</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>PayPal MCP Gateway Handles 3.6M Tool Calls across Nearly 200 Servers</Title>
-    <ExtractedTags>API Gateway, Authentication, Semantic Web, Service Discovery, AI Architecture, Model Context Protocol (MCP), Agentic AI Architecture, Authorization, Paypal, Developer Experience, Identity Management, Development, Architecture &amp; Design, AI, ML &amp; Data Engineering, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;PayPal has built an enterprise Model Context Protocol (MCP) gateway connecting nearly 200 servers and 3,318 tools. It centralizes connectivity, identity, authorization, and discovery while preserving caller permissions. </SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Kubernetes Blog</Source>
-    <Title>Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers</Title>
-    <ExtractedTags>General Tech</ExtractedTags>
-    <ReferenceURL>https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;Many teams run batch and AI/ML workloads on clusters that grow and shrink with demand.
-&lt;a href=&quot;https://kueue.sigs.k8s.io/&quot;&gt;Kueue&lt;/a&gt; decides when those workloads can start,
-and an autoscaler such as &lt;a href=&quot;https://karpenter.sh/&quot;&gt;Karpenter&lt;/a&gt; adds the nodes they need.
-Until now, Kueue could ad</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Towards Data Science</Source>
@@ -447,22 +342,6 @@ Until now, Kueue could ad</SummaryPayload>
 &lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/build-a-7-grade-shadow-rating-model-with-ordinal-logistic-regression/&quot;&gt;Build a 7-Grade Shadow Rating</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Towards Data Science</Source>
-    <Title>pip vs. Poetry vs. uv, Tested: uv Wins Cached Installs at 6.89 Seconds</Title>
-    <ExtractedTags>Programming, uv, pip, Python Poetry, Data Science, Python</ExtractedTags>
-    <ReferenceURL>https://towardsdatascience.com/pip-vs-poetry-vs-uv-tested-uv-wins-cached-installs-at-689-seconds/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;Five runs on Windows 11 with Python 3.12 timed cold installs, cached installs, and lockfile syncs for a NumPy, Pandas, and JupyterLab project.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/pip-vs-poetry-vs-uv-tested-uv-wins-cached-installs-at-689-seconds/&quot;&gt;pip vs. Poetry vs. uv, Tested:</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Towards Data Science</Source>
-    <Title>Graph Memory for Coding Agents, Explained With a Claude Code Plugin</Title>
-    <ExtractedTags>LLM Applications, Neo4j, Agents, LLM Agents, Agentic Ai, AI coding assistants</ExtractedTags>
-    <ReferenceURL>https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;Hooks push file- and command-specific knowledge into context, a Haiku judge retires stale items.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin/&quot;&gt;Graph Memory for Coding Agents, Explained With a Claude Code Plugin&lt;/a&gt; app</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
     <Source>New Relic Blog</Source>
     <Title>Infrastructure 360: discover resources, map relationships, and track changes</Title>
     <ExtractedTags>Cloud Monitoring, Kubernetes Monitoring, Change Tracking, Operational Efficiency, Consolidate Observability Platform, Drive Developer Productivity</ExtractedTags>
@@ -475,20 +354,6 @@ Until now, Kueue could ad</SummaryPayload>
     <ExtractedTags>Observability, DevOps</ExtractedTags>
     <ReferenceURL>https://newrelic.com/blog/ai/what-road-trips-and-production-deploys-have-in-common</ReferenceURL>
     <SummaryPayload>Slow-burn regressions can slip past alerts. See how New Relic Autopilot watches every deploy for 72 hours and works with GitHub Copilot to draft the fix.</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>New Relic Blog</Source>
-    <Title>Why engineering fundamentals matter more than ever</Title>
-    <ExtractedTags>Accelerate App Modernization</ExtractedTags>
-    <ReferenceURL>https://newrelic.com/blog/ai/why-engineering-fundamentals-matter-more-than-ever</ReferenceURL>
-    <SummaryPayload>Why Engineering Fundamentals Matter More Than Ever:Our Principles for Software Engineering in the AI Era</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>New Relic Blog</Source>
-    <Title>New Relic observability for SAP cloud edition is generally available</Title>
-    <ExtractedTags>SAP Monitoring</ExtractedTags>
-    <ReferenceURL>https://newrelic.com/blog/observability/new-relic-observability-for-sap-cloud-edition-is-generally-available</ReferenceURL>
-    <SummaryPayload>New Relic observability for SAP cloud edition Is generally available</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Istio Blog</Source>

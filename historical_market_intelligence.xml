@@ -208267,4 +208267,11 @@ Abstract: On-policy distillation (OPD) is a crucial part of modern language mode
     <SummaryPayload>&lt;p&gt;A reproducible PowerShell harness compares the DuckDB-powered Athena preview with Athena v3 on a dedicated 16-DPU reservation across 1,837 Parquet files.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested/&quot;&gt;DuckDB Scales vs. Athen</SummaryPayload>
   </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch</Title>
+    <ExtractedTags>AWS, Networking, Performance &amp; Scalability, Distributed Cache, CDN, CloudFront, Caching, Cloud, Architecture &amp; Design, DevOps, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/cloudfront-gta-vi-launch/en/headerimage/generatedHeaderImage-1796108745258.jpg&quot; /&gt;&lt;p&gt;AWS recently reported that CloudFront delivered significant portions of the 200+ GB Grand Theft Auto VI download, peaking at 122 Tbps of game downloads plus video traffic</SummaryPayload>
+  </TrendItem>
 </MarketIngestion>
