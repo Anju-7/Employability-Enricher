@@ -223564,4 +223564,79 @@ Abstract: Conventional language-model inference treats each request as a single 
     <SummaryPayload>arXiv:2612.09394v2 Announce Type: replace-cross 
 Abstract: We introduce ReAgent, an agentic framework that generates synthetic training data through a self-improving feedback loop. From as few as 50 labeled target-domain images, our approach generates a growing set of annotated visual examples tailo</SummaryPayload>
   </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Build agentic customer research workflows with AWS Quick and Listen Labs</Title>
+    <ExtractedTags>Advanced (300), AWS Quick, Technical How-to</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/</ReferenceURL>
+    <SummaryPayload>Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>How Sevii builds autonomous cyber defense agents with Amazon Bedrock</Title>
+    <ExtractedTags>Amazon Bedrock, Customer Solutions, Intermediate (200)</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/</ReferenceURL>
+    <SummaryPayload>Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to cons</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Trust in Depth at work: Let agents do more, on your terms</Title>
+    <ExtractedTags>Announcements, Intermediate (200), Thought Leadership</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/</ReferenceURL>
+    <SummaryPayload>AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside the agent let you de</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Meta Engineering</Source>
+    <Title>A Framework for Anonymizing Unstructured Data</Title>
+    <ExtractedTags>Security &amp; Privacy, AI Research</ExtractedTags>
+    <ReferenceURL>https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder or through internal</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal</Title>
+    <ExtractedTags>TypeScript, Web Development, React, CLI, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/pixel-react-terminal/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/pixel-react-terminal/en/headerimage/generatedHeaderImage-1797425168794.jpg&quot; /&gt;&lt;p&gt;Zenbu-labs has released Pixel, an open-source toolkit for building graphical terminal applications with a TypeScript React API and a Rust rendering engine using the kitty gra</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions</Title>
+    <ExtractedTags>Kotlin, TypeScript, Software Engineering, iPhone, Rust, AI coding agents, Swift, AI Architecture, Text Editor, Go Language, Agent Communication Protocol, .NET, Smartphone, github, Distributed Systems, Development, Architecture &amp; Design, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based state to synchronize cli</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Presentation: Reliable Retrieval for Production AI Systems</Title>
+    <ExtractedTags>QCon London 2026, Context Engineering, Search, Parsing, Transcripts, MLOps, Retrieval-Augmented Generation, Large language models, Development, Architecture &amp; Design, AI, ML &amp; Data Engineering, presentation</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/presentations/production-rag-retrieval-architecture-evals/en/mediumimage/LanChu-medium-1794403378935.jpg&quot; /&gt;&lt;p&gt;Lan Chu explains how to build production-grade enterprise RAG systems beyond simple prototypes. Drawing from real-world deployments at Rabobank, she discusse</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Kubernetes Blog</Source>
+    <Title>Kubernetes v1.38: The Lotus of the Heart</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;&lt;strong&gt;Editors:&lt;/strong&gt; Aaron Braundmeier, Arsh Sharma, Kirti Goyal, Omar Nasser, Sayan Chowdhury, Urvashi
+Choubey&lt;/p&gt;
+&lt;p&gt;Similar to previous releases, the release of &lt;a href=&quot;https://kubernetes.io/releases/1.38/&quot;&gt;Kubernetes v1.38&lt;/a&gt; introduces new
+Stable, Beta, and Alpha features. The consist</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>5 Practices to Build an AI-Native Team, From RACE Prompts to Governance</Title>
+    <ExtractedTags>Artificial Intelligence, Human Ai Collaboration, AI-native, AI Careers, Career Advice, Editor's Picks</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/5-practices-to-build-an-ai-native-team-from-race-prompts-to-governance/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;For analytics leads whose teams have AI tools but uneven use: office hours, reusable prompts, and one rule, experiment quickly but scale deliberately.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/5-practices-to-build-an-ai-native-team-from-race-prompts-to-governance/&quot;&gt;5 Practices to Bu</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>Data Science Has Split in Two: 3 Questions to Pick Your Side</Title>
+    <ExtractedTags>Data Science, Career Advice, Machine Learning Engineer, Career Development, Data Science Careers, Machine Learning</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/data-science-has-split-in-two-3-questions-to-pick-your-side/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;SQL and A/B tests on one side, production Python and ML system design on the other, plus how to retarget your resume, LinkedIn, and interview prep.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/data-science-has-split-in-two-3-questions-to-pick-your-side/&quot;&gt;Data Science Has Split in Two:</SummaryPayload>
+  </TrendItem>
 </MarketIngestion>
