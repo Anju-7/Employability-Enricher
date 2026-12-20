@@ -234204,4 +234204,33 @@ Abstract: Answering causal questions about egocentric videos requires more than 
     <SummaryPayload>arXiv:2612.12073v2 Announce Type: replace-cross 
 Abstract: The increasing adoption of IEC 61850-based digital substations has improved interoperability, automation, and operational efficiency in modern power systems. However, the extensive integration of communication networks and intelligent electr</SummaryPayload>
   </TrendItem>
+  <TrendItem>
+    <Source>Netflix Tech Blog</Source>
+    <Title>Generative Recommendation at Netflix with Semantic IDs</Title>
+    <ExtractedTags>large-language-models, post-training, generative-recommendation, semantic-id, personalization</ExtractedTags>
+    <ReferenceURL>https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish Rastogi&lt;/p&gt;&lt;p&gt;A newly released show arrives with a synopsis, a cast, and plenty of inform</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>OpenAI at QCon AI NY 2026: How AI Reshapes Organizations</Title>
+    <ExtractedTags>QCon AI New York 2026, AI coding agents, Development, Culture &amp; Methods, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/openai-software-factory/en/headerimage/zhou-header-1200x630-1797448164974.jpg&quot; /&gt;&lt;p&gt;At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Cloudflare Introduces Spending Limits for Workers and Durable Objects</Title>
+    <ExtractedTags>Cloud, Cloudflare, Serverless, Cost Optimization, Cloud Computing, FinOps, DevOps, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/cloudflare-spending-limits/en/headerimage/generatedHeaderImage-1795210347164.jpg&quot; /&gt;&lt;p&gt;Cloudflare has recently introduced Spend Management in beta, allowing pay-as-you-go customers to set spending limits and receive alerts when usage approaches predefined</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%</Title>
+    <ExtractedTags>Large Language Models, Hallucination, Generative Ai, Statistics, Llm, Llm Evaluation</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;On a simulated birthday-recall test, standard 0/1 grading scored both near 90%, while a -1 penalty for wrong answers ranked the abstaining model first.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/&quot;&gt;10x More Data Cut</SummaryPayload>
+  </TrendItem>
 </MarketIngestion>
