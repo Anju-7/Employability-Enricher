@@ -234233,4 +234233,19 @@ Abstract: The increasing adoption of IEC 61850-based digital substations has imp
     <SummaryPayload>&lt;p&gt;On a simulated birthday-recall test, standard 0/1 grading scored both near 90%, while a -1 penalty for wrong answers ranked the abstaining model first.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/&quot;&gt;10x More Data Cut</SummaryPayload>
   </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs</Title>
+    <ExtractedTags>AI coding agents, copilot, Large language models, github, AI, ML &amp; Data Engineering, Architecture &amp; Design, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/copilot-fusion-orchestration/en/headerimage/openssf-consumption-manifesto-1797787701353.jpeg&quot; /&gt;&lt;p&gt;Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide highe</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>Inverse Problem Identifiability, Explained Through Constraint Sets</Title>
+    <ExtractedTags>Statistics, Differential Equations, Model Calibration, Computational Physics, Editor's Picks, Inverse Problem</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;A Hessian determinant test for local identifiability, plus a two-parameter toy model where the intersection angle sets loss conditioning.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/&quot;&gt;Inverse Problem Identifiability, Ex</SummaryPayload>
+  </TrendItem>
 </MarketIngestion>
