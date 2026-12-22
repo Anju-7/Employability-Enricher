@@ -1,11 +1,53 @@
 <?xml version="1.0" ?>
-<MarketIngestion date="2026-12-21" record_count="52" status="SUCCESS">
+<MarketIngestion date="2026-12-22" record_count="61" status="SUCCESS">
   <TrendItem>
-    <Source>AWS Architecture</Source>
-    <Title>How we built a composable clinical data layer at Merck &amp; Co., Inc.</Title>
-    <ExtractedTags>Advanced (300), AWS Step Functions, Customer Solutions, Life Sciences</ExtractedTags>
-    <ReferenceURL>https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/</ReferenceURL>
-    <SummaryPayload>Merck and AWS Professional Services built the Clinical Data Layer, a serverless platform that separates reusable clinical data-processing capabilities from the workflows that use them. This post walks through the architecture and shows how specification-driven composition generates standardized subm</SummaryPayload>
+    <Source>AWS Machine Learning</Source>
+    <Title>Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation</Title>
+    <ExtractedTags>Advanced (300), Amazon Bedrock AgentCore, Technical How-to</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/</ReferenceURL>
+    <SummaryPayload>Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent chan</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS</Title>
+    <ExtractedTags>Amazon Bedrock, Announcements, Intermediate (200)</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/</ReferenceURL>
+    <SummaryPayload>Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore</Title>
+    <ExtractedTags>Advanced (300), Amazon Bedrock, Amazon Bedrock AgentCore, Customer Solutions</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/</ReferenceURL>
+    <SummaryPayload>SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production </SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Introducing EFAv5: Nearly a decade of engineering on AWS Nitro</Title>
+    <ExtractedTags>Amazon EC2, Best Practices, Intermediate (200)</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/</ReferenceURL>
+    <SummaryPayload>EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We l</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift</Title>
+    <ExtractedTags>Advanced (300), Amazon Bedrock, Amazon Redshift, Technical How-to</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/</ReferenceURL>
+    <SummaryPayload>To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses generative AI once to discover linkage rules from sample document bundles, then runs them as deterministic SQL in Amazon Redshift, keeping each l</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Cyber security LLM training and long-context inference at TrendAI</Title>
+    <ExtractedTags>Advanced (300), Amazon SageMaker AI, Customer Solutions</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/</ReferenceURL>
+    <SummaryPayload>Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Open source local AI for text, speech, and LLMs with memory on macOS</Title>
+    <ExtractedTags>Foundational (100), Technical How-to</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/</ReferenceURL>
+    <SummaryPayload>cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your wr</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>AWS Machine Learning</Source>
@@ -71,25 +113,18 @@
     <SummaryPayload>Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning. This post walks through its fine-tuning, leaderboard, a</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>AWS Machine Learning</Source>
-    <Title>Build agentic customer research workflows with AWS Quick and Listen Labs</Title>
-    <ExtractedTags>Advanced (300), AWS Quick, Technical How-to</ExtractedTags>
-    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/</ReferenceURL>
-    <SummaryPayload>Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a </SummaryPayload>
+    <Source>AWS Architecture</Source>
+    <Title>How we built a composable clinical data layer at Merck &amp; Co., Inc.</Title>
+    <ExtractedTags>Advanced (300), AWS Step Functions, Customer Solutions, Life Sciences</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/</ReferenceURL>
+    <SummaryPayload>Merck and AWS Professional Services built the Clinical Data Layer, a serverless platform that separates reusable clinical data-processing capabilities from the workflows that use them. This post walks through the architecture and shows how specification-driven composition generates standardized subm</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>AWS Machine Learning</Source>
-    <Title>How Sevii builds autonomous cyber defense agents with Amazon Bedrock</Title>
-    <ExtractedTags>Amazon Bedrock, Customer Solutions, Intermediate (200)</ExtractedTags>
-    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/</ReferenceURL>
-    <SummaryPayload>Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to cons</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>AWS Machine Learning</Source>
-    <Title>Trust in Depth at work: Let agents do more, on your terms</Title>
-    <ExtractedTags>Announcements, Intermediate (200), Thought Leadership</ExtractedTags>
-    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/</ReferenceURL>
-    <SummaryPayload>AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside the agent let you de</SummaryPayload>
+    <Source>Netflix Tech Blog</Source>
+    <Title>Building a Real-Time Ads Entity Graph</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;By: &lt;a href=&quot;https://www.linkedin.com/in/thegerardtaylor/&quot;&gt;&lt;em&gt;Gerard Taylor&lt;/em&gt;&lt;/a&gt;&lt;em&gt;, &lt;/em&gt;&lt;a href=&quot;https://www.linkedin.com/in/gpesma/&quot;&gt;&lt;em&gt;George Pesmazoglou&lt;/em&gt;&lt;/a&gt;&lt;em&gt;, &lt;/em&gt;&lt;a href=&quot;https://www.linkedin.com/in/quesadaalejandro/&quot;&gt;&lt;em&gt;Alejandro Quesada&lt;/em&gt;&lt;/a&gt;&lt;em&gt; and &lt;/em&gt;&lt;a href=&quot;http</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Netflix Tech Blog</Source>
@@ -97,6 +132,20 @@
     <ExtractedTags>large-language-models, post-training, generative-recommendation, semantic-id, personalization</ExtractedTags>
     <ReferenceURL>https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4</ReferenceURL>
     <SummaryPayload>&lt;p&gt;By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish Rastogi&lt;/p&gt;&lt;p&gt;A newly released show arrives with a synopsis, a cast, and plenty of inform</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Stack Overflow Blog</Source>
+    <Title>So Your Agent Is Testing Its Own Assumptions</Title>
+    <ExtractedTags>cc-by-sa, contributed, ai</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/</ReferenceURL>
+    <SummaryPayload/>
+  </TrendItem>
+  <TrendItem>
+    <Source>Stack Overflow Blog</Source>
+    <Title>Getting ready for 2026 results: A look back on Developer Survey findings</Title>
+    <ExtractedTags>developer-survey</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/</ReferenceURL>
+    <SummaryPayload>Before the new results drop, let&amp;#x27;s see what  previous years looked like.</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Stack Overflow Blog</Source>
@@ -121,6 +170,13 @@
   </TrendItem>
   <TrendItem>
     <Source>Meta Engineering</Source>
+    <Title>Accelerating Meta’s Migration to Post-Quantum Cryptography</Title>
+    <ExtractedTags>Security &amp; Privacy</ExtractedTags>
+    <ReferenceURL>https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us to accelerate our transition in order t</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Meta Engineering</Source>
     <Title>A Framework for Anonymizing Unstructured Data</Title>
     <ExtractedTags>Security &amp; Privacy, AI Research</ExtractedTags>
     <ReferenceURL>https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/</ReferenceURL>
@@ -128,108 +184,117 @@
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
+    <Title>groundcover Launches Investigations for On-Call Engineers and AI Agents</Title>
+    <ExtractedTags>Observability, Agents, Incident Response, DevOps, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/groundcover-investigations/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/groundcover-investigations/en/headerimage/header-1797718731815.jpeg&quot; /&gt;&lt;p&gt;groundcover Investigations gives on-call engineers and AI agents a shared record of production incidents. A moderator checks agent conclusions against the evidence, while engineers </SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia</Title>
+    <ExtractedTags>Jakarta EE, JDK 28, Java, Grails, Micronaut, JDK 29, Eclipse JNoSQL, LangChain4j, Eclipse Conatia, EclipseStore, Architecture &amp; Design, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/java-news-roundup-dec14-2026/en/headerimage/java-news-roundup-1797877176157.jpeg&quot; /&gt;&lt;p&gt;This week's Java roundup for December 14th, 2026, features news highlighting: the December 2026 edition of Oracle CSPUs; introducing jitNN, Eclipse Conatia and Grails M</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI</Title>
+    <ExtractedTags>TypeScript, Documentation, Agents, JavaScript, Web Development, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/storybook-11-agent-skills/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/storybook-11-agent-skills/en/headerimage/generatedHeaderImage-1797856844919.jpg&quot; /&gt;&lt;p&gt;Chromatic has released Storybook 11, which adds support for AI coding agents. It includes four agent skills, a headless CLI, stable CSF 4 type-safe stories, and improved</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns</Title>
+    <ExtractedTags>Real Time, Apache Flink, Event Driven Architecture, Safety, Trust, Apache, Event Stream Processing, SQL, Threat detection, Apache Iceberg, Architecture, Development, Architecture &amp; Design, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/pinterest-guardian-v2-abuse/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;Pinterest has rebuilt Guardian, its real-time abuse detection platform, replacing a monolithic architecture with independent execution paths for analytics, continuous event processing, and historical replay. Built on Sta</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>AWS Simplifies Hive-to-Iceberg Migration with Managed S3 Tables Capability</Title>
+    <ExtractedTags>migration, AWS, S3, Big Data, Apache Iceberg, DevOps, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/aws-hive-iceberg-s3/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/aws-hive-iceberg-s3/en/headerimage/generatedHeaderImage-1797333263149.jpg&quot; /&gt;&lt;p&gt;Amazon Web Services (AWS) is making it easier for organisations to modernise existing data lakes by introducing managed migration of Apache Hive tables to Apache Iceberg throu</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>What Can We Do to Stay Human in the Age of AI</Title>
+    <ExtractedTags>StoryTeller, Safety, Large language models, Data, Ethics, Agile Conferences, Ethical AI, Change, Leadership, EU Regulation, Artificial Intelligence, Culture &amp; Methods, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/human-age-AI-leaders/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/human-age-AI-leaders/en/headerimage/header-1797858209066.jpg&quot; /&gt;&lt;p&gt;LLMs, agentic coding, vibe coding, AI: they bring incredible democratizing opportunities to us. And yet, what are we unleashing? Data storytellers must stay in control of AI agents, and le</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Podcast: System Design in AI Native: Evolving Architectures, Avoiding Drift &amp; Iterating</Title>
+    <ExtractedTags>Cloud Native Architecture, Design Systems, The InfoQ Podcast, Architecture Decision Records, Architecture, Architecture &amp; Design, AI, ML &amp; Data Engineering, podcast</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating/en/smallimage/infoq-podcast-500-1797585649692.jpg&quot; /&gt;&lt;p&gt;In this episode, Mandeep Singh explores the evolving role of system design in the AI era. The conversation delves into the iterative nature of software des</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Kiro Crew Keeps a Software Factory Stable at 1,000 PRs a Week</Title>
+    <ExtractedTags>Agentic Development Lifecycle, AI Coding, DevOps, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/kiro-crew-software-factory/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/kiro-crew-software-factory/en/headerimage/generatedHeaderImage-1797807370633.jpg&quot; /&gt;&lt;p&gt;The team behind Kiro Crew, the open-source coding agent workspace from Amazon, has published a follow-up to its claim that three engineers merged 1,000 pull requests in</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
     <Title>Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs</Title>
-    <ExtractedTags>AI coding agents, copilot, Large language models, github, AI, ML &amp; Data Engineering, Architecture &amp; Design, Development, news</ExtractedTags>
+    <ExtractedTags>copilot, Large language models, AI coding agents, github, Architecture &amp; Design, Development, AI, ML &amp; Data Engineering, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/copilot-fusion-orchestration/en/headerimage/openssf-consumption-manifesto-1797787701353.jpeg&quot; /&gt;&lt;p&gt;Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide highe</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>OpenAI at QCon AI NY 2026: How AI Reshapes Organizations</Title>
-    <ExtractedTags>AI coding agents, QCon AI New York 2026, AI, ML &amp; Data Engineering, Culture &amp; Methods, Development, news</ExtractedTags>
+    <ExtractedTags>QCon AI New York 2026, AI coding agents, Development, Culture &amp; Methods, AI, ML &amp; Data Engineering, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/openai-software-factory/en/headerimage/zhou-header-1200x630-1797448164974.jpg&quot; /&gt;&lt;p&gt;At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control </SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Cloudflare Introduces Spending Limits for Workers and Durable Objects</Title>
-    <ExtractedTags>Cloud Computing, Serverless, Cost Optimization, FinOps, Cloudflare, Cloud, DevOps, Development, news</ExtractedTags>
+    <ExtractedTags>Cloud, Cloudflare, Serverless, Cost Optimization, Cloud Computing, FinOps, DevOps, Development, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/cloudflare-spending-limits/en/headerimage/generatedHeaderImage-1795210347164.jpg&quot; /&gt;&lt;p&gt;Cloudflare has recently introduced Spend Management in beta, allowing pay-as-you-go customers to set spending limits and receive alerts when usage approaches predefined</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production</Title>
-    <ExtractedTags>Security, Agents, QCon AI New York 2026, AI, ML &amp; Data Engineering, Architecture &amp; Design, news</ExtractedTags>
+    <ExtractedTags>Security, Agents, QCon AI New York 2026, Architecture &amp; Design, AI, ML &amp; Data Engineering, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/agent-identity-authorization/en/headerimage/wang-header-1200x630-1797448082374.jpg&quot; /&gt;&lt;p&gt;At QCon AI New York 2026, Nancy Wang, who leads Cyber Products at OpenAI, opened the conference arguing that authorization, not authentication, is the hard problem fo</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations</Title>
-    <ExtractedTags>Database, Oracle, Deployment / Datacenter, Evolutionary Architecture, Software Engineering, migration, Distributed Systems, Database Design, Consistency, MySQL, Downtime, Algorithms, Infrastructure, Architecture &amp; Design, Development, news</ExtractedTags>
+    <ExtractedTags>Oracle, Software Engineering, Deployment / Datacenter, Algorithms, Infrastructure, migration, MySQL, Evolutionary Architecture, Downtime, Database, Consistency, Database Design, Distributed Systems, Development, Architecture &amp; Design, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;LinkedIn introduced Database Pin, a per-entity routing mechanism for migrating financial systems from Oracle to MySQL without downtime. The approach uses short-lived records, bidirectional replication, and feature flags </SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>GitLab Demonstrates Governed Agentic Engineering across the Software Development Lifecycle</Title>
-    <ExtractedTags>Agentic Development Lifecycle, AI Development, GitLab, Agentic AI Architecture, AI, ML &amp; Data Engineering, DevOps, news</ExtractedTags>
+    <ExtractedTags>Agentic Development Lifecycle, Agentic AI Architecture, GitLab, AI Development, DevOps, AI, ML &amp; Data Engineering, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/en/headerimage/generatedHeaderImage-1796885330044.jpg&quot; /&gt;&lt;p&gt;GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality, and del</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Presentation: Use&lt;’lifetimes&gt; For&lt;’what&gt;</Title>
-    <ExtractedTags>Rust, System Programming, Compilers, Transcripts, API, QCon London 2026, variance, Memory Safety, Development, Architecture &amp; Design, presentation</ExtractedTags>
+    <ExtractedTags>API, QCon London 2026, Memory Safety, System Programming, Transcripts, Rust, variance, Compilers, Development, Architecture &amp; Design, presentation</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/presentations/rust-lifetimes-polonius-variance-guide/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/presentations/rust-lifetimes-polonius-variance-guide/en/mediumimage/medium-1794403627435.jpg&quot; /&gt;&lt;p&gt;Ethan Brierley shares an origin-based model for mastering Rust lifetimes using Polonius and sets of loans. Moving beyond basic scope lines, he breaks down the mechanics </SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Grafana Cloud Agent Observability Reaches GA</Title>
-    <ExtractedTags>Agents, Observability, Grafana, DevOps, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/grafana-ai-agent-observability/en/headerimage/generatedHeaderImage-1797502006633.jpg&quot; /&gt;&lt;p&gt;Grafana Labs has made Agent Observability generally available in Grafana Cloud. The service monitors and evaluates AI agents. It also provides guards and pre-releas</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing</Title>
-    <ExtractedTags>Concurrency, Performance, JVM, Java, GarbageCollection, Development, article</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/en/headerimage/header-1797332956006.jpg&quot; /&gt;&lt;p&gt;During a migration from WebSphere on Java 8 to Tomcat on OpenShift, sustained load testing revealed garbage collection pauses of about 500 ms and erratic p99 response ti</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Grafana's Notebooks Put Investigation Evidence in One Document</Title>
-    <ExtractedTags>Incident Response, Observability, Grafana, DevOps, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/grafana-notebooks/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/grafana-notebooks/en/headerimage/generatedHeaderImage-1797122649896.jpg&quot; /&gt;&lt;p&gt;Grafana Labs has released Notebooks, a feature that brings charts, queries and written findings together in a single shareable document. It is intended to deal with the frequent</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Podcast: Clear, Relevant, Actionable: Practical Tips For Technical Communicators</Title>
-    <ExtractedTags>Communication, StoryTeller, Management, Engineering Culture Podcast, Leadership, Culture &amp; Methods, podcast</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/podcasts/why-technical-people-struggle-communicate/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/podcasts/why-technical-people-struggle-communicate/en/smallimage/engineering-culture-500-1796649482455.jpg&quot; /&gt;&lt;p&gt;In this podcast, Shane Hastie, Lead Editor for Culture &amp; Methods, spoke to Neil Thompson about what his research across hundreds of Teach the Geek Podcast </SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Google ML Kit Decisions API Brings Fast Text- and Image-Based Decisions to Android</Title>
-    <ExtractedTags>Machine Learning, Mobile, Large language models, On-Device Inference, Google, Architecture &amp; Design, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/en/headerimage/google-adk-java-1-0-1797533089586.jpeg&quot; /&gt;&lt;p&gt;Now in alpha, ML Kit Decisions API is designed for fast, structured, on-device decisions rather than open-ended text generation. It is intended for local classificat</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains</Title>
-    <ExtractedTags>TypeScript, React, JavaScript, Web Development, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/tanstack-start-v1-stable/en/headerimage/generatedHeaderImage-1797441802790.jpg&quot; /&gt;&lt;p&gt;TanStack Start, a full-stack framework for React and Solid, reached a stable 1.0 release on 13 October 2026. It requires Vite 8 and includes breaking changes from the RC,</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Human Advantages of Technology Teams in the Age of AI</Title>
-    <ExtractedTags>Collaboration, Psychological Safety, Agile Conferences, Trust, Human in the Loop, Artificial Intelligence, Model, Culture &amp; Methods, AI, ML &amp; Data Engineering, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/human-tech-teams-AI/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/human-tech-teams-AI/en/headerimage/header-1796989841789.jpg&quot; /&gt;&lt;p&gt;Humans feel dynamics like trust, intention, and belonging; we think together and can collectively work better. When we use AI, we should check our assumptions and be curious. Factors like t</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection</Title>
-    <ExtractedTags>Cisco, eBPF, Application Security, OpenAI, Runtimes, DevOps, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/cisco-openai-shirudo/en/headerimage/generatedHeaderImage-1797121755845.jpg&quot; /&gt;&lt;p&gt;Cisco and OpenAI have launched Shirudo, an open source security platform that provides runtime protections for Linux systems. The project targets the gap between the speed of</SummaryPayload>
+    <Source>Martin Fowler</Source>
+    <Title>Fragments: December 21</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://martinfowler.com/fragments/2026-12-21.html</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Here’s a second batch of notes from the &lt;a href=&quot;https://martinfowler.com/bliki/FutureOfSoftwareDevelopment.html&quot;&gt;Thoughtworks Future of Software Development Retreat&lt;/a&gt; in Rishikesh.&lt;/p&gt;
+
+&lt;p&gt;In one conversation about AI my interlocutor observed that the limit on how fast you can make a car go is</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Martin Fowler</Source>
@@ -242,34 +307,20 @@
       nailed your na</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Kubernetes Blog</Source>
-    <Title>Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files</Title>
-    <ExtractedTags>General Tech</ExtractedTags>
-    <ReferenceURL>https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;With the recent release Kubernetes v1.38, file user ownership (UID) fields for &lt;code&gt;configMap&lt;/code&gt;, &lt;code&gt;secret&lt;/code&gt;, &lt;code&gt;downwardAPI&lt;/code&gt;
-and &lt;code&gt;projected&lt;/code&gt; volumes were promoted to beta.&lt;/p&gt;
-&lt;p&gt;This feature is enabled by default via the &lt;code&gt;AtomicWriteVolumeUserFields&lt;/code&gt;</SummaryPayload>
+    <Source>Towards Data Science</Source>
+    <Title>Turn the SDLC Into a Loop for Agents That Build and Become Software</Title>
+    <ExtractedTags>Agentic AI, AI Agents, Aiops, Editor's Picks, Software Development, Ai Engineering</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/turn-the-sdlc-into-a-loop-for-agents-that-build-and-become-software/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Engineers set policy, operational agents triage and propose fixes, and only deterministic checks, lineage, and real outcomes count as verification.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/turn-the-sdlc-into-a-loop-for-agents-that-build-and-become-software/&quot;&gt;Turn the SDLC Into a Lo</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Kubernetes Blog</Source>
-    <Title>Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta</Title>
-    <ExtractedTags>General Tech</ExtractedTags>
-    <ReferenceURL>https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;AI/ML training, batch processing and other distributed workloads need the scheduler
-to treat a group of Pods as one unit:
-place all of it or none of it, keep it close together on the network,
-and preempt it as a whole rather than Pod by Pod.
-Since Kubernetes v1.35, the Workload-Aware Scheduling (</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Kubernetes Blog</Source>
-    <Title>Kubernetes v1.38: The Lotus of the Heart</Title>
-    <ExtractedTags>General Tech</ExtractedTags>
-    <ReferenceURL>https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;&lt;strong&gt;Editors:&lt;/strong&gt; Aaron Braundmeier, Arsh Sharma, Kirti Goyal, Omar Nasser, Sayan Chowdhury, Urvashi
-Choubey&lt;/p&gt;
-&lt;p&gt;Similar to previous releases, the release of &lt;a href=&quot;https://kubernetes.io/releases/1.38/&quot;&gt;Kubernetes v1.38&lt;/a&gt; introduces new
-Stable, Beta, and Alpha features. The consist</SummaryPayload>
+    <Source>Towards Data Science</Source>
+    <Title>OLS vs. Bottom-Up Forecast Reconciliation: Weights Decide Who Wins</Title>
+    <ExtractedTags>Data Science, Time Series Forecasting, Forecasting, Hierarchical Modeling, Sktime, Editor's Picks</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/ols-vs-bottom-up-forecast-reconciliation-weights-decide-who-wins/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;In a 10,000-run simulation, plain OLS wins when all models are equally good, while backtest-based weights beat bottom-up on all eight series.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/ols-vs-bottom-up-forecast-reconciliation-weights-decide-who-wins/&quot;&gt;OLS vs. Bottom-Up Forecast Recon</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Towards Data Science</Source>
@@ -320,20 +371,33 @@ Stable, Beta, and Alpha features. The consist</SummaryPayload>
 &lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/why-untrained-neural-networks-favor-one-class-even-on-balanced-data/&quot;&gt;Why Untrained Neural</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Towards Data Science</Source>
-    <Title>5 Practices to Build an AI-Native Team, From RACE Prompts to Governance</Title>
-    <ExtractedTags>Artificial Intelligence, Human Ai Collaboration, AI-native, AI Careers, Career Advice, Editor's Picks</ExtractedTags>
-    <ReferenceURL>https://towardsdatascience.com/5-practices-to-build-an-ai-native-team-from-race-prompts-to-governance/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;For analytics leads whose teams have AI tools but uneven use: office hours, reusable prompts, and one rule, experiment quickly but scale deliberately.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/5-practices-to-build-an-ai-native-team-from-race-prompts-to-governance/&quot;&gt;5 Practices to Bu</SummaryPayload>
+    <Source>Kubernetes Blog</Source>
+    <Title>Kubernetes v1.38: kubectl user preferences (kuberc) are now stable</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Kubernetes has always been rather strict when it comes to backwards compatibility.
+You can read about it in the &lt;a href=&quot;https://kubernetes.io/releases/version-skew-policy/#kubectl&quot;&gt;version skew policy&lt;/a&gt;
+or in the &lt;a href=&quot;https://kubernetes.io/docs/reference/deprecation-policy/#deprecating-a-f</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Towards Data Science</Source>
-    <Title>Data Science Has Split in Two: 3 Questions to Pick Your Side</Title>
-    <ExtractedTags>Data Science, Career Advice, Machine Learning Engineer, Career Development, Data Science Careers, Machine Learning</ExtractedTags>
-    <ReferenceURL>https://towardsdatascience.com/data-science-has-split-in-two-3-questions-to-pick-your-side/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;SQL and A/B tests on one side, production Python and ML system design on the other, plus how to retarget your resume, LinkedIn, and interview prep.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/data-science-has-split-in-two-3-questions-to-pick-your-side/&quot;&gt;Data Science Has Split in Two: </SummaryPayload>
+    <Source>Kubernetes Blog</Source>
+    <Title>Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;With the recent release Kubernetes v1.38, file user ownership (UID) fields for &lt;code&gt;configMap&lt;/code&gt;, &lt;code&gt;secret&lt;/code&gt;, &lt;code&gt;downwardAPI&lt;/code&gt;
+and &lt;code&gt;projected&lt;/code&gt; volumes were promoted to beta.&lt;/p&gt;
+&lt;p&gt;This feature is enabled by default via the &lt;code&gt;AtomicWriteVolumeUserFields&lt;/code&gt;</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Kubernetes Blog</Source>
+    <Title>Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;AI/ML training, batch processing and other distributed workloads need the scheduler
+to treat a group of Pods as one unit:
+place all of it or none of it, keep it close together on the network,
+and preempt it as a whole rather than Pod by Pod.
+Since Kubernetes v1.35, the Workload-Aware Scheduling (</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>New Relic Blog</Source>
