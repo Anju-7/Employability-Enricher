@@ -245380,4 +245380,163 @@ Abstract: AI agents do millisecond-scale work between second-scale LLM waits. A 
     <SummaryPayload>arXiv:2612.30324v2 Announce Type: replace-cross 
 Abstract: Block-diffusion drafters accelerate speculative decoding through parallel token prediction, but repeatedly attending to long video contexts can make drafting a bottleneck to overall speedup. Existing approaches reduce this overhead by restri</SummaryPayload>
   </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore</Title>
+    <ExtractedTags>Advanced (300), Amazon Bedrock AgentCore, Announcements</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/</ReferenceURL>
+    <SummaryPayload>Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick</Title>
+    <ExtractedTags>AWS Quick, Customer Solutions</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/</ReferenceURL>
+    <SummaryPayload>HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI</Title>
+    <ExtractedTags>AWS Quick, Foundational (100), Thought Leadership</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/</ReferenceURL>
+    <SummaryPayload>A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal &quot;second brain&quot; that runs on your calendar and email and an app built and published in a single session.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Centralize your dashboards in AWS Quick with agentic BI migration</Title>
+    <ExtractedTags>Announcements, AWS Quick, Intermediate (200)</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/</ReferenceURL>
+    <SummaryPayload>BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approxima</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Architecture</Source>
+    <Title>Building partition-aware infrastructure as code for the AWS European Sovereign Cloud</Title>
+    <ExtractedTags>Advanced (300), AWS Cloud Development Kit, AWS CloudFormation, Technical How-to</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/</ReferenceURL>
+    <SummaryPayload>Build one CDK or Terraform codebase and one pipeline that deploy the same workload to AWS Regions and to the AWS European Sovereign Cloud. This post covers four principles for partition-aware infrastructure as code and introduces esc-preflight, an open source CLI that scans your templates, CDK assem</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Stack Overflow Blog</Source>
+    <Title>Mind the gap: Closing the AI trust gap for developers</Title>
+    <ExtractedTags>business, ai, engineering-leadership, tech-jobs, ai-coding</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/</ReferenceURL>
+    <SummaryPayload>Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing unacceptable risks and technical debt that will burden you down the line.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org</Title>
+    <ExtractedTags>Agentic AI Architecture, QCon AI New York 2026, Development, Architecture &amp; Design, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/databricks-software-factory/en/headerimage/header-1797977264978.jpeg&quot; /&gt;&lt;p&gt;Databricks engineers described a software factory in which a lead agent coordinates role-based coding agents through a shared ticket board. They reported about 30% average cost sav</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps</Title>
+    <ExtractedTags>Android, Cross Platform, MacOS, Mobile, Windows, Linux, iOS, Rust, AI coding agents, React, React Native, Architecture &amp; Design, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/exact-cross-platform-apps/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/exact-cross-platform-apps/en/headerimage/google-gemma-scope-2-1798058309810.jpeg&quot; /&gt;&lt;p&gt;Created by the team behind the popular Expo framework for React, Exact is an &quot;agent native&quot;, Rust-based framework for building cross-platform apps for iOS, Android, Lin</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls</Title>
+    <ExtractedTags>Claude, AI coding agents, Best Practices, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/claude-code-playbook/en/headerimage/generatedHeaderImage-1798026589820.jpg&quot; /&gt;&lt;p&gt;Anthropic's updated Claude Code guidance moves from detailed prompt writing to automated configuration, permission classification, and verification. Auto mode is now the defa</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work</Title>
+    <ExtractedTags>Transcripts, DevSecOps, Compliance, Continuous Integration, QCon London 2026, Governance, Continuous Delivery, Software Supply Chain, DevOps, Architecture &amp; Design, Development, presentation</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/en/mediumimage/medium-1795610013967.jpeg&quot; /&gt;&lt;p&gt;Viktor Petersson shares strategies for operationalizing Software Bills of Materials (SBOMs) ahead of EU Cyber Resilience Act deadlines. He covers building high-qualit</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship</Title>
+    <ExtractedTags>Retrieval-Augmented Generation, Large language models, Artificial Intelligence, AI, ML &amp; Data Engineering, article</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/en/headerimage/header-1797415407218.jpg&quot; /&gt;&lt;p&gt;As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>HashiCorp Suspends HCP Terraform After CI Credential Theft</Title>
+    <ExtractedTags>Cloud Security, Terraform, Hashicorp, DevOps, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/hashicorp-ci-credential-theft/en/headerimage/generatedHeaderImage-1797815119809.jpg&quot; /&gt;&lt;p&gt;Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Node.js 27 Alpha: First Release Under New Annual Cadence with V8 15.6 and New ECMAScript Features</Title>
+    <ExtractedTags>TypeScript, JavaScript, Web Development, Node.js, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/node-27-alpha/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/node-27-alpha/en/headerimage/generatedHeaderImage-1797960321199.jpg&quot; /&gt;&lt;p&gt;Node.js 27.0.0-alpha.0.0.0 is the first Alpha under a new annual release cadence. It updates V8 to 15.6, enables new ECMAScript iterator features, upgrades OpenSSL to 4.1.0, and cha</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>How to Share Claude Dashboards With Row-Level Security on Google Cloud</Title>
+    <ExtractedTags>LLM Applications, Claude Code, Google Cloud, Dashboards, Business Intelligence, Data Visualization</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;A starter kit with three Claude skills, a permission table, and IAM conditions gives each viewer a private page containing only their own numbers.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/&quot;&gt;How to Share Claude D</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>7 Steps to AI-Ready Production Tables, From Data Catalog to Evals</Title>
+    <ExtractedTags>Data Engineering, Data Governance, AI Agents, Data Quality, Semantic Layer, Text To Sql</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Only 8.4% of survey respondents call their data production-ready—definitely not ready for AI. Here is how data teams add the context and guardrails required to prepare tables for AI agents.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-cat</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>New Relic Blog</Source>
+    <Title>Cause or Symptom?</Title>
+    <ExtractedTags>APM, Infrastructure Monitoring, Observability</ExtractedTags>
+    <ReferenceURL>https://newrelic.com/blog/observability/cause-or-symptom</ReferenceURL>
+    <SummaryPayload>Understand why a lot of time waiting for a particular application or service doesn’t mean that it’s the root cause and the problem may lie elsewhere.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>New Relic Blog</Source>
+    <Title>Building and Shipping at New Relic: The 2026 Edition</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://newrelic.com/blog/news/building-shipping-nr-2026</ReferenceURL>
+    <SummaryPayload>Explore New Relic’s 2026 year-in-review covering agentic AI launches, OpenTelemetry innovations, key event recaps, customer success stories, and deep dives.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>New Relic Blog</Source>
+    <Title>10 Best API Monitoring Tools for Engineering Teams</Title>
+    <ExtractedTags>DevOps</ExtractedTags>
+    <ReferenceURL>https://newrelic.com/blog/observability/api-monitoring-tools</ReferenceURL>
+    <SummaryPayload>Compare the best API monitoring tools for engineering teams, from synthetic API checks to tracing and analytics, and find the right fit for your stack.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>New Relic Blog</Source>
+    <Title>10 Best Log Management Tools for Engineering Teams</Title>
+    <ExtractedTags>DevOps, Observability</ExtractedTags>
+    <ReferenceURL>https://newrelic.com/blog/log/log-management-tools</ReferenceURL>
+    <SummaryPayload>Compare the best log management tools for engineering teams on search speed, trace correlation, cost controls, and pricing models at scale.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>New Relic Blog</Source>
+    <Title>8 Best Microservices Monitoring Tools for Engineering Teams</Title>
+    <ExtractedTags>DevOps</ExtractedTags>
+    <ReferenceURL>https://newrelic.com/blog/observability/microservices-monitoring-tools</ReferenceURL>
+    <SummaryPayload>Compare the best microservices monitoring tools for engineering teams on distributed tracing, service maps, OpenTelemetry support, and pricing.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>New Relic Blog</Source>
+    <Title>9 Best LogicMonitor Alternatives for Hybrid IT Monitoring</Title>
+    <ExtractedTags>DevOps</ExtractedTags>
+    <ReferenceURL>https://newrelic.com/blog/observability/logicmonitor-alternatives</ReferenceURL>
+    <SummaryPayload>Compare the best LogicMonitor alternatives for hybrid infrastructure, network, and application monitoring, including pricing models and migration tips.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Kubernetes Blog</Source>
+    <Title>Kubernetes v1.38: Per-Pod PID Limits in Alpha</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their
+own process ID (PID) limits. This builds on the node-level PID limiting that
+has been available since Kubernetes 1.14, filling a gap that cluster operators
+and application developers have felt as workloads have grown</SummaryPayload>
+  </TrendItem>
 </MarketIngestion>
