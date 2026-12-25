@@ -245539,4 +245539,83 @@ own process ID (PID) limits. This builds on the node-level PID limiting that
 has been available since Kubernetes 1.14, filling a gap that cluster operators
 and application developers have felt as workloads have grown</SummaryPayload>
   </TrendItem>
+  <TrendItem>
+    <Source>Stack Overflow Blog</Source>
+    <Title>Agents on a leash: Agentic AI remains mostly single-agent and monitored at work</Title>
+    <ExtractedTags>se-tech, se-stackoverflow, ai, pulse-survey</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/</ReferenceURL>
+    <SummaryPayload>AI’s impact on software engineering continues, and more and more of that AI is packaged as agents as results from our newest pulse survey show agentic usage has almost doubled (59%) since we last asked about it in our annual Developer Survey</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Stack Overflow Blog</Source>
+    <Title>“It builds” is not “it's trustworthy”</Title>
+    <ExtractedTags>cc-by-sa, contributed, building-software</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/</ReferenceURL>
+    <SummaryPayload/>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio</Title>
+    <ExtractedTags>Large language models, AI coding agents, AI Harness, Development, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/openfrognano-4b-coding-agent/en/headerimage/openfrognano-4b-1798142675192.jpeg&quot; /&gt;&lt;p&gt;OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the comple</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action</Title>
+    <ExtractedTags>IBM, AI Policy, Policy as Code, Terraform, AI Security, Hashicorp, Infrastructure as Code, DevOps, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/en/headerimage/generatedHeaderImage-1797333856340.jpg&quot; /&gt;&lt;p&gt;HashiCorp and IBM are looking to close a persistent gap in enterprise security: turning infrastructure vulnerability findings into controlled, verifiable remediati</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Testing AI Systems: Same Techniques on a Different Landscape</Title>
+    <ExtractedTags>Statistics, Agile, Testing, Agile Conferences, Risk, Patterns and Practices, Monitoring, Agile Practices, Metrics, Artificial Intelligence, Development, Culture &amp; Methods, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/testing-AI-systems/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/testing-AI-systems/en/headerimage/header-1797858314418.jpg&quot; /&gt;&lt;p&gt;Testing is about looking for information to reduce uncertainty. AI adds new risks (hallucinations, biases, non-determinism), but risk-based testing remains the same. Teams can shift from sin</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Article: InfoQ Software Architecture and Design Trends Report - 2026</Title>
+    <ExtractedTags>InfoQ Trends Report, Quantum Computing, Retrieval-Augmented Generation, Micro Frontends, Durable Execution, OpenTelemetry, InfoQ Trends Report 2026, Modular Monolith, Architecture as Code, Spec Driven Development, Agentic AI Architecture, AI Harness, Artificial Intelligence, Context Engineering, Green Software, AI Assisted Coding, Large language models, Cell-Based Architecture, Architecture Decision Records, Model Context Protocol (MCP), GraphQL, Privacy, Edge Computing, EU Digital Sovereignty, AI Security, Sociotechnical Architecture, Architecture &amp; Design, article</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/architecture-trends-2026/en/headerimage/architecture-design-graph-2026-1797936302627.jpg&quot; /&gt;&lt;p&gt;InfoQ's 2026 Architecture and Design Trends Report finds AI dominating the Innovators and Early Adopters categories.  Key topics include AI gateways, harness engine</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor</Title>
+    <ExtractedTags>.NET 10, .NET Core, .NET 9, .NET 11, .NET, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/microsoft-winapp-cli-09/en/headerimage/generatedHeaderImage-1798055406893.jpg&quot; /&gt;&lt;p&gt;Microsoft has released WinApp CLI 0.9.0, the Windows App Development CLI, which remains in public preview. The release adds experimental DevTools, Hot Reload, and render p</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte</Title>
+    <ExtractedTags>Svelte, TypeScript, Vue.js, JavaScript, Web Development, React, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/skullet-skeleton-loader-react/en/headerimage/generatedHeaderImage-1798014100855.jpg&quot; /&gt;&lt;p&gt;Skullet is an open-source library by Lochie Axon that generates skeleton loading states automatically. It measures content rendered unseen, using sample data, and tr</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>I Spent 2026 Evaluating 39 OCR Engines on 6 Tasks</Title>
+    <ExtractedTags>Machine Learning, Data Science, Ocr, Ocr Software, Benchmark, Vlm, Editor Picks</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;How Gemini, Claude, Qwen, Mistral, Textract, and others compare on text, tables, schema, geometry, and price&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/&quot;&gt;I Spent 2026 Evaluating 39 OCR Engines on 6 Tasks&lt;/a&gt; appeared first on &lt;a href=</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.</Title>
+    <ExtractedTags>Reinforcement Learning, Robotics, Machine Learning, Reproducibility, Editor's Picks, Domain Randomization</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;A seed bug, a MuJoCo friction rule, and 4,500 test tries on a laptop show why one RL run can bury a method that actually works.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/&quot;&gt;I Trained My MuJoCo Robot Once. Five Se</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>New Relic Blog</Source>
+    <Title>From &quot;SAP unavailable&quot; to root cause with RISE visibility</Title>
+    <ExtractedTags>SAP Monitoring</ExtractedTags>
+    <ReferenceURL>https://newrelic.com/blog/observability/new-relic-sap-logserv-integration-for-aws</ReferenceURL>
+    <SummaryPayload>New Relic Observability for SAP LogServ integration for AWS</SummaryPayload>
+  </TrendItem>
 </MarketIngestion>

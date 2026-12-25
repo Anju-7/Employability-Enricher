@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<MarketIngestion date="2026-12-24" record_count="61" status="SUCCESS">
+<MarketIngestion date="2026-12-25" record_count="64" status="SUCCESS">
   <TrendItem>
     <Source>AWS Machine Learning</Source>
     <Title>Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore</Title>
@@ -141,23 +141,59 @@
     <SummaryPayload>QyrusAI built AI Session on Amazon Bedrock AgentCore and AWS Device Farm and estimates it lowers mobile testing costs by 79%, with reviewable evidence from real Android and iOS devices. See how QyrusAI turns a natural-language test objective into a managed, auditable agent run on AWS.</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Netflix Tech Blog</Source>
-    <Title>Building a Real-Time Ads Entity Graph</Title>
-    <ExtractedTags>General Tech</ExtractedTags>
-    <ReferenceURL>https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;By: &lt;a href=&quot;https://www.linkedin.com/in/thegerardtaylor/&quot;&gt;&lt;em&gt;Gerard Taylor&lt;/em&gt;&lt;/a&gt;&lt;em&gt;, &lt;/em&gt;&lt;a href=&quot;https://www.linkedin.com/in/gpesma/&quot;&gt;&lt;em&gt;George Pesmazoglou&lt;/em&gt;&lt;/a&gt;&lt;em&gt;, &lt;/em&gt;&lt;a href=&quot;https://www.linkedin.com/in/quesadaalejandro/&quot;&gt;&lt;em&gt;Alejandro Quesada&lt;/em&gt;&lt;/a&gt;&lt;em&gt; and &lt;/em&gt;&lt;a href=&quot;http</SummaryPayload>
+    <Source>Meta Engineering</Source>
+    <Title>Accelerating Meta’s Migration to Post-Quantum Cryptography</Title>
+    <ExtractedTags>Security &amp; Privacy</ExtractedTags>
+    <ReferenceURL>https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us to accelerate our transition in order t</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Netflix Tech Blog</Source>
-    <Title>Generative Recommendation at Netflix with Semantic IDs</Title>
-    <ExtractedTags>large-language-models, post-training, generative-recommendation, semantic-id, personalization</ExtractedTags>
-    <ReferenceURL>https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish Rastogi&lt;/p&gt;&lt;p&gt;A newly released show arrives with a synopsis, a cast, and plenty of inform</SummaryPayload>
+    <Source>Kubernetes Blog</Source>
+    <Title>Kubernetes v1.38: Per-Pod PID Limits in Alpha</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their
+own process ID (PID) limits. This builds on the node-level PID limiting that
+has been available since Kubernetes 1.14, filling a gap that cluster operators
+and application developers have felt as workloads have grown</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Kubernetes Blog</Source>
+    <Title>Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;A &lt;a href=&quot;https://kubernetes.io/docs/tutorials/security/seccomp/&quot;&gt;seccomp&lt;/a&gt; profile restricts which system
+calls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile
+from an OCI registry, the same way it pulls its container images. With the
+alpha &lt;code&gt;SecurityProfileOCI&lt;</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Kubernetes Blog</Source>
+    <Title>Kubernetes v1.38: kubectl user preferences (kuberc) are now stable</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Kubernetes has always been rather strict when it comes to backwards compatibility.
+You can read about it in the &lt;a href=&quot;https://kubernetes.io/releases/version-skew-policy/#kubectl&quot;&gt;version skew policy&lt;/a&gt;
+or in the &lt;a href=&quot;https://kubernetes.io/docs/reference/deprecation-policy/#deprecating-a-f</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Stack Overflow Blog</Source>
+    <Title>Agents on a leash: Agentic AI remains mostly single-agent and monitored at work</Title>
+    <ExtractedTags>se-tech, se-stackoverflow, ai, pulse-survey</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/</ReferenceURL>
+    <SummaryPayload>AI’s impact on software engineering continues, and more and more of that AI is packaged as agents as results from our newest pulse survey show agentic usage has almost doubled (59%) since we last asked about it in our annual Developer Survey</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Stack Overflow Blog</Source>
+    <Title>“It builds” is not “it's trustworthy”</Title>
+    <ExtractedTags>cc-by-sa, contributed, building-software</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/</ReferenceURL>
+    <SummaryPayload/>
   </TrendItem>
   <TrendItem>
     <Source>Stack Overflow Blog</Source>
     <Title>Mind the gap: Closing the AI trust gap for developers</Title>
-    <ExtractedTags>business, ai, engineering-leadership, tech-jobs, ai-coding</ExtractedTags>
+    <ExtractedTags>business, ai, engineering-leadership, tech-jobs, ai-coding, se-tech, se-stackoverflow</ExtractedTags>
     <ReferenceURL>https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/</ReferenceURL>
     <SummaryPayload>Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing unacceptable risks and technical debt that will burden you down the line.</SummaryPayload>
   </TrendItem>
@@ -188,6 +224,64 @@
     <ExtractedTags>developer-survey</ExtractedTags>
     <ReferenceURL>https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/</ReferenceURL>
     <SummaryPayload>Before the new results drop, let&amp;#x27;s see what  previous years looked like.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Netflix Tech Blog</Source>
+    <Title>Building a Real-Time Ads Entity Graph</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;By: &lt;a href=&quot;https://www.linkedin.com/in/thegerardtaylor/&quot;&gt;&lt;em&gt;Gerard Taylor&lt;/em&gt;&lt;/a&gt;&lt;em&gt;, &lt;/em&gt;&lt;a href=&quot;https://www.linkedin.com/in/gpesma/&quot;&gt;&lt;em&gt;George Pesmazoglou&lt;/em&gt;&lt;/a&gt;&lt;em&gt;, &lt;/em&gt;&lt;a href=&quot;https://www.linkedin.com/in/quesadaalejandro/&quot;&gt;&lt;em&gt;Alejandro Quesada&lt;/em&gt;&lt;/a&gt;&lt;em&gt; and &lt;/em&gt;&lt;a href=&quot;http</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Martin Fowler</Source>
+    <Title>Fragments: December 21</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://martinfowler.com/fragments/2026-12-21.html</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Here’s a second batch of notes from the &lt;a href=&quot;https://martinfowler.com/bliki/FutureOfSoftwareDevelopment.html&quot;&gt;Thoughtworks Future of Software Development Retreat&lt;/a&gt; in Rishikesh.&lt;/p&gt;
+
+&lt;p&gt;In one conversation about AI my interlocutor observed that the limit on how fast you can make a car go is</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio</Title>
+    <ExtractedTags>Large language models, AI coding agents, AI Harness, Development, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/openfrognano-4b-coding-agent/en/headerimage/openfrognano-4b-1798142675192.jpeg&quot; /&gt;&lt;p&gt;OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the comple</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action</Title>
+    <ExtractedTags>IBM, AI Policy, Policy as Code, Terraform, AI Security, Hashicorp, Infrastructure as Code, DevOps, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/en/headerimage/generatedHeaderImage-1797333856340.jpg&quot; /&gt;&lt;p&gt;HashiCorp and IBM are looking to close a persistent gap in enterprise security: turning infrastructure vulnerability findings into controlled, verifiable remediati</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Testing AI Systems: Same Techniques on a Different Landscape</Title>
+    <ExtractedTags>Statistics, Agile, Testing, Agile Conferences, Risk, Patterns and Practices, Monitoring, Agile Practices, Metrics, Artificial Intelligence, Development, Culture &amp; Methods, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/testing-AI-systems/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/testing-AI-systems/en/headerimage/header-1797858314418.jpg&quot; /&gt;&lt;p&gt;Testing is about looking for information to reduce uncertainty. AI adds new risks (hallucinations, biases, non-determinism), but risk-based testing remains the same. Teams can shift from sin</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Article: InfoQ Software Architecture and Design Trends Report - 2026</Title>
+    <ExtractedTags>InfoQ Trends Report, Quantum Computing, Retrieval-Augmented Generation, Micro Frontends, Durable Execution, OpenTelemetry, InfoQ Trends Report 2026, Modular Monolith, Architecture as Code, Spec Driven Development, Agentic AI Architecture, AI Harness, Artificial Intelligence, Context Engineering, Green Software, AI Assisted Coding, Large language models, Cell-Based Architecture, Architecture Decision Records, Model Context Protocol (MCP), GraphQL, Privacy, Edge Computing, EU Digital Sovereignty, AI Security, Sociotechnical Architecture, Architecture &amp; Design, article</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/architecture-trends-2026/en/headerimage/architecture-design-graph-2026-1797936302627.jpg&quot; /&gt;&lt;p&gt;InfoQ's 2026 Architecture and Design Trends Report finds AI dominating the Innovators and Early Adopters categories.  Key topics include AI gateways, harness engine</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor</Title>
+    <ExtractedTags>.NET 10, .NET Core, .NET 9, .NET 11, .NET, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/microsoft-winapp-cli-09/en/headerimage/generatedHeaderImage-1798055406893.jpg&quot; /&gt;&lt;p&gt;Microsoft has released WinApp CLI 0.9.0, the Windows App Development CLI, which remains in public preview. The release adds experimental DevTools, Hot Reload, and render p</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte</Title>
+    <ExtractedTags>Svelte, TypeScript, Vue.js, JavaScript, Web Development, React, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/skullet-skeleton-loader-react/en/headerimage/generatedHeaderImage-1798014100855.jpg&quot; /&gt;&lt;p&gt;Skullet is an open-source library by Lochie Axon that generates skeleton loading states automatically. It measures content rendered unseen, using sample data, and tr</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
@@ -253,53 +347,20 @@
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/strands-harness-optimizer/en/headerimage/generatedHeaderImage-1797775067249.jpg&quot; /&gt;&lt;p&gt;AWS released harness optimization for Strands Evals, a feature that automatically tunes agent harness settings and prompts to maximize a target objective subject to cons</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Article: AI-Assisted Discovery of Legacy Systems: Recovering Business Context and System Structure in Apache OFBiz</Title>
-    <ExtractedTags>QCon Certification Program, Domain Driven Design, Agents, Architecture ICSAET, Legacy Code, Service Discovery, Architecture, Architecture &amp; Design, article</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/articles/ai-legacy-system-discovery-ofbiz/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/ai-legacy-system-discovery-ofbiz/en/headerimage/ai-legacy-system-discovery-ofbiz-header-1797590268396.jpg&quot; /&gt;&lt;p&gt;Modernizing legacy systems starts with discovery - and AI agents can speed it up without replacing human judgment. This Apache OFBiz case study cov</SummaryPayload>
+    <Source>Towards Data Science</Source>
+    <Title>I Spent 2026 Evaluating 39 OCR Engines on 6 Tasks</Title>
+    <ExtractedTags>Machine Learning, Data Science, Ocr, Ocr Software, Benchmark, Vlm, Editor Picks</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;How Gemini, Claude, Qwen, Mistral, Textract, and others compare on text, tables, schema, geometry, and price&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/&quot;&gt;I Spent 2026 Evaluating 39 OCR Engines on 6 Tasks&lt;/a&gt; appeared first on &lt;a href=</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Inside Honeycomb's Move from Lambda Functions to Managed Instances</Title>
-    <ExtractedTags>Observability, AWS Lambda, DevOps, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/honeycomb-lambda-functions/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/honeycomb-lambda-functions/en/headerimage/generatedHeaderImage-1797807794139.jpg&quot; /&gt;&lt;p&gt;Honeycomb, the observability vendor, has published an account of moving the bulk of its query compute from AWS Lambda Functions to AWS Lambda Managed Instances, which r</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Chrome 157 Ships HTML-in-Canvas: Letting Live DOM Render inside 2D, WebGL and WebGPU Scenes</Title>
-    <ExtractedTags>Chrome, JavaScript, Web Development, HTML, Google, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/chrome-html-in-canvas/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/chrome-html-in-canvas/en/headerimage/generatedHeaderImage-1797870372076.jpg&quot; /&gt;&lt;p&gt;Chrome 157 ships the HTML-in-Canvas API by default, letting developers draw live, interactive HTML inside canvas elements in 2D, WebGL and WebGPU. Drawn content stays access</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>groundcover Launches Investigations for On-Call Engineers and AI Agents</Title>
-    <ExtractedTags>Observability, Agents, Incident Response, DevOps, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/groundcover-investigations/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/groundcover-investigations/en/headerimage/header-1797718731815.jpeg&quot; /&gt;&lt;p&gt;groundcover Investigations gives on-call engineers and AI agents a shared record of production incidents. A moderator checks agent conclusions against the evidence, while engineers </SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia</Title>
-    <ExtractedTags>Jakarta EE, JDK 28, Java, Grails, Micronaut, JDK 29, Eclipse JNoSQL, Eclipse Conatia, LangChain4j, EclipseStore, Architecture &amp; Design, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/java-news-roundup-dec14-2026/en/headerimage/java-news-roundup-1797877176157.jpeg&quot; /&gt;&lt;p&gt;This week's Java roundup for December 14th, 2026, features news highlighting: the December 2026 edition of Oracle CSPUs; introducing jitNN, Eclipse Conatia and Grails M</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI</Title>
-    <ExtractedTags>TypeScript, Documentation, Agents, JavaScript, Web Development, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/storybook-11-agent-skills/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/storybook-11-agent-skills/en/headerimage/generatedHeaderImage-1797856844919.jpg&quot; /&gt;&lt;p&gt;Chromatic has released Storybook 11, which adds support for AI coding agents. It includes four agent skills, a headless CLI, stable CSF 4 type-safe stories, and improved</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Meta Engineering</Source>
-    <Title>Accelerating Meta’s Migration to Post-Quantum Cryptography</Title>
-    <ExtractedTags>Security &amp; Privacy</ExtractedTags>
-    <ReferenceURL>https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us to accelerate our transition in order t</SummaryPayload>
+    <Source>Towards Data Science</Source>
+    <Title>I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.</Title>
+    <ExtractedTags>Reinforcement Learning, Robotics, Machine Learning, Reproducibility, Editor's Picks, Domain Randomization</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;A seed bug, a MuJoCo friction rule, and 4,500 test tries on a laptop show why one RL run can bury a method that actually works.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/&quot;&gt;I Trained My MuJoCo Robot Once. Five Se</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Towards Data Science</Source>
@@ -358,21 +419,11 @@
 &lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/&quot;&gt;Inverse Problem Identifiability, Ex</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Towards Data Science</Source>
-    <Title>10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%</Title>
-    <ExtractedTags>Large Language Models, Hallucination, Generative Ai, Statistics, Llm, Llm Evaluation</ExtractedTags>
-    <ReferenceURL>https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;On a simulated birthday-recall test, standard 0/1 grading scored both near 90%, while a -1 penalty for wrong answers ranked the abstaining model first.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/&quot;&gt;10x More Data Cut</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Martin Fowler</Source>
-    <Title>Fragments: December 21</Title>
-    <ExtractedTags>General Tech</ExtractedTags>
-    <ReferenceURL>https://martinfowler.com/fragments/2026-12-21.html</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;Here’s a second batch of notes from the &lt;a href=&quot;https://martinfowler.com/bliki/FutureOfSoftwareDevelopment.html&quot;&gt;Thoughtworks Future of Software Development Retreat&lt;/a&gt; in Rishikesh.&lt;/p&gt;
-
-&lt;p&gt;In one conversation about AI my interlocutor observed that the limit on how fast you can make a car go is</SummaryPayload>
+    <Source>New Relic Blog</Source>
+    <Title>From &quot;SAP unavailable&quot; to root cause with RISE visibility</Title>
+    <ExtractedTags>SAP Monitoring</ExtractedTags>
+    <ReferenceURL>https://newrelic.com/blog/observability/new-relic-sap-logserv-integration-for-aws</ReferenceURL>
+    <SummaryPayload>New Relic Observability for SAP LogServ integration for AWS</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>New Relic Blog</Source>
@@ -415,34 +466,5 @@
     <ExtractedTags>DevOps</ExtractedTags>
     <ReferenceURL>https://newrelic.com/blog/observability/logicmonitor-alternatives</ReferenceURL>
     <SummaryPayload>Compare the best LogicMonitor alternatives for hybrid infrastructure, network, and application monitoring, including pricing models and migration tips.</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Kubernetes Blog</Source>
-    <Title>Kubernetes v1.38: Per-Pod PID Limits in Alpha</Title>
-    <ExtractedTags>General Tech</ExtractedTags>
-    <ReferenceURL>https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their
-own process ID (PID) limits. This builds on the node-level PID limiting that
-has been available since Kubernetes 1.14, filling a gap that cluster operators
-and application developers have felt as workloads have grown</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Kubernetes Blog</Source>
-    <Title>Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)</Title>
-    <ExtractedTags>General Tech</ExtractedTags>
-    <ReferenceURL>https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;A &lt;a href=&quot;https://kubernetes.io/docs/tutorials/security/seccomp/&quot;&gt;seccomp&lt;/a&gt; profile restricts which system
-calls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile
-from an OCI registry, the same way it pulls its container images. With the
-alpha &lt;code&gt;SecurityProfileOCI&lt;</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Kubernetes Blog</Source>
-    <Title>Kubernetes v1.38: kubectl user preferences (kuberc) are now stable</Title>
-    <ExtractedTags>General Tech</ExtractedTags>
-    <ReferenceURL>https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;Kubernetes has always been rather strict when it comes to backwards compatibility.
-You can read about it in the &lt;a href=&quot;https://kubernetes.io/releases/version-skew-policy/#kubectl&quot;&gt;version skew policy&lt;/a&gt;
-or in the &lt;a href=&quot;https://kubernetes.io/docs/reference/deprecation-policy/#deprecating-a-f</SummaryPayload>
   </TrendItem>
 </MarketIngestion>
