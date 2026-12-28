@@ -252935,4 +252935,33 @@ Abstract: AI coworkers in a team's chat channels need one shared memory for many
     <SummaryPayload>arXiv:2612.36514v2 Announce Type: replace-cross 
 Abstract: Intermediate representations offer a way to transfer the visual-semantic knowledge of pretrained vision-language models (VLMs) to robot manipulation by connecting task understanding with execution. We introduce HingeTrace, a hierarchical fra</SummaryPayload>
   </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates</Title>
+    <ExtractedTags>AI coding agents, Jetpack Compose, Mobile, Android, Google, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/android-cli-skills-updates/en/headerimage/google-agetn-distraction-1798396090425.jpeg&quot; /&gt;&lt;p&gt;Google has expanded the Android CLI and the Android skills repository to enhance AI-assisted Android development across the whole development lifecycle, from UI im</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs</Title>
+    <ExtractedTags>TypeScript, Verification, AI Coding, Functional Programming, Architecture &amp; Design, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/bend-formal-autoresearch-loops/en/headerimage/generatedHeaderImage-1798356344545.jpg&quot; /&gt;&lt;p&gt;Victor Taelin, a functional programming researcher, presented Bend 2 at the SF Lean Meetup. Bend 2 is a Python-like language with automatic parallelism that compile</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?</Title>
+    <ExtractedTags>Linux, Claude, Local Inference, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/claude-local-machine/en/headerimage/claude-1798269403127.jpeg&quot; /&gt;&lt;p&gt;Giorgio Natili's audit of Claude Desktop on macOS found 23.6 GB of local data, including a 19 GB Ubuntu virtual machine used by Cowork mode. Only about 318 MB was user work. Deleting the</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox</Title>
+    <ExtractedTags>Deep Dives, Llm, Python, Cybersecurity, Prompt Injection, Ai Security, Artificial Inteligence, Editor Picks</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;A practical comparison of three open-source detectors and a local LLM, based on 79 emails to a made-up customer support inbox. And why the polite attacks are the ones that get through.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-mod</SummaryPayload>
+  </TrendItem>
 </MarketIngestion>
