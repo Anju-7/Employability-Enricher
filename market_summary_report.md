@@ -1,19 +1,19 @@
 # Market Intelligence Consolidation Report
-*Generated: 2026-12-28T04:49:50.266496*
+*Generated: 2026-12-29T05:56:52.375996*
 
-**Total Tracked Trends:** 31761
+**Total Tracked Trends:** 31777
 
 ## Top Sources
 - **ArXiv AI**: 16650 articles
 - **ArXiv LG**: 11402 articles
 - **ArXiv ML**: 1949 articles
-- **InfoQ**: 607 articles
-- **AWS Machine Learning**: 397 articles
-- **Towards Data Science**: 323 articles
-- **Stack Overflow Blog**: 97 articles
+- **InfoQ**: 614 articles
+- **AWS Machine Learning**: 400 articles
+- **Towards Data Science**: 325 articles
+- **Stack Overflow Blog**: 99 articles
 - **New Relic Blog**: 92 articles
 - **AWS Architecture**: 71 articles
-- **Meta Engineering**: 40 articles
+- **Meta Engineering**: 41 articles
 
 ## Top Extracted Tags
 - `cs.AI`: 19170

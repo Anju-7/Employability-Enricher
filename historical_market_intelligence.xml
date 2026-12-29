@@ -252964,4 +252964,118 @@ Abstract: Intermediate representations offer a way to transfer the visual-semant
     <SummaryPayload>&lt;p&gt;A practical comparison of three open-source detectors and a local LLM, based on 79 emails to a made-up customer support inbox. And why the polite attacks are the ones that get through.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-mod</SummaryPayload>
   </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore</Title>
+    <ExtractedTags>Amazon Bedrock, Amazon Bedrock AgentCore, Customer Solutions</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/</ReferenceURL>
+    <SummaryPayload>How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every ac</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Introducing Amazon Bedrock Managed Agents for OpenAI (preview)</Title>
+    <ExtractedTags>Amazon Bedrock, Intermediate (200), Technical How-to</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/</ReferenceURL>
+    <SummaryPayload>Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent i</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock</Title>
+    <ExtractedTags>Advanced (300), Amazon Bedrock, Foundation models, Technical How-to</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/</ReferenceURL>
+    <SummaryPayload>Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configurat</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Meta Engineering</Source>
+    <Title>Astryx: Building a Design System With the Community</Title>
+    <ExtractedTags>Open Source, Web</ExtractedTags>
+    <ReferenceURL>https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since Astryx went public, t</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Netflix Tech Blog</Source>
+    <Title>From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog</Title>
+    <ExtractedTags>metaflow, artificial-intelligence, netflix-conductor</ExtractedTags>
+    <ReferenceURL>https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;&lt;em&gt;How we rebuilt the platform that runs machine learning over every title Netflix receives — creating assets like artwork, clips and synopses, and extracting insights like tags and maturity ratings — and found that most of our pipeline was waiting.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.linkedin.com/i</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey</Title>
+    <ExtractedTags>Jakarta EE, Multik, Micronaut, jHive, Eclipse Jersey, JDK 29, Glassfish, JDK 28, Apache TomEE, Quarkus, Java, Keycloak, Hardwood, Architecture &amp; Design, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/java-news-roundup-dec21-2026/en/headerimage/java-news-roundup-1798483790390.jpeg&quot; /&gt;&lt;p&gt;This week's Java roundup for December 21st, 2026, features news highlighting: the GA release of Apache TomEE 11; point releases of Hardwood and Multik; maintenance rele</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures</Title>
+    <ExtractedTags>Reliability, Microservices, Caching, Redis, Database, Design, Architecture, Distributed Systems, Development, Architecture &amp; Design, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;Grab redesigned its Merchant Data Service to contain cache failures using admission control, workload isolation, circuit breakers, traffic controls, and client-side caching to protect critical reads and limit cascading f</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Uber Automates Production Failover Testing to Strengthen Service Resilience</Title>
+    <ExtractedTags>Software Testing, Service Mesh, Load Testing, Testing, Uber, Failure, Resilience, DevOps, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/uber-failover-testing/en/headerimage/generatedHeaderImage-1797945964383.jpg&quot; /&gt;&lt;p&gt;Uber has developed a way to continuously test whether its production services can survive regional failovers, using live traffic rather than relying solely on large-scale di</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Designing AI Interaction to Foster Creativity and Help People Engage with Each Other</Title>
+    <ExtractedTags>Relationship, Communication, Claude, User Experience, User Interface, Agile Conferences, Creativity, ChatBots, Artificial Intelligence, Culture &amp; Methods, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/design-AI-interaction/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/design-AI-interaction/en/headerimage/header-1798453141241.jpg&quot; /&gt;&lt;p&gt;Conversational AI is shifting design from capturing attention to fostering attachment. Teams can study how people adapt to emotionally responsive products and explore how an AI interactio</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Article: InfoQ Java Trends Report 2026</Title>
+    <ExtractedTags>InfoQ Trends Report, Java, InfoQ Trends Report 2026, Development, article</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/articles/java-trends-report-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/java-trends-report-2026/en/headerimage/architecture-trends-2026-graph-1797929720938.jpg&quot; /&gt;&lt;p&gt;This report summarizes how the InfoQ Java editorial team and several Java Champions currently see the adoption of technology and emerging trends within the Java and</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Podcast: Java Trends Report 2026 - Discussing Insights with Holly Cummins</Title>
+    <ExtractedTags>InfoQ Trends Report, Quantum Computing, Java, Quarkus, Large language models, The InfoQ Podcast, InfoQ Trends Report 2026, Artificial Intelligence, Development, podcast</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/podcasts/java-trends-report-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/podcasts/java-trends-report-2026/en/smallimage/trend-reports-thumbnail-1797341736568.jpg&quot; /&gt;&lt;p&gt;In this episode, Holly Cummins, Senior Technical Staff Member at IBM, sat down with podcast host Michael Redlich to discuss the key trends in the Java ecosystem for 2026. To</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification</Title>
+    <ExtractedTags>Lean Code Verification, Large language models, Code Generation, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/lean-code-verification/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/lean-code-verification/en/headerimage/headerLean-1798420979896.jpg&quot; /&gt;&lt;p&gt;Levent Alpöge reports using Anthropic's Claude to produce a Lean-verified proof of the Riemann Hypothesis and its generalised form, and released only the machine-checkable formalisat</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Stack Overflow Blog</Source>
+    <Title>What about Bob? The coding agent with governance baked in</Title>
+    <ExtractedTags>podcast, se-tech, se-stackoverflow, ai</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/</ReferenceURL>
+    <SummaryPayload>Ryan chats with Neel Sundaresan, GM of AI and Automation at IBM, about building enterprise-ready coding agents like Bob 2.0 with security and governance baked in from day one.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Stack Overflow Blog</Source>
+    <Title>Is that allowed? Authentication and authorization in Model Context Protocol</Title>
+    <ExtractedTags>authorization, ai, se-tech, se-stackoverflow</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/</ReferenceURL>
+    <SummaryPayload>Learn how to protect MCP servers from unauthorized access and how authentication of MCP clients to MCP servers works.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>Extraction Models vs. Cheap LLMs: What You Get for the Lower Price</Title>
+    <ExtractedTags>LLM, Entity Extraction, Structured Output, Graphrag, Editor Picks</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;I tested GPT-6 Luna, Claude Haiku 5.5, Mistral 5 Nano and ten other models on extracting structured data from documents.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/&quot;&gt;Extraction Models vs. Cheap LLMs: What You Get for th</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>One &quot;Equals&quot; Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117</Title>
+    <ExtractedTags>Large Language Models, Llm Evaluation, Python, Data Analysis, Llm, ChatGPT</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;All 143 tied scores went to Document.md, so failing a 5.0 cuts its pass rate by 23.5 points while the ChatGPT-named file holds at 25%.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/&quot;&gt;One &amp;quot;Equals&amp;quot; Sign Flip</SummaryPayload>
+  </TrendItem>
 </MarketIngestion>
