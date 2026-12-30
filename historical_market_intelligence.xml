@@ -253078,4 +253078,69 @@ Abstract: Intermediate representations offer a way to transfer the visual-semant
     <SummaryPayload>&lt;p&gt;All 143 tied scores went to Document.md, so failing a 5.0 cuts its pass rate by 23.5 points while the ChatGPT-named file holds at 25%.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/&quot;&gt;One &amp;quot;Equals&amp;quot; Sign Flip</SummaryPayload>
   </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Reuse Layer: What compounds when AI engineers leave the room</Title>
+    <ExtractedTags>Advanced (300), Amazon Bedrock, Amazon Bedrock AgentCore, Technical How-to</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/</ReferenceURL>
+    <SummaryPayload>When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find,</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore</Title>
+    <ExtractedTags>Advanced (300), Amazon Bedrock, Amazon Bedrock AgentCore, Technical How-to</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/</ReferenceURL>
+    <SummaryPayload>Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Stack Overflow Blog</Source>
+    <Title>The results of the 2026 Developer Survey are here!</Title>
+    <ExtractedTags>developer-survey, community, se-tech, se-stackoverflow</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/</ReferenceURL>
+    <SummaryPayload>Below, we’ll highlight some of the results we found interesting about what&amp;#x27;s going in the life of technologists, their technologies, AI usage, and more.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Kubernetes Blog</Source>
+    <Title>Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Whenever a large Kubernetes cluster slows down, &lt;a href=&quot;https://kubernetes.io/docs/concepts/architecture/#etcd&quot;&gt;&lt;code&gt;etcd&lt;/code&gt;&lt;/a&gt; usually takes the blame. This however has not been the case for many years as Kubernetes &lt;a href=&quot;https://kubernetes.io/blog/2025/09/09/kubernetes-v1-34-snapshott</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>QCon AI New York 2026: The Future of the Engineering Org</Title>
+    <ExtractedTags>Software Development, AI coding agents, QCon AI 2026, Agents, Artificial Intelligence, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/future-engineering-org/en/headerimage/generatedHeaderImage-1798560678206.jpg&quot; /&gt;&lt;p&gt;At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowled</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search</Title>
+    <ExtractedTags>Retrieval-Augmented Generation, AI, ML &amp; Data Engineering, article</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/en/headerimage/header-1798466130294.jpg&quot; /&gt;&lt;p&gt;This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation. It detail</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation</Title>
+    <ExtractedTags>Chrome, JavaScript, Web Browser, Web Development, Chromium, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/lightpanda-1-zig-browser/en/headerimage/generatedHeaderImage-1798034716585.jpg&quot; /&gt;&lt;p&gt;Lightpanda 1.0, a headless browser engine written in Zig, ends two years of beta. It runs JavaScript against an in-memory DOM and works with Puppeteer, Playwright and Sel</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct</Title>
+    <ExtractedTags>LLM Applications, Ai Engineering, Agentic Ai, Prompt Engineering, Llm Evaluation, Editor's Picks</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Testing a storyboard product at three layers — the model, the task, and the agent — exposed retries that hid a 57% first-draw failure rate.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/&quot;&gt;A Grid Prompt Made Gemini Storyboard</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>Estimating the True Quality of Your AI Application With an Imperfect LLM Judge</Title>
+    <ExtractedTags>Generative AI, Llm Applications, Generative Ai, Editor Picks, Editor's Picks, Llm Evaluation</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;How to account for LLM judge errors and uncertainty when measuring product quality&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/&quot;&gt;Estimating the True Quality of Your AI Application With an Imperfect LLM Judg</SummaryPayload>
+  </TrendItem>
 </MarketIngestion>
