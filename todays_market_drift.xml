@@ -1,5 +1,54 @@
 <?xml version="1.0" ?>
-<MarketIngestion date="2026-12-30" record_count="35" status="SUCCESS">
+<MarketIngestion date="2026-12-31" record_count="42" status="SUCCESS">
+  <TrendItem>
+    <Source>AWS Architecture</Source>
+    <Title>Best practices for Well-Architected optimization with AWS Ops Agent – Part 3</Title>
+    <ExtractedTags>Advanced (300), AWS Well-Architected, Best Practices</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3/</ReferenceURL>
+    <SummaryPayload>In the final post of the series, put your Well-Architected optimization recommendations to work with AWS Ops Agent: ask the agent about them, apply fixes through change control, share optimization profiles with workload teams, report across your organization, and shift left by reviewing infrastructu</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Architecture</Source>
+    <Title>Best practices for Well-Architected optimization with AWS Ops Agent – Part 2</Title>
+    <ExtractedTags>Advanced (300), AWS Well-Architected, Best Practices</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2/</ReferenceURL>
+    <SummaryPayload>Part 2 of the series goes deeper into tuning Well-Architected optimization in AWS Ops Agent: define application context and boundaries, choose Well-Architected pillars, write goals it can rank against, and turn on the data sources that sharpen recommendations for your own environment.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Architecture</Source>
+    <Title>Best practices for Well-Architected optimization with AWS Ops Agent – Part 1</Title>
+    <ExtractedTags>Advanced (300), AWS Well-Architected, Best Practices</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-1/</ReferenceURL>
+    <SummaryPayload>Well-Architected optimization, from AWS Support and integrated with AWS Ops Agent, continuously analyzes your accounts and delivers prioritized recommendations across cost, security, resilience, and performance. In this first post of a three-part series, learn how to design and onboard optimization </SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters</Title>
+    <ExtractedTags>Amazon SageMaker AI, Amazon SageMaker HyperPod, Announcements, Expert (400)</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/</ReferenceURL>
+    <SummaryPayload>Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>How Senpex built a logistics MCP server on Amazon Bedrock AgentCore</Title>
+    <ExtractedTags>Amazon Bedrock AgentCore, Customer Solutions, Foundational (100)</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/</ReferenceURL>
+    <SummaryPayload>Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Dropbox transforms product launch process with AWS Quick</Title>
+    <ExtractedTags>AWS Quick, Customer Solutions</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/</ReferenceURL>
+    <SummaryPayload>Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowled</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>From first sign-in to working app: AWS Quick User Group – Bengaluru</Title>
+    <ExtractedTags>AWS Quick, Foundational (100), Thought Leadership</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/</ReferenceURL>
+    <SummaryPayload>Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and ho</SummaryPayload>
+  </TrendItem>
   <TrendItem>
     <Source>AWS Machine Learning</Source>
     <Title>Reuse Layer: What compounds when AI engineers leave the room</Title>
@@ -36,6 +85,13 @@
     <SummaryPayload>Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configurat</SummaryPayload>
   </TrendItem>
   <TrendItem>
+    <Source>Kubernetes Blog</Source>
+    <Title>Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Whenever a large Kubernetes cluster slows down, &lt;a href=&quot;https://kubernetes.io/docs/concepts/architecture/#etcd&quot;&gt;&lt;code&gt;etcd&lt;/code&gt;&lt;/a&gt; usually takes the blame. This however has not been the case for many years as Kubernetes &lt;a href=&quot;https://kubernetes.io/blog/2025/09/09/kubernetes-v1-34-snapshott</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
     <Source>Meta Engineering</Source>
     <Title>Astryx: Building a Design System With the Community</Title>
     <ExtractedTags>Open Source, Web</ExtractedTags>
@@ -48,6 +104,13 @@
     <ExtractedTags>metaflow, artificial-intelligence, netflix-conductor</ExtractedTags>
     <ReferenceURL>https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4</ReferenceURL>
     <SummaryPayload>&lt;p&gt;&lt;em&gt;How we rebuilt the platform that runs machine learning over every title Netflix receives — creating assets like artwork, clips and synopses, and extracting insights like tags and maturity ratings — and found that most of our pipeline was waiting.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.linkedin.com/i</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Stack Overflow Blog</Source>
+    <Title>Building shared coding guidelines for AI (and people too)</Title>
+    <ExtractedTags>se-tech, se-stackoverflow, ai, code-review</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/</ReferenceURL>
+    <SummaryPayload>Coding guidelines and standards for agents need to be a little different—more explicit, demonstrative of patterns, and obvious.</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Stack Overflow Blog</Source>
@@ -71,25 +134,39 @@
     <SummaryPayload>Learn how to protect MCP servers from unauthorized access and how authentication of MCP clients to MCP servers works.</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Stack Overflow Blog</Source>
-    <Title>AI is becoming a second brain at the expense of your first one</Title>
-    <ExtractedTags>se-stackoverflow, se-tech, ai</ExtractedTags>
-    <ReferenceURL>https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/</ReferenceURL>
-    <SummaryPayload>The risk isn’t just that we’ll get lazy and become lousy at critical thinking; the risk is that we’ll outsource our judgement and lose the ability to make qualitative, moral, and interpersonal judgments altogether.</SummaryPayload>
+    <Source>InfoQ</Source>
+    <Title>Uber Migrates its Huge Data Lake to the Cloud Without Halting Production</Title>
+    <ExtractedTags>Uber, Hadoop, Cloud Migration, Google Cloud Platform, Data Lineage, Architecture &amp; Design, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/uber-data-lake-migration/en/headerimage/uber-breach-mfa-fatigue-1798646340918.jpeg&quot; /&gt;&lt;p&gt;Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production operatio</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Stack Overflow Blog</Source>
-    <Title>A Markdown file isn’t a guardrail</Title>
-    <ExtractedTags>podcast, se-tech, se-stackoverflow, security, running-software</ExtractedTags>
-    <ReferenceURL>https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/</ReferenceURL>
-    <SummaryPayload>Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution.</SummaryPayload>
+    <Source>InfoQ</Source>
+    <Title>Agoda Simplifies Complex Filter State Management with RSQL in URLs</Title>
+    <ExtractedTags>Backend For Frontend, Database, Java, Web Development, Query, Architecture &amp; Design, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;Agoda adopted RSQL-based URL state management in its internal Supply CRM to make complex filtered views shareable and bookmarkable. The approach uses a common filter expression that the frontend and backend independently</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Kubernetes Blog</Source>
-    <Title>Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations</Title>
-    <ExtractedTags>General Tech</ExtractedTags>
-    <ReferenceURL>https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;Whenever a large Kubernetes cluster slows down, &lt;a href=&quot;https://kubernetes.io/docs/concepts/architecture/#etcd&quot;&gt;&lt;code&gt;etcd&lt;/code&gt;&lt;/a&gt; usually takes the blame. This however has not been the case for many years as Kubernetes &lt;a href=&quot;https://kubernetes.io/blog/2025/09/09/kubernetes-v1-34-snapshott</SummaryPayload>
+    <Source>InfoQ</Source>
+    <Title>Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution</Title>
+    <ExtractedTags>Change Data Capture, Apache Flink, Streaming, Apache Kafka, QCon London 2026, Transcripts, Apache Arrow, Real-Time Data, Data Lake, Architecture, Apache Iceberg, AI, ML &amp; Data Engineering, Architecture &amp; Design, presentation</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/en/mediumimage/medium-1795610225564.jpg&quot; /&gt;&lt;p&gt;Giannis Polyzos and Anton Borisov explore Apache Fluss, an open-source streaming storage engine designed for the Streamhouse architecture. They explain how modelin</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races</Title>
+    <ExtractedTags>MacOS, Mobile, Swift, Structured Concurrency, iOS, Development, article</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/en/headerimage/swift-concurrency-stale-results-cancellation-races-header-1797933465394.jpg&quot; /&gt;&lt;p&gt;In this article, we will examine how to manage asynchronous state update involving shared network requests and </SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup</Title>
+    <ExtractedTags>TypeScript, Rust, JavaScript, Web Development, Package Managers, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/parcel-3-alpha-rust/en/headerimage/generatedHeaderImage-1798044942573.jpg&quot; /&gt;&lt;p&gt;Parcel 3 alpha, released in November 2026, rewrites the bundler in Rust as a single native binary without Node.js. The project reports much faster cold builds and lower memory</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
@@ -162,39 +239,20 @@
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/lean-code-verification/en/headerimage/headerLean-1798420979896.jpg&quot; /&gt;&lt;p&gt;Levent Alpöge reports using Anthropic's Claude to produce a Lean-verified proof of the Riemann Hypothesis and its generalised form, and released only the machine-checkable formalisat</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates</Title>
-    <ExtractedTags>AI coding agents, Jetpack Compose, Mobile, Android, Google, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/android-cli-skills-updates/en/headerimage/google-agetn-distraction-1798396090425.jpeg&quot; /&gt;&lt;p&gt;Google has expanded the Android CLI and the Android skills repository to enhance AI-assisted Android development across the whole development lifecycle, from UI im</SummaryPayload>
+    <Source>Towards Data Science</Source>
+    <Title>LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861</Title>
+    <ExtractedTags>Large Language Models, Artificial Intelligence, Neurosymbolic Ai, Knowledge Representation, Ai Safety, Question Answering</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/llm-written-prolog-knowledge-bases-beat-rag-0968-f1-to-0861/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Claude encodes text as Prolog facts and SWI-Prolog answers each question with a checkable proof; across 84 formalisms, query grounding mattered most.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/llm-written-prolog-knowledge-bases-beat-rag-0968-f1-to-0861/&quot;&gt;LLM-Written Prolog Knowledge </SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Bend 2: a New Fast Language for LLMs with Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs</Title>
-    <ExtractedTags>TypeScript, Verification, AI Coding, Functional Programming, Architecture &amp; Design, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/bend-formal-autoresearch-loops/en/headerimage/generatedHeaderImage-1798356344545.jpg&quot; /&gt;&lt;p&gt;Victor Taelin, a functional programming researcher, presented Bend 2 at the SF Lean Meetup. Bend 2 is a Python-like language with automatic parallelism that compile</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?</Title>
-    <ExtractedTags>Linux, Claude, Local Inference, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/claude-local-machine/en/headerimage/claude-1798269403127.jpeg&quot; /&gt;&lt;p&gt;Giorgio Natili's audit of Claude Desktop on macOS found 23.6 GB of local data, including a 19 GB Ubuntu virtual machine used by Cowork mode. Only about 318 MB was user work. Deleting the </SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems</Title>
-    <ExtractedTags>TypeScript, Rust, AI Assisted Coding, JavaScript, Ruby, Architecture &amp; Design, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/types-make-agents-no-better/en/headerimage/generatedHeaderImage-1798329026199.jpg&quot; /&gt;&lt;p&gt;Evil Martians recently published an empirical study concluding that static types may not alter agents’ ability to solve coding problems (i.e., the pass rate). While th</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Netflix at QCon AI NY 2026: One Infrastructure, Every Model</Title>
-    <ExtractedTags>Kubernetes, Netflix, Large language models, Model Inference, QCon AI New York 2026, AI Architecture, AI, ML &amp; Data Engineering, Architecture &amp; Design, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second across more than 300 models. They covered</SummaryPayload>
+    <Source>Towards Data Science</Source>
+    <Title>Affine Transformations and Homography, Explained</Title>
+    <ExtractedTags>Artificial Intelligence, Algebra, Computer Vision, Image Processing, Linear Algebra, Homography, Affine</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/affine-transformations-and-homography-explained/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;A visual derivation, from simple 2x2 transformations to the eigenvector that gives you the homography matrix&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/affine-transformations-and-homography-explained/&quot;&gt;Affine Transformations and Homography, Explained&lt;/a&gt; appeared first on &lt;a href=&quot;ht</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Towards Data Science</Source>
@@ -243,13 +301,5 @@
     <ReferenceURL>https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/</ReferenceURL>
     <SummaryPayload>&lt;p&gt;How you can build a skill in Claude to set up a consistent design for all your dashboards&lt;/p&gt;
 &lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/&quot;&gt;Teaching Claude My Dashboard Style With One Reusable Skill&lt;/a&gt; appeared first on &lt;a href=&quot;</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Towards Data Science</Source>
-    <Title>4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts</Title>
-    <ExtractedTags>LLM Applications, YouTube, Claude Code, Agentic Workflows, AI Agents, Editor's Picks</ExtractedTags>
-    <ReferenceURL>https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;Skills as commands, plain files as memory, a graph for cross-file questions, and a shot review page, drawn from 634 lessons and shared on GitHub.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/&quot;&gt;4 Design Choices Behi</SummaryPayload>
   </TrendItem>
 </MarketIngestion>
