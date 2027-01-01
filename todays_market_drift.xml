@@ -1,25 +1,11 @@
 <?xml version="1.0" ?>
-<MarketIngestion date="2026-12-31" record_count="42" status="SUCCESS">
+<MarketIngestion date="2027-01-01" record_count="45" status="SUCCESS">
   <TrendItem>
-    <Source>AWS Architecture</Source>
-    <Title>Best practices for Well-Architected optimization with AWS Ops Agent – Part 3</Title>
-    <ExtractedTags>Advanced (300), AWS Well-Architected, Best Practices</ExtractedTags>
-    <ReferenceURL>https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3/</ReferenceURL>
-    <SummaryPayload>In the final post of the series, put your Well-Architected optimization recommendations to work with AWS Ops Agent: ask the agent about them, apply fixes through change control, share optimization profiles with workload teams, report across your organization, and shift left by reviewing infrastructu</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>AWS Architecture</Source>
-    <Title>Best practices for Well-Architected optimization with AWS Ops Agent – Part 2</Title>
-    <ExtractedTags>Advanced (300), AWS Well-Architected, Best Practices</ExtractedTags>
-    <ReferenceURL>https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2/</ReferenceURL>
-    <SummaryPayload>Part 2 of the series goes deeper into tuning Well-Architected optimization in AWS Ops Agent: define application context and boundaries, choose Well-Architected pillars, write goals it can rank against, and turn on the data sources that sharpen recommendations for your own environment.</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>AWS Architecture</Source>
-    <Title>Best practices for Well-Architected optimization with AWS Ops Agent – Part 1</Title>
-    <ExtractedTags>Advanced (300), AWS Well-Architected, Best Practices</ExtractedTags>
-    <ReferenceURL>https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-1/</ReferenceURL>
-    <SummaryPayload>Well-Architected optimization, from AWS Support and integrated with AWS Ops Agent, continuously analyzes your accounts and delivers prioritized recommendations across cost, security, resilience, and performance. In this first post of a three-part series, learn how to design and onboard optimization </SummaryPayload>
+    <Source>AWS Machine Learning</Source>
+    <Title>Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform</Title>
+    <ExtractedTags>Amazon Elastic Block Store (Amazon EBS), Announcements, AWS Transform, Intermediate (200)</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/</ReferenceURL>
+    <SummaryPayload>Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and </SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>AWS Machine Learning</Source>
@@ -85,11 +71,25 @@
     <SummaryPayload>Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configurat</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Kubernetes Blog</Source>
-    <Title>Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations</Title>
-    <ExtractedTags>General Tech</ExtractedTags>
-    <ReferenceURL>https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;Whenever a large Kubernetes cluster slows down, &lt;a href=&quot;https://kubernetes.io/docs/concepts/architecture/#etcd&quot;&gt;&lt;code&gt;etcd&lt;/code&gt;&lt;/a&gt; usually takes the blame. This however has not been the case for many years as Kubernetes &lt;a href=&quot;https://kubernetes.io/blog/2025/09/09/kubernetes-v1-34-snapshott</SummaryPayload>
+    <Source>AWS Architecture</Source>
+    <Title>Best practices for Well-Architected optimization with AWS Ops Agent – Part 3</Title>
+    <ExtractedTags>Advanced (300), AWS Well-Architected, Best Practices</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3/</ReferenceURL>
+    <SummaryPayload>In the final post of the series, put your Well-Architected optimization recommendations to work with AWS Ops Agent: ask the agent about them, apply fixes through change control, share optimization profiles with workload teams, report across your organization, and shift left by reviewing infrastructu</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Architecture</Source>
+    <Title>Best practices for Well-Architected optimization with AWS Ops Agent – Part 2</Title>
+    <ExtractedTags>Advanced (300), AWS Well-Architected, Best Practices</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2/</ReferenceURL>
+    <SummaryPayload>Part 2 of the series goes deeper into tuning Well-Architected optimization in AWS Ops Agent: define application context and boundaries, choose Well-Architected pillars, write goals it can rank against, and turn on the data sources that sharpen recommendations for your own environment.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Architecture</Source>
+    <Title>Best practices for Well-Architected optimization with AWS Ops Agent – Part 1</Title>
+    <ExtractedTags>Advanced (300), AWS Well-Architected, Best Practices</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-1/</ReferenceURL>
+    <SummaryPayload>Well-Architected optimization, from AWS Support and integrated with AWS Ops Agent, continuously analyzes your accounts and delivers prioritized recommendations across cost, security, resilience, and performance. In this first post of a three-part series, learn how to design and onboard optimization </SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Meta Engineering</Source>
@@ -104,6 +104,118 @@
     <ExtractedTags>metaflow, artificial-intelligence, netflix-conductor</ExtractedTags>
     <ReferenceURL>https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4</ReferenceURL>
     <SummaryPayload>&lt;p&gt;&lt;em&gt;How we rebuilt the platform that runs machine learning over every title Netflix receives — creating assets like artwork, clips and synopses, and extracting insights like tags and maturity ratings — and found that most of our pipeline was waiting.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.linkedin.com/i</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics</Title>
+    <ExtractedTags>Benchmark, duckdb, Postgres, OLAP, Open Source, Database, Data Analytics, Apache Parquet, Architecture &amp; Design, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/dbtrail-postgresql-analytics/en/headerimage/generatedHeaderImage-1797537312992.jpg&quot; /&gt;&lt;p&gt;DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of production data</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow</Title>
+    <ExtractedTags>Paypal, Agentic AI Architecture, AI Harness, Development, Architecture &amp; Design, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/paypal-multi-agent-workflow/en/headerimage/uber-open-search-semantic-1798733575140.jpeg&quot; /&gt;&lt;p&gt;PayPal used a coordinated multi-agent workflow to rebuild the front end of its chargeback dispute product, cutting an estimated 18-month rewrite down to a workin</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses</Title>
+    <ExtractedTags>Agents, Agentic AI Architecture, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/google-harbor-atif-v20/en/headerimage/generatedHeaderImage-1798689296919.jpg&quot; /&gt;&lt;p&gt;Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-only event streaming, normalized tool calls, and link</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops</Title>
+    <ExtractedTags>Software Testing, AI Coding, Integration Testing, Automated testing, AI Development, DevOps, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/testmu-ai-embody/en/headerimage/generatedHeaderImage-1797946571695.jpg&quot; /&gt;&lt;p&gt;TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Li</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>How Artificial Intelligence Changes the Work of Software Engineers</Title>
+    <ExtractedTags>Software Engineering, Agents, Collaboration, Customers &amp; Requirements, Agile Conferences, Code Reviews, Artificial Intelligence, Development, Culture &amp; Methods, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/AI-work-software-engineer/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/AI-work-software-engineer/en/headerimage/header-1798453493619.jpg&quot; /&gt;&lt;p&gt;Software engineers remain owners of the software that they produce and ship using artificial intelligence. Their focus shifts to building a software engineering system that reliably t</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Article: Building a Self-Service Performance Testing Platform</Title>
+    <ExtractedTags>Load Testing, Automated testing, Performance &amp; Scalability, Artificial Intelligence, DevOps, Architecture &amp; Design, article</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/articles/performance-testing-platform-self-service/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/performance-testing-platform-self-service/en/headerimage/header-1798464428627.jpg&quot; /&gt;&lt;p&gt;A performance engineering team for a high-load messaging backend moved from five manual test runs per quarter to more than 200 automated runs. The team stabilized environm</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Symantec Uncovers Mooncrack, a Credential-Stealing Campaign against LiteLLM Gateways and MCP Servers</Title>
+    <ExtractedTags>Credential Stealing, Threat detection, DevOps, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;Symantec reported &quot;Mooncrack,&quot; a campaign against LiteLLM proxies and MCP tool interfaces, observed on one honeypot from a single IP. The actor attempted credential spraying, SSRF to AWS metadata, and SQL injection. No p</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Nuxt 4.7 Ships with Experimental Nitro v3 Support, WebMCP for AI Agents, and Major Performance Gains</Title>
+    <ExtractedTags>WebMCP, TypeScript, Vue.js, JavaScript, Web Development, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/nuxt-4-7-mcp/en/headerimage/generatedHeaderImage-1798045683037.jpg&quot; /&gt;&lt;p&gt;Nuxt 4.7 adds experimental Nitro v3 support, enabled by installing the nitro package, along with experimental WebMCP tools for in-browser AI agents and Standard Schema validation for</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Uber Migrates its Huge Data Lake to the Cloud without Halting Production</Title>
+    <ExtractedTags>Uber, Cloud Migration, Hadoop, Google Cloud Platform, Data Lineage, Architecture &amp; Design, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/uber-data-lake-migration/en/headerimage/uber-breach-mfa-fatigue-1798646340918.jpeg&quot; /&gt;&lt;p&gt;Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production operatio</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Agoda Simplifies Complex Filter State Management with RSQL in URLs</Title>
+    <ExtractedTags>Java, Query, Database, Web Development, Backend For Frontend, Development, Architecture &amp; Design, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;Agoda adopted RSQL-based URL state management in its internal Supply CRM to make complex filtered views shareable and bookmarkable. The approach uses a common filter expression that the frontend and backend independently</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution</Title>
+    <ExtractedTags>Data Lake, Apache Flink, Transcripts, Streaming, Change Data Capture, Apache Arrow, QCon London 2026, Real-Time Data, Apache Kafka, Apache Iceberg, Architecture, Architecture &amp; Design, AI, ML &amp; Data Engineering, presentation</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/en/mediumimage/medium-1795610225564.jpg&quot; /&gt;&lt;p&gt;Giannis Polyzos and Anton Borisov explore Apache Fluss, an open-source streaming storage engine designed for the Streamhouse architecture. They explain how modelin</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races</Title>
+    <ExtractedTags>MacOS, Mobile, iOS, Swift, Structured Concurrency, Development, article</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/en/headerimage/swift-concurrency-stale-results-cancellation-races-header-1797933465394.jpg&quot; /&gt;&lt;p&gt;In this article, we will examine how to manage asynchronous state update involving shared network requests and </SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup</Title>
+    <ExtractedTags>TypeScript, JavaScript, Web Development, Rust, Package Managers, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/parcel-3-alpha-rust/en/headerimage/generatedHeaderImage-1798044942573.jpg&quot; /&gt;&lt;p&gt;Parcel 3 alpha, released in November 2026, rewrites the bundler in Rust as a single native binary without Node.js. The project reports much faster cold builds and lower memory</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>QCon AI New York 2026: The Future of the Engineering Org</Title>
+    <ExtractedTags>QCon AI 2026, Agents, AI coding agents, Software Development, Artificial Intelligence, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/future-engineering-org/en/headerimage/generatedHeaderImage-1798560678206.jpg&quot; /&gt;&lt;p&gt;At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowled</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search</Title>
+    <ExtractedTags>Retrieval-Augmented Generation, AI, ML &amp; Data Engineering, article</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/en/headerimage/header-1798466130294.jpg&quot; /&gt;&lt;p&gt;This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation. It detail</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Stack Overflow Blog</Source>
+    <Title>Why demand for code is infinite: How AI creates more developer jobs</Title>
+    <ExtractedTags>business, ai, engineering-leadership, tech-jobs, ai-coding, se-tech, se-stackoverflow</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/</ReferenceURL>
+    <SummaryPayload>Not only is there a future for software development, but we’re on the cusp of enormous demand for code developed by humans.</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Stack Overflow Blog</Source>
@@ -134,109 +246,12 @@
     <SummaryPayload>Learn how to protect MCP servers from unauthorized access and how authentication of MCP clients to MCP servers works.</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Uber Migrates its Huge Data Lake to the Cloud Without Halting Production</Title>
-    <ExtractedTags>Uber, Hadoop, Cloud Migration, Google Cloud Platform, Data Lineage, Architecture &amp; Design, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/uber-data-lake-migration/en/headerimage/uber-breach-mfa-fatigue-1798646340918.jpeg&quot; /&gt;&lt;p&gt;Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production operatio</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Agoda Simplifies Complex Filter State Management with RSQL in URLs</Title>
-    <ExtractedTags>Backend For Frontend, Database, Java, Web Development, Query, Architecture &amp; Design, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;Agoda adopted RSQL-based URL state management in its internal Supply CRM to make complex filtered views shareable and bookmarkable. The approach uses a common filter expression that the frontend and backend independently</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution</Title>
-    <ExtractedTags>Change Data Capture, Apache Flink, Streaming, Apache Kafka, QCon London 2026, Transcripts, Apache Arrow, Real-Time Data, Data Lake, Architecture, Apache Iceberg, AI, ML &amp; Data Engineering, Architecture &amp; Design, presentation</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/en/mediumimage/medium-1795610225564.jpg&quot; /&gt;&lt;p&gt;Giannis Polyzos and Anton Borisov explore Apache Fluss, an open-source streaming storage engine designed for the Streamhouse architecture. They explain how modelin</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races</Title>
-    <ExtractedTags>MacOS, Mobile, Swift, Structured Concurrency, iOS, Development, article</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/en/headerimage/swift-concurrency-stale-results-cancellation-races-header-1797933465394.jpg&quot; /&gt;&lt;p&gt;In this article, we will examine how to manage asynchronous state update involving shared network requests and </SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup</Title>
-    <ExtractedTags>TypeScript, Rust, JavaScript, Web Development, Package Managers, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/parcel-3-alpha-rust/en/headerimage/generatedHeaderImage-1798044942573.jpg&quot; /&gt;&lt;p&gt;Parcel 3 alpha, released in November 2026, rewrites the bundler in Rust as a single native binary without Node.js. The project reports much faster cold builds and lower memory</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>QCon AI New York 2026: The Future of the Engineering Org</Title>
-    <ExtractedTags>Software Development, AI coding agents, QCon AI 2026, Agents, Artificial Intelligence, AI, ML &amp; Data Engineering, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/future-engineering-org/en/headerimage/generatedHeaderImage-1798560678206.jpg&quot; /&gt;&lt;p&gt;At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowled</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search</Title>
-    <ExtractedTags>Retrieval-Augmented Generation, AI, ML &amp; Data Engineering, article</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/en/headerimage/header-1798466130294.jpg&quot; /&gt;&lt;p&gt;This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation. It detail</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation</Title>
-    <ExtractedTags>Chrome, JavaScript, Web Browser, Web Development, Chromium, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/lightpanda-1-zig-browser/en/headerimage/generatedHeaderImage-1798034716585.jpg&quot; /&gt;&lt;p&gt;Lightpanda 1.0, a headless browser engine written in Zig, ends two years of beta. It runs JavaScript against an in-memory DOM and works with Puppeteer, Playwright and Sel</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey</Title>
-    <ExtractedTags>Multik, Eclipse Jersey, Jakarta EE, jHive, Micronaut, Keycloak, Apache TomEE, Hardwood, JDK 28, Java, Quarkus, Glassfish, JDK 29, Architecture &amp; Design, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/java-news-roundup-dec21-2026/en/headerimage/java-news-roundup-1798483790390.jpeg&quot; /&gt;&lt;p&gt;This week's Java roundup for December 21st, 2026, features news highlighting: TomEE JakartaEE API 11; point releases of Hardwood and Multik; maintenance releases of Mic</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures</Title>
-    <ExtractedTags>Redis, Database, Reliability, Microservices, Caching, Design, Architecture, Distributed Systems, Architecture &amp; Design, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;Grab redesigned its Merchant Data Service to contain cache failures using admission control, workload isolation, circuit breakers, traffic controls, and client-side caching to protect critical reads and limit cascading f</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Uber Automates Production Failover Testing to Strengthen Service Resilience</Title>
-    <ExtractedTags>Uber, Load Testing, Software Testing, Testing, Service Mesh, Failure, Resilience, DevOps, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/uber-failover-testing/en/headerimage/generatedHeaderImage-1797945964383.jpg&quot; /&gt;&lt;p&gt;Uber has developed a way to continuously test whether its production services can survive regional failovers, using live traffic rather than relying solely on large-scale di</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Designing AI Interaction to Foster Creativity and Help People Engage with Each Other</Title>
-    <ExtractedTags>User Interface, Communication, Relationship, Agile Conferences, Creativity, User Experience, Claude, Artificial Intelligence, ChatBots, Culture &amp; Methods, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/design-AI-interaction/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/design-AI-interaction/en/headerimage/header-1798453141241.jpg&quot; /&gt;&lt;p&gt;Conversational AI is shifting design from capturing attention to fostering attachment. Teams can study how people adapt to emotionally responsive products and explore how an AI interactio</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Article: InfoQ Java Trends Report 2026</Title>
-    <ExtractedTags>InfoQ Trends Report, Java, InfoQ Trends Report 2026, Development, article</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/articles/java-trends-report-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/java-trends-report-2026/en/headerimage/architecture-trends-2026-graph-1797929720938.jpg&quot; /&gt;&lt;p&gt;This report summarizes how the InfoQ Java editorial team and several Java Champions currently see the adoption of technology and emerging trends within the Java and </SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Podcast: Java Trends Report 2026 - Discussing Insights with Holly Cummins</Title>
-    <ExtractedTags>InfoQ Trends Report, Java, Quarkus, Large language models, Quantum Computing, Artificial Intelligence, The InfoQ Podcast, InfoQ Trends Report 2026, Development, podcast</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/podcasts/java-trends-report-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/podcasts/java-trends-report-2026/en/smallimage/trend-reports-thumbnail-1797341736568.jpg&quot; /&gt;&lt;p&gt;In this episode, Holly Cummins, Senior Technical Staff Member at IBM, sat down with podcast host Michael Redlich to discuss the key trends in the Java ecosystem for 2026. To</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification</Title>
-    <ExtractedTags>Lean Code Verification, Code Generation, Large language models, Development, news</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/news/2026/12/lean-code-verification/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/lean-code-verification/en/headerimage/headerLean-1798420979896.jpg&quot; /&gt;&lt;p&gt;Levent Alpöge reports using Anthropic's Claude to produce a Lean-verified proof of the Riemann Hypothesis and its generalised form, and released only the machine-checkable formalisat</SummaryPayload>
+    <Source>Towards Data Science</Source>
+    <Title>Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs</Title>
+    <ExtractedTags>Large Language Models, Deep Learning, Pretraining, Editor's Picks, Reinforcement Learning</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/train-a-291m-science-llm-from-scratch-on-a-laptop-and-30-of-gpus/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Every run started with a written prediction: pretraining landed on target at 0.864 bits per byte, while SFT and RL taught format but no new knowledge.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/train-a-291m-science-llm-from-scratch-on-a-laptop-and-30-of-gpus/&quot;&gt;Train a 291M Science LL</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Towards Data Science</Source>
@@ -295,11 +310,20 @@
 &lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-mod</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Towards Data Science</Source>
-    <Title>Teaching Claude My Dashboard Style With One Reusable Skill</Title>
-    <ExtractedTags>Generative AI, claude, Data Visualization, Dashboard, Dashboard Design, claude skills</ExtractedTags>
-    <ReferenceURL>https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;How you can build a skill in Claude to set up a consistent design for all your dashboards&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/&quot;&gt;Teaching Claude My Dashboard Style With One Reusable Skill&lt;/a&gt; appeared first on &lt;a href=&quot;</SummaryPayload>
+    <Source>Kubernetes Blog</Source>
+    <Title>Kubernetes v1.38: Reporting Node Drain Progress</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;When a Kubernetes administrator runs &lt;code&gt;kubectl drain&lt;/code&gt; on a Node, the operation is
+visible through the command's output. There are also signs that the Node is
+cordoned and that Pods are being evicted, but there is no clear signal showing
+when the command completes or whether a drain is i</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Kubernetes Blog</Source>
+    <Title>Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Whenever a large Kubernetes cluster slows down, &lt;a href=&quot;https://kubernetes.io/docs/concepts/architecture/#etcd&quot;&gt;&lt;code&gt;etcd&lt;/code&gt;&lt;/a&gt; usually takes the blame. This however has not been the case for many years as Kubernetes &lt;a href=&quot;https://kubernetes.io/blog/2025/09/09/kubernetes-v1-34-snapshott</SummaryPayload>
   </TrendItem>
 </MarketIngestion>

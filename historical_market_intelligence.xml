@@ -253250,4 +253250,92 @@ Abstract: Intermediate representations offer a way to transfer the visual-semant
     <SummaryPayload>&lt;p&gt;A visual derivation, from simple 2x2 transformations to the eigenvector that gives you the homography matrix&lt;/p&gt;
 &lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/affine-transformations-and-homography-explained/&quot;&gt;Affine Transformations and Homography, Explained&lt;/a&gt; appeared first on &lt;a href=&quot;ht</SummaryPayload>
   </TrendItem>
+  <TrendItem>
+    <Source>AWS Machine Learning</Source>
+    <Title>Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform</Title>
+    <ExtractedTags>Amazon Elastic Block Store (Amazon EBS), Announcements, AWS Transform, Intermediate (200)</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/</ReferenceURL>
+    <SummaryPayload>Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics</Title>
+    <ExtractedTags>Benchmark, duckdb, Postgres, OLAP, Open Source, Database, Data Analytics, Apache Parquet, Architecture &amp; Design, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/dbtrail-postgresql-analytics/en/headerimage/generatedHeaderImage-1797537312992.jpg&quot; /&gt;&lt;p&gt;DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of production data</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow</Title>
+    <ExtractedTags>Paypal, Agentic AI Architecture, AI Harness, Development, Architecture &amp; Design, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/paypal-multi-agent-workflow/en/headerimage/uber-open-search-semantic-1798733575140.jpeg&quot; /&gt;&lt;p&gt;PayPal used a coordinated multi-agent workflow to rebuild the front end of its chargeback dispute product, cutting an estimated 18-month rewrite down to a workin</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses</Title>
+    <ExtractedTags>Agents, Agentic AI Architecture, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/google-harbor-atif-v20/en/headerimage/generatedHeaderImage-1798689296919.jpg&quot; /&gt;&lt;p&gt;Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-only event streaming, normalized tool calls, and link</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops</Title>
+    <ExtractedTags>Software Testing, AI Coding, Integration Testing, Automated testing, AI Development, DevOps, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/testmu-ai-embody/en/headerimage/generatedHeaderImage-1797946571695.jpg&quot; /&gt;&lt;p&gt;TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Li</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>How Artificial Intelligence Changes the Work of Software Engineers</Title>
+    <ExtractedTags>Software Engineering, Agents, Collaboration, Customers &amp; Requirements, Agile Conferences, Code Reviews, Artificial Intelligence, Development, Culture &amp; Methods, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/AI-work-software-engineer/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/AI-work-software-engineer/en/headerimage/header-1798453493619.jpg&quot; /&gt;&lt;p&gt;Software engineers remain owners of the software that they produce and ship using artificial intelligence. Their focus shifts to building a software engineering system that reliably t</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Article: Building a Self-Service Performance Testing Platform</Title>
+    <ExtractedTags>Load Testing, Automated testing, Performance &amp; Scalability, Artificial Intelligence, DevOps, Architecture &amp; Design, article</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/articles/performance-testing-platform-self-service/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/performance-testing-platform-self-service/en/headerimage/header-1798464428627.jpg&quot; /&gt;&lt;p&gt;A performance engineering team for a high-load messaging backend moved from five manual test runs per quarter to more than 200 automated runs. The team stabilized environm</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Symantec Uncovers Mooncrack, a Credential-Stealing Campaign against LiteLLM Gateways and MCP Servers</Title>
+    <ExtractedTags>Credential Stealing, Threat detection, DevOps, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;Symantec reported &quot;Mooncrack,&quot; a campaign against LiteLLM proxies and MCP tool interfaces, observed on one honeypot from a single IP. The actor attempted credential spraying, SSRF to AWS metadata, and SQL injection. No p</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>Nuxt 4.7 Ships with Experimental Nitro v3 Support, WebMCP for AI Agents, and Major Performance Gains</Title>
+    <ExtractedTags>WebMCP, TypeScript, Vue.js, JavaScript, Web Development, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/nuxt-4-7-mcp/en/headerimage/generatedHeaderImage-1798045683037.jpg&quot; /&gt;&lt;p&gt;Nuxt 4.7 adds experimental Nitro v3 support, enabled by installing the nitro package, along with experimental WebMCP tools for in-browser AI agents and Standard Schema validation for</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Stack Overflow Blog</Source>
+    <Title>Why demand for code is infinite: How AI creates more developer jobs</Title>
+    <ExtractedTags>business, ai, engineering-leadership, tech-jobs, ai-coding, se-tech, se-stackoverflow</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/</ReferenceURL>
+    <SummaryPayload>Not only is there a future for software development, but we’re on the cusp of enormous demand for code developed by humans.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs</Title>
+    <ExtractedTags>Large Language Models, Deep Learning, Pretraining, Editor's Picks, Reinforcement Learning</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/train-a-291m-science-llm-from-scratch-on-a-laptop-and-30-of-gpus/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;Every run started with a written prediction: pretraining landed on target at 0.864 bits per byte, while SFT and RL taught format but no new knowledge.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/train-a-291m-science-llm-from-scratch-on-a-laptop-and-30-of-gpus/&quot;&gt;Train a 291M Science LL</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Kubernetes Blog</Source>
+    <Title>Kubernetes v1.38: Reporting Node Drain Progress</Title>
+    <ExtractedTags>General Tech</ExtractedTags>
+    <ReferenceURL>https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;When a Kubernetes administrator runs &lt;code&gt;kubectl drain&lt;/code&gt; on a Node, the operation is
+visible through the command's output. There are also signs that the Node is
+cordoned and that Pods are being evicted, but there is no clear signal showing
+when the command completes or whether a drain is i</SummaryPayload>
+  </TrendItem>
 </MarketIngestion>
