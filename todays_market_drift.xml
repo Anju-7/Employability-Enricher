@@ -1,5 +1,26 @@
 <?xml version="1.0" ?>
-<MarketIngestion date="2027-01-01" record_count="45" status="SUCCESS">
+<MarketIngestion date="2027-01-02" record_count="47" status="SUCCESS">
+  <TrendItem>
+    <Source>AWS Architecture</Source>
+    <Title>Best practices for Well-Architected optimization with AWS Ops Agent – Part 3</Title>
+    <ExtractedTags>Advanced (300), AWS Well-Architected, Best Practices</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3/</ReferenceURL>
+    <SummaryPayload>In the final post of the series, put your Well-Architected optimization recommendations to work with AWS Ops Agent: ask the agent about them, apply fixes through change control, share optimization profiles with workload teams, report across your organization, and shift left by reviewing infrastructu</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Architecture</Source>
+    <Title>Best practices for Well-Architected optimization with AWS Ops Agent – Part 2</Title>
+    <ExtractedTags>Advanced (300), AWS Well-Architected, Best Practices</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2/</ReferenceURL>
+    <SummaryPayload>Part 2 of the series goes deeper into tuning Well-Architected optimization in AWS Ops Agent: define application context and boundaries, choose Well-Architected pillars, write goals it can rank against, and turn on the data sources that sharpen recommendations for your own environment.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>AWS Architecture</Source>
+    <Title>Best practices for Well-Architected optimization with AWS Ops Agent – Part 1</Title>
+    <ExtractedTags>Advanced (300), AWS Well-Architected, Best Practices</ExtractedTags>
+    <ReferenceURL>https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-1/</ReferenceURL>
+    <SummaryPayload>Well-Architected optimization, from AWS Support and integrated with AWS Ops Agent, continuously analyzes your accounts and delivers prioritized recommendations across cost, security, resilience, and performance. In this first post of a three-part series, learn how to design and onboard optimization </SummaryPayload>
+  </TrendItem>
   <TrendItem>
     <Source>AWS Machine Learning</Source>
     <Title>Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform</Title>
@@ -71,27 +92,6 @@
     <SummaryPayload>Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configurat</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>AWS Architecture</Source>
-    <Title>Best practices for Well-Architected optimization with AWS Ops Agent – Part 3</Title>
-    <ExtractedTags>Advanced (300), AWS Well-Architected, Best Practices</ExtractedTags>
-    <ReferenceURL>https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3/</ReferenceURL>
-    <SummaryPayload>In the final post of the series, put your Well-Architected optimization recommendations to work with AWS Ops Agent: ask the agent about them, apply fixes through change control, share optimization profiles with workload teams, report across your organization, and shift left by reviewing infrastructu</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>AWS Architecture</Source>
-    <Title>Best practices for Well-Architected optimization with AWS Ops Agent – Part 2</Title>
-    <ExtractedTags>Advanced (300), AWS Well-Architected, Best Practices</ExtractedTags>
-    <ReferenceURL>https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2/</ReferenceURL>
-    <SummaryPayload>Part 2 of the series goes deeper into tuning Well-Architected optimization in AWS Ops Agent: define application context and boundaries, choose Well-Architected pillars, write goals it can rank against, and turn on the data sources that sharpen recommendations for your own environment.</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>AWS Architecture</Source>
-    <Title>Best practices for Well-Architected optimization with AWS Ops Agent – Part 1</Title>
-    <ExtractedTags>Advanced (300), AWS Well-Architected, Best Practices</ExtractedTags>
-    <ReferenceURL>https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-1/</ReferenceURL>
-    <SummaryPayload>Well-Architected optimization, from AWS Support and integrated with AWS Ops Agent, continuously analyzes your accounts and delivers prioritized recommendations across cost, security, resilience, and performance. In this first post of a three-part series, learn how to design and onboard optimization </SummaryPayload>
-  </TrendItem>
-  <TrendItem>
     <Source>Meta Engineering</Source>
     <Title>Astryx: Building a Design System With the Community</Title>
     <ExtractedTags>Open Source, Web</ExtractedTags>
@@ -99,23 +99,23 @@
     <SummaryPayload>&lt;p&gt;In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since Astryx went public, t</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>Netflix Tech Blog</Source>
-    <Title>From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog</Title>
-    <ExtractedTags>metaflow, artificial-intelligence, netflix-conductor</ExtractedTags>
-    <ReferenceURL>https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;&lt;em&gt;How we rebuilt the platform that runs machine learning over every title Netflix receives — creating assets like artwork, clips and synopses, and extracting insights like tags and maturity ratings — and found that most of our pipeline was waiting.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.linkedin.com/i</SummaryPayload>
+    <Source>InfoQ</Source>
+    <Title>LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills</Title>
+    <ExtractedTags>AI Security, Info Stealer, Security Incident, DevOps, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2027/01/malicious-skills-infostealer/en/headerimage/generatedHeaderImage-1798787583821.jpg&quot; /&gt;&lt;p&gt;JFrog researchers found LeaderboardCoup, a campaign that pushed about 10,000 malicious skills up the skills.sh rankings by exploiting how packages are indexed and ran</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics</Title>
-    <ExtractedTags>Benchmark, duckdb, Postgres, OLAP, Open Source, Database, Data Analytics, Apache Parquet, Architecture &amp; Design, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ExtractedTags>Database, Benchmark, OLAP, Postgres, duckdb, Apache Parquet, Data Analytics, Open Source, AI, ML &amp; Data Engineering, Architecture &amp; Design, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/dbtrail-postgresql-analytics/en/headerimage/generatedHeaderImage-1797537312992.jpg&quot; /&gt;&lt;p&gt;DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of production data</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow</Title>
-    <ExtractedTags>Paypal, Agentic AI Architecture, AI Harness, Development, Architecture &amp; Design, news</ExtractedTags>
+    <ExtractedTags>Paypal, AI Harness, Agentic AI Architecture, Architecture &amp; Design, Development, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/paypal-multi-agent-workflow/en/headerimage/uber-open-search-semantic-1798733575140.jpeg&quot; /&gt;&lt;p&gt;PayPal used a coordinated multi-agent workflow to rebuild the front end of its chargeback dispute product, cutting an estimated 18-month rewrite down to a workin</SummaryPayload>
   </TrendItem>
@@ -129,21 +129,21 @@
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops</Title>
-    <ExtractedTags>Software Testing, AI Coding, Integration Testing, Automated testing, AI Development, DevOps, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ExtractedTags>AI Development, Software Testing, Integration Testing, AI Coding, Automated testing, AI, ML &amp; Data Engineering, DevOps, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/testmu-ai-embody/en/headerimage/generatedHeaderImage-1797946571695.jpg&quot; /&gt;&lt;p&gt;TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Li</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>How Artificial Intelligence Changes the Work of Software Engineers</Title>
-    <ExtractedTags>Software Engineering, Agents, Collaboration, Customers &amp; Requirements, Agile Conferences, Code Reviews, Artificial Intelligence, Development, Culture &amp; Methods, news</ExtractedTags>
+    <ExtractedTags>Collaboration, Customers &amp; Requirements, Agents, Agile Conferences, Software Engineering, Code Reviews, Artificial Intelligence, Culture &amp; Methods, Development, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/AI-work-software-engineer/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/AI-work-software-engineer/en/headerimage/header-1798453493619.jpg&quot; /&gt;&lt;p&gt;Software engineers remain owners of the software that they produce and ship using artificial intelligence. Their focus shifts to building a software engineering system that reliably t</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Article: Building a Self-Service Performance Testing Platform</Title>
-    <ExtractedTags>Load Testing, Automated testing, Performance &amp; Scalability, Artificial Intelligence, DevOps, Architecture &amp; Design, article</ExtractedTags>
+    <ExtractedTags>Load Testing, Performance &amp; Scalability, Automated testing, Artificial Intelligence, DevOps, Architecture &amp; Design, article</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/articles/performance-testing-platform-self-service/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/performance-testing-platform-self-service/en/headerimage/header-1798464428627.jpg&quot; /&gt;&lt;p&gt;A performance engineering team for a high-load messaging backend moved from five manual test runs per quarter to more than 200 automated runs. The team stabilized environm</SummaryPayload>
   </TrendItem>
@@ -157,58 +157,65 @@
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Nuxt 4.7 Ships with Experimental Nitro v3 Support, WebMCP for AI Agents, and Major Performance Gains</Title>
-    <ExtractedTags>WebMCP, TypeScript, Vue.js, JavaScript, Web Development, Development, news</ExtractedTags>
+    <ExtractedTags>TypeScript, Vue.js, WebMCP, JavaScript, Web Development, Development, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/nuxt-4-7-mcp/en/headerimage/generatedHeaderImage-1798045683037.jpg&quot; /&gt;&lt;p&gt;Nuxt 4.7 adds experimental Nitro v3 support, enabled by installing the nitro package, along with experimental WebMCP tools for in-browser AI agents and Standard Schema validation for</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Uber Migrates its Huge Data Lake to the Cloud without Halting Production</Title>
-    <ExtractedTags>Uber, Cloud Migration, Hadoop, Google Cloud Platform, Data Lineage, Architecture &amp; Design, news</ExtractedTags>
+    <ExtractedTags>Uber, Hadoop, Cloud Migration, Google Cloud Platform, Data Lineage, Architecture &amp; Design, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/uber-data-lake-migration/en/headerimage/uber-breach-mfa-fatigue-1798646340918.jpeg&quot; /&gt;&lt;p&gt;Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production operatio</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Agoda Simplifies Complex Filter State Management with RSQL in URLs</Title>
-    <ExtractedTags>Java, Query, Database, Web Development, Backend For Frontend, Development, Architecture &amp; Design, news</ExtractedTags>
+    <ExtractedTags>Backend For Frontend, Database, Java, Web Development, Query, Architecture &amp; Design, Development, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg&quot; /&gt;&lt;p&gt;Agoda adopted RSQL-based URL state management in its internal Supply CRM to make complex filtered views shareable and bookmarkable. The approach uses a common filter expression that the frontend and backend independently</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution</Title>
-    <ExtractedTags>Data Lake, Apache Flink, Transcripts, Streaming, Change Data Capture, Apache Arrow, QCon London 2026, Real-Time Data, Apache Kafka, Apache Iceberg, Architecture, Architecture &amp; Design, AI, ML &amp; Data Engineering, presentation</ExtractedTags>
+    <ExtractedTags>Change Data Capture, Apache Flink, Streaming, Apache Kafka, QCon London 2026, Transcripts, Apache Arrow, Real-Time Data, Data Lake, Architecture, Apache Iceberg, AI, ML &amp; Data Engineering, Architecture &amp; Design, presentation</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/en/mediumimage/medium-1795610225564.jpg&quot; /&gt;&lt;p&gt;Giannis Polyzos and Anton Borisov explore Apache Fluss, an open-source streaming storage engine designed for the Streamhouse architecture. They explain how modelin</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races</Title>
-    <ExtractedTags>MacOS, Mobile, iOS, Swift, Structured Concurrency, Development, article</ExtractedTags>
+    <ExtractedTags>MacOS, Mobile, Swift, Structured Concurrency, iOS, Development, article</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/en/headerimage/swift-concurrency-stale-results-cancellation-races-header-1797933465394.jpg&quot; /&gt;&lt;p&gt;In this article, we will examine how to manage asynchronous state update involving shared network requests and </SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup</Title>
-    <ExtractedTags>TypeScript, JavaScript, Web Development, Rust, Package Managers, Development, news</ExtractedTags>
+    <ExtractedTags>TypeScript, Rust, JavaScript, Web Development, Package Managers, Development, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/parcel-3-alpha-rust/en/headerimage/generatedHeaderImage-1798044942573.jpg&quot; /&gt;&lt;p&gt;Parcel 3 alpha, released in November 2026, rewrites the bundler in Rust as a single native binary without Node.js. The project reports much faster cold builds and lower memory</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>InfoQ</Source>
     <Title>QCon AI New York 2026: The Future of the Engineering Org</Title>
-    <ExtractedTags>QCon AI 2026, Agents, AI coding agents, Software Development, Artificial Intelligence, AI, ML &amp; Data Engineering, news</ExtractedTags>
+    <ExtractedTags>Software Development, AI coding agents, QCon AI 2026, Agents, Artificial Intelligence, AI, ML &amp; Data Engineering, news</ExtractedTags>
     <ReferenceURL>https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
     <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2026/12/future-engineering-org/en/headerimage/generatedHeaderImage-1798560678206.jpg&quot; /&gt;&lt;p&gt;At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowled</SummaryPayload>
   </TrendItem>
   <TrendItem>
-    <Source>InfoQ</Source>
-    <Title>Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search</Title>
-    <ExtractedTags>Retrieval-Augmented Generation, AI, ML &amp; Data Engineering, article</ExtractedTags>
-    <ReferenceURL>https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
-    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/en/headerimage/header-1798466130294.jpg&quot; /&gt;&lt;p&gt;This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation. It detail</SummaryPayload>
+    <Source>Stack Overflow Blog</Source>
+    <Title>No Dumb Questions: What is an MCP server and why do I care?</Title>
+    <ExtractedTags>ai, mcp, ai-agents, stack-internal, no-dumb-questions, se-tech, se-stackoverflow</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/</ReferenceURL>
+    <SummaryPayload>Welcome to No Dumb Questions, a column where our least technical writer asks our technical staff the simple, basic tech questions people are afraid to ask. In this first entry, Stack&amp;#x27;s Director of Ecosystem Strategy Ben Marconi teaches us the basics of MCP servers and why they matter.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Stack Overflow Blog</Source>
+    <Title>Engineering coffee orders over GraphQL</Title>
+    <ExtractedTags>podcast, se-tech, se-stackoverflow, running-software, platform-engineering</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/</ReferenceURL>
+    <SummaryPayload>Ryan chats with Sharon Gorla, Lead Engineer for the next-gen point of sale product at Starbucks, about using GraphQL and MCP as reusable orchestration layers to tame global multi-channel complexity.</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Stack Overflow Blog</Source>
@@ -244,6 +251,21 @@
     <ExtractedTags>authorization, ai, se-tech, se-stackoverflow</ExtractedTags>
     <ReferenceURL>https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/</ReferenceURL>
     <SummaryPayload>Learn how to protect MCP servers from unauthorized access and how authentication of MCP clients to MCP servers works.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Netflix Tech Blog</Source>
+    <Title>From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog</Title>
+    <ExtractedTags>metaflow, artificial-intelligence, netflix-conductor</ExtractedTags>
+    <ReferenceURL>https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;&lt;em&gt;How we rebuilt the platform that runs machine learning over every title Netflix receives — creating assets like artwork, clips and synopses, and extracting insights like tags and maturity ratings — and found that most of our pipeline was waiting.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.linkedin.com/i</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>3 Claude Skills Every Data Scientist Needs in 2027</Title>
+    <ExtractedTags>Large Language Models, AI Evaluation, AI Agents, Claude Code, claude skills, LLM Engineering</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/3-claude-skills-every-data-scientist-needs-in-2027/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;A CLAUDE.md data dictionary, 100 hand-labeled comments scored on precision and recall, and a fresh-session review that hunts for leakage and bad splits.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/3-claude-skills-every-data-scientist-needs-in-2027/&quot;&gt;3 Claude Skills Every Data Scientis</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Towards Data Science</Source>
@@ -300,14 +322,6 @@
     <ReferenceURL>https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/</ReferenceURL>
     <SummaryPayload>&lt;p&gt;All 143 tied scores went to Document.md, so failing a 5.0 cuts its pass rate by 23.5 points while the ChatGPT-named file holds at 25%.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/&quot;&gt;One &amp;quot;Equals&amp;quot; Sign Flip</SummaryPayload>
-  </TrendItem>
-  <TrendItem>
-    <Source>Towards Data Science</Source>
-    <Title>Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox</Title>
-    <ExtractedTags>Deep Dives, Llm, Python, Cybersecurity, Prompt Injection, Ai Security, Artificial Inteligence, Editor Picks</ExtractedTags>
-    <ReferenceURL>https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/</ReferenceURL>
-    <SummaryPayload>&lt;p&gt;A practical comparison of three open-source detectors and a local LLM, based on 79 emails to a made-up customer support inbox. And why the polite attacks are the ones that get through.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-mod</SummaryPayload>
   </TrendItem>
   <TrendItem>
     <Source>Kubernetes Blog</Source>

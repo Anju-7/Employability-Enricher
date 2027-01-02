@@ -253338,4 +253338,33 @@ visible through the command's output. There are also signs that the Node is
 cordoned and that Pods are being evicted, but there is no clear signal showing
 when the command completes or whether a drain is i</SummaryPayload>
   </TrendItem>
+  <TrendItem>
+    <Source>InfoQ</Source>
+    <Title>LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills</Title>
+    <ExtractedTags>AI Security, Info Stealer, Security Incident, DevOps, Development, news</ExtractedTags>
+    <ReferenceURL>https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</ReferenceURL>
+    <SummaryPayload>&lt;img src=&quot;https://res.infoq.com/news/2027/01/malicious-skills-infostealer/en/headerimage/generatedHeaderImage-1798787583821.jpg&quot; /&gt;&lt;p&gt;JFrog researchers found LeaderboardCoup, a campaign that pushed about 10,000 malicious skills up the skills.sh rankings by exploiting how packages are indexed and ran</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Stack Overflow Blog</Source>
+    <Title>No Dumb Questions: What is an MCP server and why do I care?</Title>
+    <ExtractedTags>ai, mcp, ai-agents, stack-internal, no-dumb-questions, se-tech, se-stackoverflow</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/</ReferenceURL>
+    <SummaryPayload>Welcome to No Dumb Questions, a column where our least technical writer asks our technical staff the simple, basic tech questions people are afraid to ask. In this first entry, Stack&amp;#x27;s Director of Ecosystem Strategy Ben Marconi teaches us the basics of MCP servers and why they matter.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Stack Overflow Blog</Source>
+    <Title>Engineering coffee orders over GraphQL</Title>
+    <ExtractedTags>podcast, se-tech, se-stackoverflow, running-software, platform-engineering</ExtractedTags>
+    <ReferenceURL>https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/</ReferenceURL>
+    <SummaryPayload>Ryan chats with Sharon Gorla, Lead Engineer for the next-gen point of sale product at Starbucks, about using GraphQL and MCP as reusable orchestration layers to tame global multi-channel complexity.</SummaryPayload>
+  </TrendItem>
+  <TrendItem>
+    <Source>Towards Data Science</Source>
+    <Title>3 Claude Skills Every Data Scientist Needs in 2027</Title>
+    <ExtractedTags>Large Language Models, AI Evaluation, AI Agents, Claude Code, claude skills, LLM Engineering</ExtractedTags>
+    <ReferenceURL>https://towardsdatascience.com/3-claude-skills-every-data-scientist-needs-in-2027/</ReferenceURL>
+    <SummaryPayload>&lt;p&gt;A CLAUDE.md data dictionary, 100 hand-labeled comments scored on precision and recall, and a fresh-session review that hunts for leakage and bad splits.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://towardsdatascience.com/3-claude-skills-every-data-scientist-needs-in-2027/&quot;&gt;3 Claude Skills Every Data Scientis</SummaryPayload>
+  </TrendItem>
 </MarketIngestion>
